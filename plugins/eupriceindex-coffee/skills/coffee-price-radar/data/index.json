@@ -1,17 +1,17 @@
 {
  "schema": "eupriceindex.coffee.v1",
  "title": "EU Price Index — Coffee (public retail prices)",
- "updated": "2026-11-25",
- "period": "snapshot 2026-11-25; trend = weekly snapshots",
+ "updated": "2026-12-01",
+ "period": "snapshot 2026-12-01; trend = weekly snapshots",
  "currency": "EUR",
  "unit": "per kg",
  "vat": "included",
  "method": "Each shop counts once: its median EUR/kg for single-origin offers in stock. Rows show 25th percentile, median and 75th percentile across shops. Rows with fewer than 5 shops are not published. No shop names, no raw prices.",
  "fx": {
-  "date": "2026-11-25",
+  "date": "2026-11-30",
   "source": "ECB",
-  "EUR_per_PLN": 0.2232,
-  "EUR_per_CZK": 0.04093
+  "EUR_per_PLN": 0.2235,
+  "EUR_per_CZK": 0.04097
  },
  "segments": {
   "roasted": "roasted single-origin coffee, pack 250g (200-350 g) or 1kg (0.9-1.1 kg)",
@@ -24,18 +24,18 @@
    "origin": "all",
    "pack": "1kg",
    "shops": 5,
-   "offers": 111,
+   "offers": 127,
    "p25": 37.5,
    "median": 51.5,
-   "p75": 60.5,
+   "p75": 59.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 51.5
+     "date": "2026-11-24",
+     "median": 51.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 51.5
     }
    ]
@@ -46,18 +46,18 @@
    "origin": "all",
    "pack": "250g",
    "shops": 5,
-   "offers": 106,
+   "offers": 118,
    "p25": 54.0,
    "median": 54.0,
-   "p75": 58.5,
+   "p75": 67.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
      "median": 54.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 54.0
     }
    ]
@@ -75,11 +75,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
      "median": 38.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 38.0
     }
    ]
@@ -97,11 +97,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
      "median": 44.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 44.0
     }
    ]
@@ -112,18 +112,18 @@
    "origin": "all",
    "pack": "1kg",
    "shops": 13,
-   "offers": 221,
+   "offers": 218,
    "p25": 35.5,
    "median": 52.0,
    "p75": 54.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 58.0
+     "date": "2026-11-24",
+     "median": 54.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 52.0
     }
    ]
@@ -133,20 +133,20 @@
    "segment": "roasted",
    "origin": "all",
    "pack": "250g",
-   "shops": 14,
-   "offers": 278,
-   "p25": 40.0,
-   "median": 58.0,
-   "p75": 64.5,
+   "shops": 16,
+   "offers": 281,
+   "p25": 45.5,
+   "median": 60.0,
+   "p75": 68.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 66.5
+     "date": "2026-11-24",
+     "median": 64.0
     },
     {
-     "date": "2026-11-25",
-     "median": 58.0
+     "date": "2026-12-01",
+     "median": 60.0
     }
    ]
   },
@@ -156,18 +156,18 @@
    "origin": "brazil",
    "pack": "1kg",
    "shops": 10,
-   "offers": 37,
+   "offers": 36,
    "p25": 34.5,
    "median": 40.0,
    "p75": 44.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
      "median": 41.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 40.0
     }
    ]
@@ -178,18 +178,18 @@
    "origin": "brazil",
    "pack": "250g",
    "shops": 10,
-   "offers": 45,
+   "offers": 44,
    "p25": 36.5,
    "median": 45.0,
    "p75": 52.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
      "median": 51.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 45.0
     }
    ]
@@ -207,7 +207,7 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 46.0
     }
    ]
@@ -217,16 +217,16 @@
    "segment": "roasted",
    "origin": "colombia",
    "pack": "250g",
-   "shops": 7,
-   "offers": 33,
+   "shops": 8,
+   "offers": 34,
    "p25": 35.5,
-   "median": 55.5,
-   "p75": 72.5,
+   "median": 60.5,
+   "p75": 69.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
-     "median": 55.5
+     "date": "2026-12-01",
+     "median": 60.5
     }
    ]
   },
@@ -243,7 +243,7 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 53.0
     }
    ]
@@ -257,15 +257,15 @@
    "offers": 67,
    "p25": 51.5,
    "median": 62.0,
-   "p75": 69.5,
+   "p75": 70.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 67.5
+     "date": "2026-11-24",
+     "median": 72.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 62.0
     }
    ]
@@ -275,16 +275,16 @@
    "segment": "roasted",
    "origin": "guatemala",
    "pack": "1kg",
-   "shops": 6,
-   "offers": 19,
-   "p25": 37.0,
-   "median": 46.0,
-   "p75": 56.0,
+   "shops": 5,
+   "offers": 18,
+   "p25": 35.5,
+   "median": 41.0,
+   "p75": 58.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
-     "median": 46.0
+     "date": "2026-12-01",
+     "median": 41.0
     }
    ]
   },
@@ -293,16 +293,16 @@
    "segment": "roasted",
    "origin": "guatemala",
    "pack": "250g",
-   "shops": 6,
-   "offers": 21,
-   "p25": 38.5,
-   "median": 50.0,
-   "p75": 67.0,
+   "shops": 5,
+   "offers": 20,
+   "p25": 35.5,
+   "median": 48.0,
+   "p75": 71.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
-     "median": 50.0
+     "date": "2026-12-01",
+     "median": 48.0
     }
    ]
   },
@@ -311,20 +311,20 @@
    "segment": "roasted",
    "origin": "all",
    "pack": "1kg",
-   "shops": 37,
-   "offers": 930,
-   "p25": 34.5,
-   "median": 51.0,
-   "p75": 55.0,
+   "shops": 38,
+   "offers": 962,
+   "p25": 36.0,
+   "median": 51.5,
+   "p75": 58.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
      "median": 51.5
     },
     {
-     "date": "2026-11-25",
-     "median": 51.0
+     "date": "2026-12-01",
+     "median": 51.5
     }
    ]
   },
@@ -333,20 +333,20 @@
    "segment": "roasted",
    "origin": "all",
    "pack": "250g",
-   "shops": 46,
-   "offers": 1353,
-   "p25": 47.0,
-   "median": 57.5,
+   "shops": 49,
+   "offers": 1396,
+   "p25": 48.5,
+   "median": 60.0,
    "p75": 71.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 58.5
+     "date": "2026-11-24",
+     "median": 59.5
     },
     {
-     "date": "2026-11-25",
-     "median": 57.5
+     "date": "2026-12-01",
+     "median": 60.0
     }
    ]
   },
@@ -357,17 +357,17 @@
    "pack": "1kg",
    "shops": 29,
    "offers": 130,
-   "p25": 30.5,
+   "p25": 31.0,
    "median": 38.0,
    "p75": 44.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 36.5
+     "date": "2026-11-24",
+     "median": 38.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 38.0
     }
    ]
@@ -377,20 +377,20 @@
    "segment": "roasted",
    "origin": "brazil",
    "pack": "250g",
-   "shops": 34,
-   "offers": 153,
-   "p25": 35.0,
-   "median": 43.0,
-   "p75": 53.5,
+   "shops": 33,
+   "offers": 151,
+   "p25": 35.5,
+   "median": 45.5,
+   "p75": 54.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 43.0
+     "date": "2026-11-24",
+     "median": 45.0
     },
     {
-     "date": "2026-11-25",
-     "median": 43.0
+     "date": "2026-12-01",
+     "median": 45.5
     }
    ]
   },
@@ -400,18 +400,18 @@
    "origin": "colombia",
    "pack": "1kg",
    "shops": 23,
-   "offers": 112,
-   "p25": 33.0,
+   "offers": 114,
+   "p25": 34.5,
    "median": 55.5,
    "p75": 66.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 45.5
+     "date": "2026-11-24",
+     "median": 59.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 55.5
     }
    ]
@@ -421,20 +421,20 @@
    "segment": "roasted",
    "origin": "colombia",
    "pack": "250g",
-   "shops": 29,
-   "offers": 246,
-   "p25": 49.5,
-   "median": 70.0,
-   "p75": 80.5,
+   "shops": 30,
+   "offers": 250,
+   "p25": 54.5,
+   "median": 69.0,
+   "p75": 80.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 63.0
+     "date": "2026-11-24",
+     "median": 73.5
     },
     {
-     "date": "2026-11-25",
-     "median": 70.0
+     "date": "2026-12-01",
+     "median": 69.0
     }
    ]
   },
@@ -443,20 +443,20 @@
    "segment": "roasted",
    "origin": "costa_rica",
    "pack": "1kg",
-   "shops": 10,
-   "offers": 50,
-   "p25": 40.0,
-   "median": 57.0,
-   "p75": 73.5,
+   "shops": 12,
+   "offers": 64,
+   "p25": 49.0,
+   "median": 63.0,
+   "p75": 76.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 60.0
+     "date": "2026-11-24",
+     "median": 63.0
     },
     {
-     "date": "2026-11-25",
-     "median": 57.0
+     "date": "2026-12-01",
+     "median": 63.0
     }
    ]
   },
@@ -465,20 +465,20 @@
    "segment": "roasted",
    "origin": "costa_rica",
    "pack": "250g",
-   "shops": 15,
-   "offers": 83,
-   "p25": 61.0,
-   "median": 69.0,
-   "p75": 81.5,
+   "shops": 17,
+   "offers": 96,
+   "p25": 62.0,
+   "median": 70.5,
+   "p75": 86.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 68.5
+     "date": "2026-11-24",
+     "median": 71.0
     },
     {
-     "date": "2026-11-25",
-     "median": 69.0
+     "date": "2026-12-01",
+     "median": 70.5
     }
    ]
   },
@@ -487,20 +487,20 @@
    "segment": "roasted",
    "origin": "el_salvador",
    "pack": "1kg",
-   "shops": 8,
-   "offers": 29,
-   "p25": 42.5,
-   "median": 53.5,
-   "p75": 68.5,
+   "shops": 7,
+   "offers": 28,
+   "p25": 42.0,
+   "median": 63.0,
+   "p75": 74.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 58.0
+     "date": "2026-11-24",
+     "median": 54.0
     },
     {
-     "date": "2026-11-25",
-     "median": 53.5
+     "date": "2026-12-01",
+     "median": 63.0
     }
    ]
   },
@@ -511,62 +511,62 @@
    "pack": "250g",
    "shops": 10,
    "offers": 33,
-   "p25": 57.0,
-   "median": 68.0,
+   "p25": 61.5,
+   "median": 70.0,
    "p75": 86.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
+     "median": 68.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 70.0
+    }
+   ]
+  },
+  {
+   "country": "EU",
+   "segment": "roasted",
+   "origin": "ethiopia",
+   "pack": "1kg",
+   "shops": 26,
+   "offers": 245,
+   "p25": 48.5,
+   "median": 53.0,
+   "p75": 60.0,
+   "change_4w_pct": null,
+   "trend": [
+    {
+     "date": "2026-11-24",
+     "median": 52.5
+    },
+    {
+     "date": "2026-12-01",
+     "median": 53.0
+    }
+   ]
+  },
+  {
+   "country": "EU",
+   "segment": "roasted",
+   "origin": "ethiopia",
+   "pack": "250g",
+   "shops": 38,
+   "offers": 315,
+   "p25": 54.0,
+   "median": 64.0,
+   "p75": 74.5,
+   "change_4w_pct": null,
+   "trend": [
+    {
+     "date": "2026-11-24",
      "median": 65.5
     },
     {
-     "date": "2026-11-25",
-     "median": 68.0
-    }
-   ]
-  },
-  {
-   "country": "EU",
-   "segment": "roasted",
-   "origin": "ethiopia",
-   "pack": "1kg",
-   "shops": 27,
-   "offers": 231,
-   "p25": 40.0,
-   "median": 51.5,
-   "p75": 59.0,
-   "change_4w_pct": null,
-   "trend": [
-    {
-     "date": "2026-11-11",
-     "median": 55.0
-    },
-    {
-     "date": "2026-11-25",
-     "median": 51.5
-    }
-   ]
-  },
-  {
-   "country": "EU",
-   "segment": "roasted",
-   "origin": "ethiopia",
-   "pack": "250g",
-   "shops": 40,
-   "offers": 308,
-   "p25": 50.0,
-   "median": 59.5,
-   "p75": 74.0,
-   "change_4w_pct": null,
-   "trend": [
-    {
-     "date": "2026-11-11",
-     "median": 63.0
-    },
-    {
-     "date": "2026-11-25",
-     "median": 59.5
+     "date": "2026-12-01",
+     "median": 64.0
     }
    ]
   },
@@ -575,20 +575,20 @@
    "segment": "roasted",
    "origin": "guatemala",
    "pack": "1kg",
-   "shops": 21,
-   "offers": 92,
-   "p25": 33.5,
-   "median": 37.5,
-   "p75": 58.0,
+   "shops": 20,
+   "offers": 86,
+   "p25": 34.5,
+   "median": 44.5,
+   "p75": 59.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 41.5
-    },
-    {
-     "date": "2026-11-25",
+     "date": "2026-11-24",
      "median": 37.5
+    },
+    {
+     "date": "2026-12-01",
+     "median": 44.5
     }
    ]
   },
@@ -597,20 +597,20 @@
    "segment": "roasted",
    "origin": "guatemala",
    "pack": "250g",
-   "shops": 23,
-   "offers": 111,
-   "p25": 40.5,
-   "median": 48.0,
-   "p75": 67.5,
+   "shops": 22,
+   "offers": 105,
+   "p25": 41.0,
+   "median": 53.5,
+   "p75": 71.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 51.0
+     "date": "2026-11-24",
+     "median": 49.0
     },
     {
-     "date": "2026-11-25",
-     "median": 48.0
+     "date": "2026-12-01",
+     "median": 53.5
     }
    ]
   },
@@ -619,20 +619,20 @@
    "segment": "roasted",
    "origin": "honduras",
    "pack": "1kg",
-   "shops": 9,
-   "offers": 41,
-   "p25": 30.0,
-   "median": 44.0,
-   "p75": 49.0,
+   "shops": 11,
+   "offers": 45,
+   "p25": 35.0,
+   "median": 48.0,
+   "p75": 50.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 38.5
+     "date": "2026-11-24",
+     "median": 48.0
     },
     {
-     "date": "2026-11-25",
-     "median": 44.0
+     "date": "2026-12-01",
+     "median": 48.0
     }
    ]
   },
@@ -642,19 +642,19 @@
    "origin": "honduras",
    "pack": "250g",
    "shops": 14,
-   "offers": 82,
-   "p25": 40.0,
-   "median": 58.5,
-   "p75": 65.0,
+   "offers": 83,
+   "p25": 54.0,
+   "median": 59.5,
+   "p75": 68.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 59.5
+     "date": "2026-11-24",
+     "median": 56.5
     },
     {
-     "date": "2026-11-25",
-     "median": 58.5
+     "date": "2026-12-01",
+     "median": 59.5
     }
    ]
   },
@@ -663,16 +663,20 @@
    "segment": "roasted",
    "origin": "india",
    "pack": "1kg",
-   "shops": 7,
-   "offers": 14,
-   "p25": 31.5,
-   "median": 35.5,
-   "p75": 49.0,
+   "shops": 6,
+   "offers": 13,
+   "p25": 31.0,
+   "median": 34.0,
+   "p75": 45.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
-     "median": 35.5
+     "date": "2026-11-24",
+     "median": 42.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 34.0
     }
    ]
   },
@@ -681,16 +685,20 @@
    "segment": "roasted",
    "origin": "india",
    "pack": "250g",
-   "shops": 8,
-   "offers": 21,
-   "p25": 35.0,
-   "median": 44.5,
-   "p75": 59.0,
+   "shops": 7,
+   "offers": 20,
+   "p25": 34.5,
+   "median": 40.0,
+   "p75": 53.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
-     "median": 44.5
+     "date": "2026-11-24",
+     "median": 49.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 40.0
     }
    ]
   },
@@ -702,13 +710,17 @@
    "shops": 8,
    "offers": 30,
    "p25": 44.5,
-   "median": 56.0,
+   "median": 57.0,
    "p75": 64.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
+     "date": "2026-11-24",
      "median": 56.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 57.0
     }
    ]
   },
@@ -717,19 +729,19 @@
    "segment": "roasted",
    "origin": "kenya",
    "pack": "1kg",
-   "shops": 14,
-   "offers": 63,
+   "shops": 13,
+   "offers": 61,
    "p25": 48.5,
    "median": 55.0,
-   "p75": 62.5,
+   "p75": 74.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 55.0
+     "date": "2026-11-24",
+     "median": 55.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 55.0
     }
    ]
@@ -740,19 +752,19 @@
    "origin": "kenya",
    "pack": "250g",
    "shops": 18,
-   "offers": 69,
-   "p25": 54.5,
-   "median": 60.5,
-   "p75": 68.5,
+   "offers": 71,
+   "p25": 55.5,
+   "median": 66.0,
+   "p75": 73.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 60.5
+     "date": "2026-11-24",
+     "median": 62.0
     },
     {
-     "date": "2026-11-25",
-     "median": 60.5
+     "date": "2026-12-01",
+     "median": 66.0
     }
    ]
   },
@@ -769,11 +781,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 37.5
+     "date": "2026-11-24",
+     "median": 43.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 43.5
     }
    ]
@@ -791,11 +803,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 44.5
+     "date": "2026-11-24",
+     "median": 56.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 56.0
     }
    ]
@@ -805,20 +817,20 @@
    "segment": "roasted",
    "origin": "nicaragua",
    "pack": "1kg",
-   "shops": 8,
+   "shops": 9,
    "offers": 43,
-   "p25": 42.5,
-   "median": 52.0,
-   "p75": 74.5,
+   "p25": 44.0,
+   "median": 53.0,
+   "p75": 74.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 56.0
+     "date": "2026-11-24",
+     "median": 53.0
     },
     {
-     "date": "2026-11-25",
-     "median": 52.0
+     "date": "2026-12-01",
+     "median": 53.0
     }
    ]
   },
@@ -830,17 +842,17 @@
    "shops": 9,
    "offers": 44,
    "p25": 47.0,
-   "median": 63.5,
+   "median": 63.0,
    "p75": 74.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-24",
      "median": 63.5
     },
     {
-     "date": "2026-11-25",
-     "median": 63.5
+     "date": "2026-12-01",
+     "median": 63.0
     }
    ]
   },
@@ -849,20 +861,20 @@
    "segment": "roasted",
    "origin": "peru",
    "pack": "1kg",
-   "shops": 7,
-   "offers": 20,
-   "p25": 33.5,
-   "median": 35.0,
-   "p75": 49.0,
+   "shops": 8,
+   "offers": 26,
+   "p25": 34.0,
+   "median": 41.5,
+   "p75": 50.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 36.0
+     "date": "2026-11-24",
+     "median": 48.0
     },
     {
-     "date": "2026-11-25",
-     "median": 35.0
+     "date": "2026-12-01",
+     "median": 41.5
     }
    ]
   },
@@ -871,20 +883,20 @@
    "segment": "roasted",
    "origin": "peru",
    "pack": "250g",
-   "shops": 8,
-   "offers": 25,
+   "shops": 9,
+   "offers": 42,
    "p25": 35.5,
-   "median": 45.0,
+   "median": 49.0,
    "p75": 71.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 59.5
+     "date": "2026-11-24",
+     "median": 58.5
     },
     {
-     "date": "2026-11-25",
-     "median": 45.0
+     "date": "2026-12-01",
+     "median": 49.0
     }
    ]
   },
@@ -901,11 +913,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 47.5
+     "date": "2026-11-24",
+     "median": 45.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 47.0
     }
    ]
@@ -923,11 +935,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 53.0
+     "date": "2026-11-24",
+     "median": 52.0
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 52.5
     }
    ]
@@ -937,20 +949,20 @@
    "segment": "roasted",
    "origin": "uganda",
    "pack": "1kg",
-   "shops": 7,
-   "offers": 16,
-   "p25": 34.0,
-   "median": 44.5,
-   "p75": 48.0,
+   "shops": 8,
+   "offers": 17,
+   "p25": 35.0,
+   "median": 45.5,
+   "p75": 47.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 51.0
+     "date": "2026-11-24",
+     "median": 39.5
     },
     {
-     "date": "2026-11-25",
-     "median": 44.5
+     "date": "2026-12-01",
+     "median": 45.5
     }
    ]
   },
@@ -960,19 +972,19 @@
    "origin": "uganda",
    "pack": "250g",
    "shops": 11,
-   "offers": 31,
-   "p25": 48.5,
-   "median": 50.0,
-   "p75": 55.5,
+   "offers": 30,
+   "p25": 49.5,
+   "median": 53.0,
+   "p75": 59.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 52.5
+     "date": "2026-11-24",
+     "median": 49.5
     },
     {
-     "date": "2026-11-25",
-     "median": 50.0
+     "date": "2026-12-01",
+     "median": 53.0
     }
    ]
   },
@@ -982,14 +994,18 @@
    "origin": "all",
    "pack": "250g",
    "shops": 5,
-   "offers": 273,
-   "p25": 57.0,
+   "offers": 275,
+   "p25": 71.0,
    "median": 80.0,
-   "p75": 94.0,
+   "p75": 96.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
+     "date": "2026-11-24",
+     "median": 80.0
+    },
+    {
+     "date": "2026-12-01",
      "median": 80.0
     }
    ]
@@ -1001,13 +1017,17 @@
    "pack": "250g",
    "shops": 5,
    "offers": 96,
-   "p25": 56.5,
+   "p25": 70.5,
    "median": 80.0,
    "p75": 98.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-25",
+     "date": "2026-11-24",
+     "median": 80.0
+    },
+    {
+     "date": "2026-12-01",
      "median": 80.0
     }
    ]
@@ -1018,19 +1038,19 @@
    "origin": "all",
    "pack": "1kg",
    "shops": 9,
-   "offers": 317,
-   "p25": 31.5,
-   "median": 32.5,
-   "p75": 37.0,
+   "offers": 315,
+   "p25": 32.5,
+   "median": 34.5,
+   "p75": 38.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 37.5
+     "date": "2026-11-24",
+     "median": 32.5
     },
     {
-     "date": "2026-11-25",
-     "median": 32.5
+     "date": "2026-12-01",
+     "median": 34.5
     }
    ]
   },
@@ -1040,19 +1060,19 @@
    "origin": "all",
    "pack": "250g",
    "shops": 10,
-   "offers": 364,
-   "p25": 36.0,
-   "median": 45.0,
-   "p75": 54.0,
+   "offers": 349,
+   "p25": 39.0,
+   "median": 47.5,
+   "p75": 58.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 53.0
+     "date": "2026-11-24",
+     "median": 48.0
     },
     {
-     "date": "2026-11-25",
-     "median": 45.0
+     "date": "2026-12-01",
+     "median": 47.5
     }
    ]
   },
@@ -1063,18 +1083,18 @@
    "pack": "1kg",
    "shops": 9,
    "offers": 48,
-   "p25": 27.5,
-   "median": 29.5,
+   "p25": 28.0,
+   "median": 30.5,
    "p75": 31.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 31.0
+     "date": "2026-11-24",
+     "median": 29.5
     },
     {
-     "date": "2026-11-25",
-     "median": 29.5
+     "date": "2026-12-01",
+     "median": 30.5
     }
    ]
   },
@@ -1085,18 +1105,18 @@
    "pack": "250g",
    "shops": 9,
    "offers": 49,
-   "p25": 31.0,
-   "median": 34.0,
-   "p75": 35.0,
+   "p25": 31.5,
+   "median": 35.0,
+   "p75": 38.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 35.5
+     "date": "2026-11-24",
+     "median": 34.0
     },
     {
-     "date": "2026-11-25",
-     "median": 34.0
+     "date": "2026-12-01",
+     "median": 35.0
     }
    ]
   },
@@ -1106,19 +1126,19 @@
    "origin": "colombia",
    "pack": "1kg",
    "shops": 7,
-   "offers": 36,
-   "p25": 27.5,
-   "median": 32.5,
-   "p75": 39.0,
+   "offers": 39,
+   "p25": 32.5,
+   "median": 38.0,
+   "p75": 52.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 34.5
+     "date": "2026-11-24",
+     "median": 32.5
     },
     {
-     "date": "2026-11-25",
-     "median": 32.5
+     "date": "2026-12-01",
+     "median": 38.0
     }
    ]
   },
@@ -1128,19 +1148,19 @@
    "origin": "colombia",
    "pack": "250g",
    "shops": 9,
-   "offers": 52,
-   "p25": 36.5,
-   "median": 49.5,
-   "p75": 61.5,
+   "offers": 50,
+   "p25": 50.0,
+   "median": 60.5,
+   "p75": 77.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 44.5
+     "date": "2026-11-24",
+     "median": 56.0
     },
     {
-     "date": "2026-11-25",
-     "median": 49.5
+     "date": "2026-12-01",
+     "median": 60.5
     }
    ]
   },
@@ -1149,20 +1169,20 @@
    "segment": "roasted",
    "origin": "costa_rica",
    "pack": "250g",
-   "shops": 6,
-   "offers": 21,
-   "p25": 58.0,
-   "median": 65.0,
-   "p75": 77.0,
+   "shops": 5,
+   "offers": 17,
+   "p25": 61.5,
+   "median": 70.5,
+   "p75": 79.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 70.0
+     "date": "2026-11-24",
+     "median": 68.5
     },
     {
-     "date": "2026-11-25",
-     "median": 65.0
+     "date": "2026-12-01",
+     "median": 70.5
     }
    ]
   },
@@ -1170,65 +1190,65 @@
    "country": "PL",
    "segment": "roasted",
    "origin": "ethiopia",
+   "pack": "1kg",
+   "shops": 6,
+   "offers": 65,
+   "p25": 39.5,
+   "median": 48.5,
+   "p75": 53.0,
+   "change_4w_pct": null,
+   "trend": [
+    {
+     "date": "2026-11-24",
+     "median": 38.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 48.5
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "segment": "roasted",
+   "origin": "ethiopia",
+   "pack": "250g",
+   "shops": 9,
+   "offers": 70,
+   "p25": 47.5,
+   "median": 58.0,
+   "p75": 62.5,
+   "change_4w_pct": null,
+   "trend": [
+    {
+     "date": "2026-11-24",
+     "median": 53.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 58.0
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "segment": "roasted",
+   "origin": "guatemala",
    "pack": "1kg",
    "shops": 7,
-   "offers": 63,
-   "p25": 36.0,
-   "median": 38.0,
-   "p75": 46.5,
+   "offers": 23,
+   "p25": 31.5,
+   "median": 32.5,
+   "p75": 36.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 53.5
-    },
-    {
-     "date": "2026-11-25",
-     "median": 38.0
-    }
-   ]
-  },
-  {
-   "country": "PL",
-   "segment": "roasted",
-   "origin": "ethiopia",
-   "pack": "250g",
-   "shops": 10,
-   "offers": 73,
-   "p25": 46.5,
-   "median": 52.5,
-   "p75": 59.5,
-   "change_4w_pct": null,
-   "trend": [
-    {
-     "date": "2026-11-11",
-     "median": 61.0
-    },
-    {
-     "date": "2026-11-25",
-     "median": 52.5
-    }
-   ]
-  },
-  {
-   "country": "PL",
-   "segment": "roasted",
-   "origin": "guatemala",
-   "pack": "1kg",
-   "shops": 8,
-   "offers": 29,
-   "p25": 32.0,
-   "median": 33.0,
-   "p75": 35.5,
-   "change_4w_pct": null,
-   "trend": [
-    {
-     "date": "2026-11-11",
-     "median": 34.5
-    },
-    {
-     "date": "2026-11-25",
+     "date": "2026-11-24",
      "median": 33.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 32.5
     }
    ]
   },
@@ -1237,19 +1257,19 @@
    "segment": "roasted",
    "origin": "guatemala",
    "pack": "250g",
-   "shops": 8,
-   "offers": 33,
-   "p25": 38.0,
+   "shops": 7,
+   "offers": 27,
+   "p25": 39.5,
    "median": 40.5,
-   "p75": 42.0,
+   "p75": 42.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 41.5
+     "date": "2026-11-24",
+     "median": 39.5
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-12-01",
      "median": 40.5
     }
    ]
@@ -1258,21 +1278,43 @@
    "country": "PL",
    "segment": "roasted",
    "origin": "honduras",
+   "pack": "1kg",
+   "shops": 5,
+   "offers": 16,
+   "p25": 30.0,
+   "median": 32.5,
+   "p75": 38.0,
+   "change_4w_pct": null,
+   "trend": [
+    {
+     "date": "2026-11-24",
+     "median": 30.0
+    },
+    {
+     "date": "2026-12-01",
+     "median": 32.5
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "segment": "roasted",
+   "origin": "honduras",
    "pack": "250g",
-   "shops": 7,
+   "shops": 6,
    "offers": 18,
-   "p25": 32.0,
-   "median": 36.5,
+   "p25": 34.0,
+   "median": 45.0,
    "p75": 55.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 45.5
+     "date": "2026-11-24",
+     "median": 37.0
     },
     {
-     "date": "2026-11-25",
-     "median": 36.5
+     "date": "2026-12-01",
+     "median": 45.0
     }
    ]
   },
@@ -1281,20 +1323,20 @@
    "segment": "roasted",
    "origin": "kenya",
    "pack": "250g",
-   "shops": 7,
-   "offers": 18,
-   "p25": 52.5,
-   "median": 55.5,
-   "p75": 58.0,
+   "shops": 6,
+   "offers": 16,
+   "p25": 53.5,
+   "median": 56.5,
+   "p75": 60.5,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-11",
-     "median": 55.0
+     "date": "2026-11-24",
+     "median": 54.5
     },
     {
-     "date": "2026-11-25",
-     "median": 55.5
+     "date": "2026-12-01",
+     "median": 56.5
     }
    ]
   }
