@@ -8,6 +8,10 @@ Example prompts:
 - *"Our 2.5 kg bag of milk chocolate callets costs 65 EUR in France. Fair price?"*
 - *"A 70 g bar of white chocolate at 24 PLN in Poland — cheap or expensive?"*
 
+## Read it before you install
+
+No code, no scripts, no telemetry — only instructions and one public data file. This plugin contains a text instruction (`skills/*/SKILL.md`), this README, a licence, an icon and `data/index.json`. It installs nothing, runs nothing at the start of a session, reads no files on your computer and asks the AI to hide nothing from you. Open the zip and read it in a minute before you install.
+
 ## What it does
 
 The plugin adds one skill. When you ask about a chocolate price, Claude:
