@@ -12,7 +12,7 @@
    "name": "Coffee",
    "url": "https://coffee.eupriceindex.com/",
    "data_url": "https://coffee.eupriceindex.com/index.json",
-   "freq": "weekly",
+   "freq": "daily",
    "desc": "Specialty coffee €/kg by country and origin + Eurostat coffee inflation"
   },
   {
