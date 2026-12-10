@@ -30,11 +30,11 @@
    "desc": "Prices collected daily across the EU. Public page in preparation."
   },
   {
-   "name": "Cosmetics",
-   "url": "",
-   "data_url": "",
-   "freq": "",
-   "desc": "Prices collected daily in PL, DE, FR, IT, ES (+ K-beauty across the EU). Public page in preparation."
+   "name": "Beauty & perfume",
+   "url": "https://beauty.eupriceindex.com/",
+   "data_url": "https://beauty.eupriceindex.com/index.json",
+   "freq": "daily",
+   "desc": "The same perfumes and skincare in Poland, Germany, France, Italy and Spain: price level by country, category and brand"
   },
   {
    "name": "Pet food",
