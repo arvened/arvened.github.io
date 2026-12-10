@@ -38,10 +38,10 @@
   },
   {
    "name": "Pet food",
-   "url": "",
-   "data_url": "",
-   "freq": "",
-   "desc": "Prices collected daily in PL, DE, FR, IT, ES. Public page in preparation."
+   "url": "https://petfood.eupriceindex.com/",
+   "data_url": "https://petfood.eupriceindex.com/index.json",
+   "freq": "daily",
+   "desc": "The same products priced in Germany, France, Italy and Spain: price level by country, by type of food and by brand"
   }
  ]
 }
