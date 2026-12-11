@@ -49,7 +49,7 @@ def url(lang, page):
 def build(lang, page):
     t = T[lang]
     nav = (f'<nav><b><a href="{url(lang, "home")}">EU Price Index</a></b>'
-           f'<a href="{url(lang, "brands")}">{t["nav_brands"]}</a><a href="{url(lang, "sample-report")}">{t["nav_sample"]}</a>'
+           f'<a href="{url(lang, "brands")}">{t["nav_brands"]}</a><a href="https://check.eupriceindex.com/"><b>{t["nav_check"]}</b></a><a href="{url(lang, "sample-report")}">{t["nav_sample"]}</a>'
            f'<a href="/chocolate/">{t["nav_choc"]}</a><a href="https://coffee.eupriceindex.com/">{t["nav_coffee"]}</a>'
            f'<a href="https://petfood.eupriceindex.com/">{t["nav_pet"]}</a><a href="https://beauty.eupriceindex.com/">{t["nav_beauty"]}</a><a href="/editorial-policy/">{t["nav_method"]}</a></nav>')
     langs = '<div class="langs">' + ''.join(
