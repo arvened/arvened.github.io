@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "unit": "EUR per kg, median",
  "shops": {
   "PL": 7,
@@ -11,15 +11,15 @@
    "country": "PL",
    "type": "dark",
    "format": "bar",
-   "eur_kg": 77.45,
+   "eur_kg": 77.28,
    "shops": 6,
-   "products": 605
+   "products": 608
   },
   {
    "country": "PL",
    "type": "dark",
    "format": "bulk",
-   "eur_kg": 33.3,
+   "eur_kg": 33.23,
    "shops": 4,
    "products": 126
   },
@@ -27,15 +27,15 @@
    "country": "PL",
    "type": "milk",
    "format": "bar",
-   "eur_kg": 51.45,
-   "shops": 6,
-   "products": 391
+   "eur_kg": 76.88,
+   "shops": 5,
+   "products": 389
   },
   {
    "country": "PL",
    "type": "milk",
    "format": "bulk",
-   "eur_kg": 26.74,
+   "eur_kg": 26.68,
    "shops": 3,
    "products": 88
   },
@@ -77,7 +77,7 @@
    "format": "bar",
    "eur_kg": 73.5,
    "shops": 8,
-   "products": 179
+   "products": 180
   },
   {
    "country": "FR",
@@ -140,6 +140,6 @@
   "Slovenia": -8.4,
   "Slovakia": -12.1
  },
- "cocoa_futures_30d_pct": 6.9,
+ "cocoa_futures_30d_pct": 9.2,
  "policy": "policy.html"
 }
