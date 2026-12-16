@@ -53,7 +53,7 @@ HOME_CSS = '''<style>.game{margin:.4em 0 1.6em}.kick{display:inline-block;font-s
 .verdict{font-weight:700;font-size:1.05rem;margin:.2em 0}.res p{margin:.35em 0}
 .gcard .cta{width:100%;border:0;font:inherit;font-weight:700;font-size:1rem;padding:14px;cursor:pointer;margin-top:.4em}
 .brand{background:var(--acc);color:var(--bg);border-radius:14px;padding:18px 16px;margin:0 0 1em;transition:opacity .4s,transform .4s}
-.brand h2{margin:0 0 .3em;font-size:1.4rem}.brand a{color:var(--bg)}.brand .cta{background:var(--bg);color:var(--acc);font-size:1.05rem}.brand .free{font-size:.92rem;margin-bottom:0}
+.brand h2{margin:0 0 .3em;font-size:1.4rem}.brand a{color:var(--bg)}.brand .cta{background:var(--bg);color:var(--acc);font-size:1.05rem}.brand .free{font-size:.92rem;margin-bottom:0}.brand .diff{font-size:.95rem}.brand .cnt{font-size:.85rem;opacity:.85}
 .brand.wait{display:none}.brand.pop{animation:pop .5s ease}@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .tabs{display:flex;gap:6px;margin:.6em 0}.tabs button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
@@ -117,7 +117,8 @@ function draw(){var m=M[cur],shown={},bx=[9,9,0,0];svg.textContent='';
  sel=null;$('mi').textContent=S.m_tap;$('mu').textContent=fmt(S.m_upd,{date:day(m.u)});$('ms').href=m.page}
 Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(b){b.addEventListener('click',function(){
  cur=b.getAttribute('data-n');Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(o){o.setAttribute('aria-selected',o===b?'true':'false')});draw()})});
-draw();
+function cnt(){var t=M.beauty.tot;$('bc').textContent=t?fmt(S.d_count,{date:day(M.beauty.u),s:t[0],c:t[1]}):''}
+draw();cnt();
 /* live refresh from the public indexes; the built-in snapshot stays if anything fails */
 Object.keys(M).forEach(function(n){var ctl=window.AbortController?new AbortController():null;var to=setTimeout(function(){ctl&&ctl.abort()},4000);
  fetch(M[n].data,{cache:'no-store',signal:ctl?ctl.signal:undefined}).then(function(r){return r.json()}).then(function(j){clearTimeout(to);
@@ -125,7 +126,10 @@ Object.keys(M).forEach(function(n){var ctl=window.AbortController?new AbortContr
   var old={};M[n].c.forEach(function(c){old[c[0]]=c[2]});
   var c=j.countries.filter(function(x){return x&&x.published===true&&typeof x.index_pct==='number'}).map(function(x){
    var s=x.shops_matched!=null?x.shops_matched:x.matched_shops!=null?x.matched_shops:(j.updated===M[n].u?old[x.code]:null);return [x.code,x.index_pct,s==null?null:s]});
-  if(c.length){M[n].c=c;M[n].u=j.updated;if(n===cur)draw()}}).catch(function(){})});
+  var all=j.countries.every(function(x){return typeof x.shops_collected==='number'});
+  if(n==='beauty'&&all&&j.countries.length)M.beauty.tot=[j.countries.reduce(function(a,x){return a+x.shops_collected},0),j.countries.length];
+  else if(n==='beauty'&&j.updated!==M.beauty.u)M.beauty.tot=null;
+  if(c.length){M[n].c=c;M[n].u=j.updated;if(n===cur)draw()}if(n==='beauty')cnt()}).catch(function(){})});
 })();
 </script>'''
 
