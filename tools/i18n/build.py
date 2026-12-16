@@ -15,7 +15,7 @@ CSS = '''<style>:root{--fg:#1d1d1f;--mut:#6b6b70;--bg:#fff;--card:#f6f4f1;--line
 *{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.6rem;line-height:1.25;margin:.2em 0}
 h2{font-size:1.15rem;margin:2em 0 .5em}.mut{color:var(--mut);font-size:.9rem}a{color:var(--acc)}
-nav{font-size:.9rem;margin-bottom:.4em}nav a{margin-right:14px;text-decoration:none}nav b a{color:var(--fg)}
+nav{font-size:.9rem;margin-bottom:.4em;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{text-decoration:none;white-space:nowrap}nav b a{color:var(--fg)}
 .langs{font-size:.8rem;margin-bottom:1.5em;color:var(--mut)}.langs a{margin-right:8px;text-decoration:none}.langs b{margin-right:8px;color:var(--fg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:1em}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;color:var(--fg);text-decoration:none}
@@ -40,6 +40,94 @@ HOME_JS = '''<script>
  g.innerHTML=cards.join('')}catch(e){/* keep the static cards */}})();
 </script>'''
 
+
+HOME_CSS = '''<style>.game{margin:.4em 0 1.6em}.kick{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
+.game h1{font-size:1.9rem;margin:.15em 0 .3em}.q{margin:0 0 1em}
+.gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.gtop{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}.prod{font-size:1.25rem;font-weight:700;line-height:1.3;margin:.5em 0 .8em}
+.sl{display:block;margin-bottom:1em}.sl[hidden]{display:none}.sl output{float:right;font-size:1.6rem;font-weight:800;color:var(--acc);line-height:1}
+.sl input{display:block;width:100%;margin:.9em 0 .2em;height:36px;accent-color:var(--acc)}
+.res .bars{display:grid;gap:10px;margin-bottom:.8em}.res .bars div{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:10px}
+.res .bars b{font-size:1.2rem}.res .bars b.big{font-size:2rem;color:var(--acc)}
+.res .bars i{position:absolute;left:0;bottom:0;height:6px;border-radius:3px;background:var(--line);transition:width .6s ease}.res .bars div:last-child i{background:var(--acc)}
+.verdict{font-weight:700;font-size:1.05rem;margin:.2em 0}.res p{margin:.35em 0}
+.gcard .cta{width:100%;border:0;font:inherit;font-weight:700;font-size:1rem;padding:14px;cursor:pointer;margin-top:.4em}
+.brand{background:var(--acc);color:var(--bg);border-radius:14px;padding:18px 16px;margin:0 0 1em;transition:opacity .4s,transform .4s}
+.brand h2{margin:0 0 .3em;font-size:1.4rem}.brand a{color:var(--bg)}.brand .cta{background:var(--bg);color:var(--acc);font-size:1.05rem}.brand .free{font-size:.92rem;margin-bottom:0}
+.brand.wait{display:none}.brand.pop{animation:pop .5s ease}@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.tabs{display:flex;gap:6px;margin:.6em 0}.tabs button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.map svg{display:block;width:100%;max-width:460px;margin:0 auto}.map text{font:600 11px system-ui,sans-serif;fill:var(--fg);pointer-events:none}.map text.v{font-weight:400;font-size:10px}
+.map rect{cursor:pointer;stroke:var(--bg);stroke-width:2}.map rect.on{stroke:var(--fg)}.map circle{fill:var(--line)}
+.leg{display:flex;align-items:center;justify-content:center;gap:8px;font-size:.8rem;color:var(--mut);margin-top:6px}
+.leg .bar{width:120px;height:8px;border-radius:4px;background:linear-gradient(90deg,hsl(172 60% 38%),var(--line),hsl(14 78% 52%))}
+#mi{font-weight:600;min-height:1.6em}
+@media(prefers-reduced-motion:reduce){.brand.pop{animation:none}.res .bars i{transition:none}}</style>'''
+
+GAME_JS = '''<script>
+(function(){
+var D=JSON.parse(document.getElementById('gdata').textContent),S=D.s,L=D.lang;
+var $=function(i){return document.getElementById(i)};
+var fmt=function(t,o){return t.replace(/\\{(\\w+)\\}/g,function(m,k){return o[k]!=null?o[k]:m})};
+var cn;try{cn=new Intl.DisplayNames([L],{type:'region'})}catch(e){}
+var cname=function(c){try{return cn?cn.of(c):c}catch(e){return c}};
+var eur=function(v){try{return new Intl.NumberFormat(L,{style:'currency',currency:'EUR'}).format(v)}catch(e){return '€'+v}};
+var day=function(d){try{return new Intl.DateTimeFormat(L,{day:'numeric',month:'long',year:'numeric'}).format(new Date(d+'T12:00:00Z'))}catch(e){return d}};
+var pct=function(p){return (p>0?'+':p<0?'−':'±')+Math.abs(p).toFixed(1).replace('.0','')+'%'};
+/* ---- game ---- */
+var R=D.r.slice(),rest=R.slice(1);for(var i=rest.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=rest[i];rest[i]=rest[j];rest[j]=x}
+R=[R[0]].concat(rest);var k=0,done=false,gs=$('gs'),go=$('go'),gb=$('gb'),gr=$('gr');
+function show(){var r=R[k];done=false;$('gi').textContent=fmt(S.of,{i:k+1,n:R.length});
+ $('gn').textContent=fmt(r.k==='shops'?S.hint_s:S.hint_c,{n:r.n});$('gp').textContent=r.t;
+ gs.disabled=false;gs.value=25;go.textContent='+25%';gr.hidden=true;$('gl').hidden=false;gb.textContent=S.check}
+gs.addEventListener('input',function(){go.textContent='+'+gs.value+'%'});
+gb.addEventListener('click',function(){
+ if(done){k=(k+1)%R.length;show();gs.focus();return}
+ var r=R[k],g=Math.round((r.hi/r.lo-1)*100),y=+gs.value;done=true;gs.disabled=true;$('gl').hidden=true;
+ $('gy').textContent='+'+y+'%';$('gx').textContent='+'+g+'%';
+ $('gby').style.width='0';$('gbx').style.width='0';
+ $('gv').textContent=Math.abs(y-g)<=10?S.close:(y<g?S.more:S.less);
+ var o={lo:eur(r.lo),hi:eur(r.hi),lc:cname(r.lc),hc:cname(r.hc)};
+ $('ga').textContent=fmt(r.k==='shops'?S.ans_s:S.ans_c,o);$('gd').textContent=fmt(S.checked,{date:day(r.d)});
+ gr.hidden=false;gb.textContent=S.next;
+ requestAnimationFrame(function(){requestAnimationFrame(function(){var m=Math.max(150,g,y);$('gby').style.width=(y/m*100)+'%';$('gbx').style.width=(g/m*100)+'%'})});
+ var b=$('brand');if(b.classList.contains('wait')){b.classList.remove('wait');b.classList.add('pop')}
+});
+$('brand').classList.add('wait');show();
+/* ---- map: only countries that 5+ shops back ---- */
+var G={FI:[5,0],SE:[4,1],EE:[5,1],IE:[0,2],DK:[3,2],LV:[5,2],BE:[1,3],NL:[2,3],DE:[3,3],PL:[4,3],LT:[5,3],
+ FR:[1,4],LU:[2,4],CZ:[3,4],SK:[4,4],PT:[0,5],ES:[1,5],AT:[3,5],HU:[4,5],RO:[5,5],IT:[2,6],SI:[3,6],HR:[4,6],BG:[5,6],MT:[2,7],GR:[5,7],CY:[6,7]};
+var M=D.m,cur='beauty',svg=$('map'),NS='http://www.w3.org/2000/svg',sel=null;
+function el(t,a){var e=document.createElementNS(NS,t);for(var q in a)e.setAttribute(q,a[q]);return e}
+function col(p){if(Math.abs(p)<1)return 'var(--line)';var s=Math.min(Math.abs(p)/15,1),l=62-s*22;return p<0?'hsl(172 60% '+l+'%)':'hsl(14 78% '+(l+6)+'%)'}
+function info(c){var n=c[2];$('mi').textContent=fmt(n!=null?S.m_info:S.m_info0,{c:cname(c[0]),p:pct(c[1]),n:n})}
+function draw(){var m=M[cur],shown={},bx=[9,9,0,0];svg.textContent='';
+ m.c.forEach(function(c){if(G[c[0]]&&c[1]!=null&&(c[2]==null||c[2]>=5)){shown[c[0]]=c;var q=G[c[0]];bx=[Math.min(bx[0],q[0]),Math.min(bx[1],q[1]),Math.max(bx[2],q[0]),Math.max(bx[3],q[1])]}});
+ if(bx[2]-bx[0]<3){bx[0]=Math.max(0,bx[0]-1);bx[2]=bx[2]+1}
+ svg.setAttribute('viewBox',(bx[0]*50)+' '+(bx[1]*50)+' '+((bx[2]-bx[0]+1)*50+4)+' '+((bx[3]-bx[1]+1)*50+4));
+ Object.keys(G).forEach(function(code){var x=G[code][0]*50+2,y=G[code][1]*50+2,c=shown[code];
+  if(!c&&(G[code][0]<bx[0]||G[code][0]>bx[2]||G[code][1]<bx[1]||G[code][1]>bx[3]))return;
+  if(!c){svg.appendChild(el('circle',{cx:x+23,cy:y+23,r:3}));return}
+  var g=el('g',{tabindex:'0',role:'button','aria-label':cname(code)+' '+pct(c[1])}),r=el('rect',{x:x,y:y,width:46,height:46,rx:8,fill:col(c[1])});
+  var t1=el('text',{x:x+23,y:y+20,'text-anchor':'middle'}),t2=el('text',{x:x+23,y:y+35,'text-anchor':'middle','class':'v'});
+  t1.textContent=code;t2.textContent=pct(c[1]);g.appendChild(r);g.appendChild(t1);g.appendChild(t2);
+  var pick=function(){if(sel)sel.classList.remove('on');r.classList.add('on');sel=r;info(c)};
+  g.addEventListener('click',pick);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}});
+  svg.appendChild(g)});
+ sel=null;$('mi').textContent=S.m_tap;$('mu').textContent=fmt(S.m_upd,{date:day(m.u)});$('ms').href=m.page}
+Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(b){b.addEventListener('click',function(){
+ cur=b.getAttribute('data-n');Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(o){o.setAttribute('aria-selected',o===b?'true':'false')});draw()})});
+draw();
+/* live refresh from the public indexes; the built-in snapshot stays if anything fails */
+Object.keys(M).forEach(function(n){var ctl=window.AbortController?new AbortController():null;var to=setTimeout(function(){ctl&&ctl.abort()},4000);
+ fetch(M[n].data,{cache:'no-store',signal:ctl?ctl.signal:undefined}).then(function(r){return r.json()}).then(function(j){clearTimeout(to);
+  if(!j||!j.updated||!Array.isArray(j.countries)||j.updated<M[n].u)return;
+  var old={};M[n].c.forEach(function(c){old[c[0]]=c[2]});
+  var c=j.countries.filter(function(x){return x&&x.published===true&&typeof x.index_pct==='number'}).map(function(x){
+   var s=x.shops_matched!=null?x.shops_matched:x.matched_shops!=null?x.matched_shops:(j.updated===M[n].u?old[x.code]:null);return [x.code,x.index_pct,s==null?null:s]});
+  if(c.length){M[n].c=c;M[n].u=j.updated;if(n===cur)draw()}}).catch(function(){})});
+})();
+</script>'''
 
 def url(lang, page):
     base = '' if lang == 'en' else '/' + lang
@@ -67,7 +155,7 @@ def build(lang, page):
     js = ''
     if page == 'home':
         import json
-        js = HOME_JS % json.dumps(t['js'], ensure_ascii=False)
+        js = GAME_JS + HOME_JS % json.dumps(t['js'], ensure_ascii=False)
     html = f'''<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8">
 <script>if(location.protocol==="http:"&&location.hostname!=="localhost")location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
@@ -75,7 +163,7 @@ def build(lang, page):
 <link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#5a3a22"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="EU Prices"><script>if("serviceWorker"in navigator)addEventListener("load",function(){{navigator.serviceWorker.register("/sw.js")}})</script>
 <title>{title}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="https://eupriceindex.com{url(lang, page)}">{alts}
-{CSS}</head><body><main>
+{CSS}{HOME_CSS if page == 'home' else ''}</head><body><main>
 {nav}
 {langs}
 {body}

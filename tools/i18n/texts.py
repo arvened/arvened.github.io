@@ -142,20 +142,185 @@ HOME = {
 }
 
 
+# ---------------- home: «Guess the gap» game + Europe map ----------------
+# Real prices only. Brands and shops are never named: each round has a plain product description.
+# kind='countries': lo/hi are the typical price (median of the shops) of the same product in two countries,
+#   from the "examples" of the public index on the date given. kind='shops': cheapest and dearest shop
+#   from the sample report (/sample-report/), same date as that report.
+# To refresh: copy new prices and the date from the index JSON, keep the descriptions brand-free, rebuild.
+ROUNDS = [
+ dict(kind='countries', date='2026-12-16', n=7, lo=('DE', 72.45), hi=('FR', 124.90),
+      label=dict(en="Women's eau de parfum, 80 ml", de='Damen-Eau-de-Parfum, 80 ml', fr='Eau de parfum femme, 80 ml',
+                 es='Eau de parfum de mujer, 80 ml', it='Eau de parfum donna, 80 ml', pl='Woda perfumowana damska, 80 ml')),
+ dict(kind='shops', date='2026-12-07', n=3, lo=('DE', 19.49), hi=('FR', 35.49), label='SR0'),
+ dict(kind='countries', date='2026-12-16', n=7, lo=('FR', 14.37), hi=('DK', 27.02),
+      label=dict(en='Face toner, 210 ml', de='Gesichtswasser, 210 ml', fr='Lotion tonique visage, 210 ml',
+                 es='Tónico facial, 210 ml', it='Tonico viso, 210 ml', pl='Tonik do twarzy, 210 ml')),
+ dict(kind='countries', date='2026-12-16', n=2, lo=('PL', 28.64), hi=('DE', 37.24),
+      label=dict(en='Light dry dog food, 12.5 kg', de='Hunde-Trockenfutter light, 12,5 kg', fr='Croquettes chien light, 12,5 kg',
+                 es='Pienso light para perros, 12,5 kg', it='Crocchette light per cani, 12,5 kg', pl='Sucha karma light dla psa, 12,5 kg')),
+ dict(kind='countries', date='2026-12-16', n=7, lo=('NL', 58.59), hi=('BE', 105.20),
+      label=dict(en="Men's parfum, 50 ml", de='Herren-Parfum, 50 ml', fr='Parfum homme, 50 ml',
+                 es='Perfume de hombre, 50 ml', it='Profumo uomo, 50 ml', pl='Perfumy męskie, 50 ml')),
+ dict(kind='countries', date='2026-12-16', n=3, lo=('ES', 74.99), hi=('FR', 78.07),
+      label=dict(en='Dry food for neutered cats, 10 kg', de='Trockenfutter für kastrierte Katzen, 10 kg', fr='Croquettes chat stérilisé, 10 kg',
+                 es='Pienso para gatos esterilizados, 10 kg', it='Crocchette per gatti sterilizzati, 10 kg', pl='Sucha karma dla kotów sterylizowanych, 10 kg')),
+ dict(kind='countries', date='2026-12-16', n=7, lo=('DE', 53.87), hi=('IE', 82.00),
+      label=dict(en="Women's eau de parfum, 30 ml", de='Damen-Eau-de-Parfum, 30 ml', fr='Eau de parfum femme, 30 ml',
+                 es='Eau de parfum de mujer, 30 ml', it='Eau de parfum donna, 30 ml', pl='Woda perfumowana damska, 30 ml')),
+ dict(kind='shops', date='2026-12-07', n=3, lo=('DE', 54.99), hi=('FR', 78.99), label='SR5'),
+ dict(kind='countries', date='2026-12-16', n=2, lo=('PL', 27.98), hi=('DE', 33.49),
+      label=dict(en='Wet dog food with chicken, 12 × 800 g', de='Hunde-Nassfutter mit Huhn, 12 × 800 g', fr='Pâtée chien au poulet, 12 × 800 g',
+                 es='Comida húmeda para perros con pollo, 12 × 800 g', it='Umido per cani al pollo, 12 × 800 g', pl='Mokra karma dla psa z kurczakiem, 12 × 800 g')),
+]
+
+# Country level of the same products vs the average of the countries shown (public indexes, 16 Dec 2026).
+# Only countries with 5+ shops (the indexes publish nothing below that). The page refreshes these live.
+MAP_SNAP = {
+ 'beauty': dict(updated='2026-12-16', data='https://beauty.eupriceindex.com/index.json', page='https://beauty.eupriceindex.com/',
+                c=[('DE', -0.2, 42), ('IT', 0.0, 37), ('PL', -4.4, 21), ('FR', 0.0, 16), ('NL', 0.0, 21), ('ES', -0.9, 8), ('BE', 8.2, 5),
+                   ('RO', -10.8, 6), ('LT', 2.8, 9), ('DK', 14.9, 9), ('IE', 8.4, 7), ('CZ', 1.0, 5)]),
+ 'petfood': dict(updated='2026-12-16', data='https://petfood.eupriceindex.com/index.json', page='https://petfood.eupriceindex.com/',
+                 c=[('DE', -3.0, 10), ('FR', 9.9, 7), ('ES', 5.3, 6), ('PL', -6.0, 5)]),
+}
+
+GAME = {
+ 'en': dict(title='Guess the price gap — EU Price Index',
+   desc='The same product, different shops across the EU. Guess how far apart the prices are, on real prices with the date checked. Brands: first report free.',
+   kicker='Game · real prices', h1='Guess the price gap',
+   q='The same product in online shops across the EU. How much dearer is it at the top than at the bottom?',
+   hint_c='Typical price compared in {n} countries', hint_s='Sold by {n} shops we compared',
+   check='Show the answer', next='Next product', of='{i} of {n}', you='Your guess', real='Real gap',
+   close='Spot on.', more='The gap is bigger than you thought.', less='Smaller than you thought this time.',
+   ans_c='Typical price {lo} in {lc}, {hi} in {hc} (median of the shops in each country).',
+   ans_s='Cheapest shop {lo} ({lc}), dearest shop {hi} ({hc}).', checked='Prices checked {date}.',
+   b_h='And your brand?', b_p='Your products may have gaps like this too. See where they sell cheapest and dearest, shop by shop.',
+   b_btn='Check my brand', b_free='First report free', b_tiers='Then €199, €399 or €599 a month.', b_more='Plans and sample report',
+   m_h='Where Europe is dearer and cheaper', m_p='The same products, country by country, compared with the average of the countries shown. A country appears only when 5 or more shops back its figure.',
+   m_beauty='Beauty', m_pet='Pet food', m_lo='cheaper', m_hi='dearer', m_tap='Tap a country.',
+   m_info='{c}: {p} vs the average · {n} shops', m_info0='{c}: {p} vs the average', m_upd='Data from {date}.', m_src='Full index'),
+ 'de': dict(title='Preisabstand raten — EU Price Index',
+   desc='Dasselbe Produkt, verschiedene Shops in der EU. Raten Sie, wie weit die Preise auseinanderliegen – echte Preise mit Prüfdatum. Für Marken: erster Bericht kostenlos.',
+   kicker='Spiel · echte Preise', h1='Raten Sie den Preisabstand',
+   q='Dasselbe Produkt in Onlineshops der EU. Um wie viel ist es am teuersten Ort teurer als am günstigsten?',
+   hint_c='Typischer Preis in {n} Ländern verglichen', hint_s='Von {n} verglichenen Shops geführt',
+   check='Antwort zeigen', next='Nächstes Produkt', of='{i} von {n}', you='Ihr Tipp', real='Echter Abstand',
+   close='Genau getroffen.', more='Der Abstand ist größer als gedacht.', less='Diesmal kleiner als gedacht.',
+   ans_c='Typischer Preis {lo} in {lc}, {hi} in {hc} (Median der Shops im jeweiligen Land).',
+   ans_s='Günstigster Shop {lo} ({lc}), teuerster Shop {hi} ({hc}).', checked='Preise geprüft am {date}.',
+   b_h='Und Ihre Marke?', b_p='Solche Abstände kann es auch bei Ihren Produkten geben. Sehen Sie, wo sie am günstigsten und am teuersten verkauft werden – Shop für Shop.',
+   b_btn='Meine Marke prüfen', b_free='Erster Bericht kostenlos', b_tiers='Danach 199 €, 399 € oder 599 € im Monat.', b_more='Tarife und Beispielbericht',
+   m_h='Wo Europa teurer und günstiger ist', m_p='Dieselben Produkte, Land für Land, im Vergleich zum Durchschnitt der gezeigten Länder. Ein Land erscheint nur, wenn 5 oder mehr Shops seinen Wert stützen.',
+   m_beauty='Kosmetik', m_pet='Tiernahrung', m_lo='günstiger', m_hi='teurer', m_tap='Tippen Sie auf ein Land.',
+   m_info='{c}: {p} zum Durchschnitt · {n} Shops', m_info0='{c}: {p} zum Durchschnitt', m_upd='Daten vom {date}.', m_src='Ganzer Index'),
+ 'fr': dict(title='Devinez l’écart de prix — EU Price Index',
+   desc='Le même produit, différentes boutiques de l’UE. Devinez l’écart entre les prix, sur des prix réels datés. Pour les marques : premier rapport gratuit.',
+   kicker='Jeu · prix réels', h1='Devinez l’écart de prix',
+   q='Le même produit dans les boutiques en ligne de l’UE. De combien est-il plus cher au plus haut qu’au plus bas ?',
+   hint_c='Prix habituel comparé dans {n} pays', hint_s='Vendu par {n} boutiques comparées',
+   check='Voir la réponse', next='Produit suivant', of='{i} sur {n}', you='Votre estimation', real='Écart réel',
+   close='Dans le mille.', more='L’écart est plus grand que vous ne pensiez.', less='Plus petit que prévu cette fois.',
+   ans_c='Prix habituel {lo} en {lc}, {hi} en {hc} (médiane des boutiques de chaque pays).',
+   ans_s='Boutique la moins chère {lo} ({lc}), la plus chère {hi} ({hc}).', checked='Prix relevés le {date}.',
+   b_h='Et votre marque ?', b_p='Vos produits peuvent aussi avoir de tels écarts. Voyez où ils sont vendus le moins cher et le plus cher, boutique par boutique.',
+   b_btn='Tester ma marque', b_free='Premier rapport gratuit', b_tiers='Ensuite 199 €, 399 € ou 599 € par mois.', b_more='Tarifs et exemple de rapport',
+   m_h='Où l’Europe est plus chère ou moins chère', m_p='Les mêmes produits, pays par pays, comparés à la moyenne des pays affichés. Un pays n’apparaît que si 5 boutiques ou plus appuient son chiffre.',
+   m_beauty='Beauté', m_pet='Animaux', m_lo='moins cher', m_hi='plus cher', m_tap='Touchez un pays.',
+   m_info='{c} : {p} par rapport à la moyenne · {n} boutiques', m_info0='{c} : {p} par rapport à la moyenne', m_upd='Données du {date}.', m_src='Indice complet'),
+ 'es': dict(title='Adivine la diferencia de precio — EU Price Index',
+   desc='El mismo producto, distintas tiendas de la UE. Adivine cuánto se separan los precios, con precios reales y fecha de comprobación. Para marcas: primer informe gratis.',
+   kicker='Juego · precios reales', h1='Adivine la diferencia de precio',
+   q='El mismo producto en tiendas online de la UE. ¿Cuánto más caro es en el punto más alto que en el más bajo?',
+   hint_c='Precio habitual comparado en {n} países', hint_s='Lo venden {n} tiendas comparadas',
+   check='Ver la respuesta', next='Siguiente producto', of='{i} de {n}', you='Su estimación', real='Diferencia real',
+   close='¡Exacto!', more='La diferencia es mayor de lo que pensaba.', less='Esta vez, menor de lo que pensaba.',
+   ans_c='Precio habitual {lo} en {lc}, {hi} en {hc} (mediana de las tiendas de cada país).',
+   ans_s='Tienda más barata {lo} ({lc}), más cara {hi} ({hc}).', checked='Precios comprobados el {date}.',
+   b_h='¿Y su marca?', b_p='Sus productos también pueden tener diferencias así. Vea dónde se venden más baratos y más caros, tienda por tienda.',
+   b_btn='Comprobar mi marca', b_free='Primer informe gratis', b_tiers='Después 199 €, 399 € o 599 € al mes.', b_more='Planes e informe de ejemplo',
+   m_h='Dónde Europa es más cara y más barata', m_p='Los mismos productos, país por país, comparados con la media de los países mostrados. Un país aparece solo si 5 o más tiendas respaldan su cifra.',
+   m_beauty='Belleza', m_pet='Mascotas', m_lo='más barato', m_hi='más caro', m_tap='Toque un país.',
+   m_info='{c}: {p} frente a la media · {n} tiendas', m_info0='{c}: {p} frente a la media', m_upd='Datos del {date}.', m_src='Índice completo'),
+ 'it': dict(title='Indovina la differenza di prezzo — EU Price Index',
+   desc='Lo stesso prodotto, negozi diversi nell’UE. Indovina quanto distano i prezzi, su prezzi reali con data di rilevazione. Per i marchi: primo report gratuito.',
+   kicker='Gioco · prezzi reali', h1='Indovina la differenza di prezzo',
+   q='Lo stesso prodotto nei negozi online dell’UE. Quanto costa di più nel punto più caro rispetto al più economico?',
+   hint_c='Prezzo tipico confrontato in {n} paesi', hint_s='Venduto da {n} negozi confrontati',
+   check='Mostra la risposta', next='Prossimo prodotto', of='{i} di {n}', you='La tua stima', real='Differenza reale',
+   close='Centrato.', more='La differenza è più grande di quanto pensavi.', less='Stavolta più piccola di quanto pensavi.',
+   ans_c='Prezzo tipico {lo} in {lc}, {hi} in {hc} (mediana dei negozi di ogni paese).',
+   ans_s='Negozio più economico {lo} ({lc}), più caro {hi} ({hc}).', checked='Prezzi rilevati il {date}.',
+   b_h='E il tuo marchio?', b_p='Anche i tuoi prodotti possono avere differenze così. Scopri dove costano meno e di più, negozio per negozio.',
+   b_btn='Verifica il mio marchio', b_free='Primo report gratuito', b_tiers='Poi 199 €, 399 € o 599 € al mese.', b_more='Piani e report di esempio',
+   m_h='Dove l’Europa è più cara e più economica', m_p='Gli stessi prodotti, paese per paese, rispetto alla media dei paesi mostrati. Un paese compare solo se almeno 5 negozi sostengono il suo dato.',
+   m_beauty='Bellezza', m_pet='Animali', m_lo='più economico', m_hi='più caro', m_tap='Tocca un paese.',
+   m_info='{c}: {p} rispetto alla media · {n} negozi', m_info0='{c}: {p} rispetto alla media', m_upd='Dati del {date}.', m_src='Indice completo'),
+ 'pl': dict(title='Zgadnij różnicę w cenie — EU Price Index',
+   desc='Ten sam produkt, różne sklepy w UE. Zgadnij, jak bardzo różnią się ceny — prawdziwe ceny z datą sprawdzenia. Dla marek: pierwszy raport za darmo.',
+   kicker='Gra · prawdziwe ceny', h1='Zgadnij różnicę w cenie',
+   q='Ten sam produkt w sklepach internetowych w UE. O ile jest droższy w najdroższym miejscu niż w najtańszym?',
+   hint_c='Typowa cena porównana w {n} krajach', hint_s='Sprzedaje go {n} porównanych sklepów',
+   check='Pokaż odpowiedź', next='Następny produkt', of='{i} z {n}', you='Twój typ', real='Prawdziwa różnica',
+   close='W punkt.', more='Różnica jest większa, niż myślisz.', less='Tym razem mniejsza, niż myślisz.',
+   ans_c='Typowa cena: {lo} ({lc}) i {hi} ({hc}), mediana sklepów w każdym kraju.',
+   ans_s='Najtańszy sklep {lo} ({lc}), najdroższy {hi} ({hc}).', checked='Ceny sprawdzone {date}.',
+   b_h='A Twoja marka?', b_p='Twoje produkty też mogą mieć takie różnice. Zobacz, gdzie są najtańsze i najdroższe, sklep po sklepie.',
+   b_btn='Sprawdź moją markę', b_free='Pierwszy raport za darmo', b_tiers='Potem 199 €, 399 € lub 599 € miesięcznie.', b_more='Cennik i przykładowy raport',
+   m_h='Gdzie Europa jest droższa, a gdzie tańsza', m_p='Te same produkty, kraj po kraju, w porównaniu ze średnią pokazanych krajów. Kraj pojawia się tylko wtedy, gdy jego wynik potwierdza 5 lub więcej sklepów.',
+   m_beauty='Kosmetyki', m_pet='Karma', m_lo='taniej', m_hi='drożej', m_tap='Dotknij kraju.',
+   m_info='{c}: {p} względem średniej · {n} sklepów', m_info0='{c}: {p} względem średniej', m_upd='Dane z {date}.', m_src='Cały indeks'),
+}
+
+
 def home(lang):
-    h, j = HOME[lang], T[lang]['js']
-    n = lambda k, en: (j['n'].get(en) or [en, k])
-    cards = (f'<a class="card" href="/chocolate/"><span class="badge">{j["live"]}</span><h3>{n("", "Chocolate")[0]}</h3></a>'
-             f'<a class="card" href="https://coffee.eupriceindex.com/"><span class="badge">{j["live"]}</span><h3>{n("", "Coffee")[0]}</h3></a>')
-    body = f'''<h1>{h["h1"]}</h1>
-<p>{h["intro"]}</p>
-<h2>{h["h_brands"]}</h2>
-<div class="card"><b>{h["card_t"]}</b><br><span class="mut">{h["card_d"]}</span><br><br>{h["free"]}<br><br><a href="{{BRANDS}}">{h["l_how"]}</a> · <a href="{{SAMPLE}}">{h["l_sample"]}</a> · <a href="{MAIL}">{h["l_ask"]}</a></div>
-<h2>{h["h_track"]}</h2>
-<p class="mut">{h["cats"]}<br>{h["countries"]}</p>
+    import json, re
+    h, g, j = HOME[lang], GAME[lang], T[lang]['js']
+    n = lambda en: (j['n'].get(en) or [en, ''])
+    cards = (f'<a class="card" href="/chocolate/"><span class="badge">{j["live"]}</span><h3>{n("Chocolate")[0]}</h3></a>'
+             f'<a class="card" href="https://coffee.eupriceindex.com/"><span class="badge">{j["live"]}</span><h3>{n("Coffee")[0]}</h3></a>')
+    prods = SR[lang]['prods']
+    rounds = [dict(k=r['kind'], d=r['date'], n=r['n'], lc=r['lo'][0], lo=r['lo'][1], hc=r['hi'][0], hi=r['hi'][1],
+                   t=re.sub(r' (?=(ml|kg|g)\b)', '\u00a0', prods[int(r['label'][2:])] if isinstance(r['label'], str) else r['label'][lang])) for r in ROUNDS]
+    data = dict(lang=lang, r=rounds, m={k: dict(u=v['updated'], data=v['data'], page=v['page'], c=v['c']) for k, v in MAP_SNAP.items()},
+                s={k: g[k] for k in ('hint_c', 'hint_s', 'check', 'next', 'of', 'close', 'more', 'less', 'ans_c', 'ans_s', 'checked',
+                                     'm_tap', 'm_info', 'm_info0', 'm_upd')})
+    mail = MAIL.replace('&', '&amp;')
+    body = f'''<section class="game" id="game" aria-labelledby="gh">
+<span class="kick">{g["kicker"]}</span>
+<h1 id="gh">{g["h1"]}</h1>
+<p class="q">{g["q"]}</p>
+<div class="gcard">
+ <div class="gtop"><span id="gi" class="mut"></span><span id="gn" class="mut"></span></div>
+ <p class="prod" id="gp"></p>
+ <label class="sl" id="gl"><span class="mut">{g["you"]}</span><output id="go">+25%</output>
+ <input type="range" id="gs" min="0" max="150" step="1" value="25" aria-describedby="gp"></label>
+ <div class="res" id="gr" aria-live="polite" hidden>
+  <div class="bars"><div><span class="mut">{g["you"]}</span><b id="gy"></b><i id="gby"></i></div><div><span class="mut">{g["real"]}</span><b id="gx" class="big"></b><i id="gbx"></i></div></div>
+  <p id="gv" class="verdict"></p><p id="ga"></p><p class="mut" id="gd"></p>
+ </div>
+ <button type="button" class="cta" id="gb">{g["check"]}</button>
+</div>
+<noscript><p class="mut">{g["q"]}</p></noscript>
+</section>
+<section class="brand" id="brand" aria-labelledby="bh">
+<h2 id="bh">{g["b_h"]}</h2>
+<p>{g["b_p"]}</p>
+<p><a class="cta" href="https://check.eupriceindex.com/">{g["b_btn"]}</a></p>
+<p class="free"><b><a href="{mail}">{g["b_free"]}</a></b> · {g["b_tiers"]} <a href="{{BRANDS}}">{g["b_more"]} →</a></p>
+</section>
+<section aria-labelledby="mh">
+<h2 id="mh">{g["m_h"]}</h2>
+<p class="mut">{g["m_p"]}</p>
+<div class="tabs" role="tablist"><button type="button" role="tab" data-n="beauty" aria-selected="true">{g["m_beauty"]}</button><button type="button" role="tab" data-n="petfood" aria-selected="false">{g["m_pet"]}</button></div>
+<div class="map"><svg id="map" viewBox="0 0 352 400" role="img" aria-labelledby="mh"></svg>
+<div class="leg"><span class="lo">{g["m_lo"]}</span><span class="bar"></span><span class="hi">{g["m_hi"]}</span></div></div>
+<p id="mi" aria-live="polite">{g["m_tap"]}</p>
+<p class="mut"><span id="mu"></span> <a id="ms" href="https://beauty.eupriceindex.com/">{g["m_src"]} →</a></p>
+</section>
 <h2>{h["h_idx"]}</h2><div class="grid" id="niches">{cards}</div>
-<h2>{h["h_how"]}</h2><p>{h["how"]}</p>'''
-    return h['title'], h['desc'], body
+<h2>{h["h_how"]}</h2><p>{h["how"]}</p>
+<script id="gdata" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>'''
+    return g['title'], g['desc'], body
 
 
 # ---------------- brands ----------------
