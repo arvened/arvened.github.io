@@ -1,17 +1,17 @@
 {
  "schema": "eupriceindex.coffee.v1",
  "title": "EU Price Index — Coffee (public retail prices)",
- "updated": "2026-12-15",
- "period": "snapshot 2026-12-15; trend = weekly snapshots",
+ "updated": "2026-12-16",
+ "period": "snapshot 2026-12-16; trend = weekly snapshots",
  "currency": "EUR",
  "unit": "per kg",
  "vat": "included",
  "method": "Each shop counts once: its median EUR/kg for single-origin offers in stock. Rows show 25th percentile, median and 75th percentile across shops. Rows with fewer than 5 shops are not published. No shop names, no raw prices.",
  "fx": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "ECB",
   "EUR_per_PLN": 0.2239,
-  "EUR_per_CZK": 0.04079
+  "EUR_per_CZK": 0.04083
  },
  "segments": {
   "roasted": "roasted single-origin coffee, pack 250g (200-350 g) or 1kg (0.9-1.1 kg)",
@@ -28,22 +28,22 @@
    "p25": 49.0,
    "median": 51.0,
    "p75": 60.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -1.0,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 51.0
-    },
-    {
-     "date": "2026-12-01",
+     "date": "2026-11-11",
      "median": 51.5
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-11-25",
+     "median": 51.5
+    },
+    {
+     "date": "2026-12-09",
      "median": 52.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 51.0
     }
    ]
@@ -58,22 +58,22 @@
    "p25": 53.0,
    "median": 56.0,
    "p75": 67.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 3.7,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
      "median": 54.0
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 54.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 54.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 56.0
     }
    ]
@@ -88,22 +88,22 @@
    "p25": 35.5,
    "median": 52.0,
    "p75": 54.0,
-   "change_4w_pct": null,
+   "change_4w_pct": -10.3,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 54.0
+     "date": "2026-11-11",
+     "median": 58.0
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 52.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 52.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 52.0
     }
    ]
@@ -113,27 +113,27 @@
    "segment": "roasted",
    "origin": "all",
    "pack": "250g",
-   "shops": 16,
-   "offers": 284,
-   "p25": 45.5,
+   "shops": 15,
+   "offers": 279,
+   "p25": 43.0,
    "median": 60.0,
-   "p75": 67.5,
-   "change_4w_pct": null,
+   "p75": 67.0,
+   "change_4w_pct": -9.8,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 64.0
+     "date": "2026-11-11",
+     "median": 66.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
+     "median": 58.0
+    },
+    {
+     "date": "2026-12-09",
      "median": 60.0
     },
     {
-     "date": "2026-12-08",
-     "median": 60.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 60.0
     }
    ]
@@ -148,22 +148,22 @@
    "p25": 34.5,
    "median": 40.0,
    "p75": 44.0,
-   "change_4w_pct": null,
+   "change_4w_pct": -3.6,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
      "median": 41.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 40.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 40.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 40.0
     }
    ]
@@ -178,22 +178,22 @@
    "p25": 36.5,
    "median": 45.0,
    "p75": 52.0,
-   "change_4w_pct": null,
+   "change_4w_pct": -12.6,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
      "median": 51.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 45.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 45.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 45.0
     }
    ]
@@ -211,15 +211,15 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 46.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 40.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 40.0
     }
    ]
@@ -237,15 +237,15 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-01",
-     "median": 60.5
+     "date": "2026-11-25",
+     "median": 55.5
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 52.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 52.5
     }
    ]
@@ -263,11 +263,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-08",
-     "median": 65.5
+     "date": "2026-12-09",
+     "median": 70.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 70.5
     }
    ]
@@ -285,15 +285,15 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 53.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 53.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 53.0
     }
    ]
@@ -308,22 +308,22 @@
    "p25": 51.5,
    "median": 62.0,
    "p75": 71.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -8.1,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 72.0
+     "date": "2026-11-11",
+     "median": 67.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 62.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 62.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 62.0
     }
    ]
@@ -341,15 +341,15 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
+     "median": 46.0
+    },
+    {
+     "date": "2026-12-09",
      "median": 41.0
     },
     {
-     "date": "2026-12-08",
-     "median": 41.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 41.0
     }
    ]
@@ -367,15 +367,15 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
+     "median": 50.0
+    },
+    {
+     "date": "2026-12-09",
      "median": 48.0
     },
     {
-     "date": "2026-12-08",
-     "median": 48.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 48.0
     }
    ]
@@ -386,26 +386,26 @@
    "origin": "all",
    "pack": "1kg",
    "shops": 38,
-   "offers": 971,
+   "offers": 975,
    "p25": 41.0,
    "median": 51.5,
    "p75": 60.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 0.0,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
      "median": 51.5
     },
     {
-     "date": "2026-12-01",
-     "median": 51.5
+     "date": "2026-11-25",
+     "median": 51.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 52.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 51.5
     }
    ]
@@ -415,27 +415,27 @@
    "segment": "roasted",
    "origin": "all",
    "pack": "250g",
-   "shops": 49,
-   "offers": 1445,
+   "shops": 48,
+   "offers": 1447,
    "p25": 54.0,
    "median": 60.0,
    "p75": 71.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 2.6,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 59.5
+     "date": "2026-11-11",
+     "median": 58.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
+     "median": 57.5
+    },
+    {
+     "date": "2026-12-09",
      "median": 60.0
     },
     {
-     "date": "2026-12-08",
-     "median": 60.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 60.0
     }
    ]
@@ -446,26 +446,26 @@
    "origin": "brazil",
    "pack": "1kg",
    "shops": 28,
-   "offers": 120,
+   "offers": 121,
    "p25": 33.0,
    "median": 38.5,
    "p75": 44.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 5.5,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 38.5
+     "date": "2026-11-11",
+     "median": 36.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 38.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 38.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 38.5
     }
    ]
@@ -476,26 +476,26 @@
    "origin": "brazil",
    "pack": "250g",
    "shops": 32,
-   "offers": 145,
+   "offers": 146,
    "p25": 38.0,
    "median": 46.0,
    "p75": 55.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 7.0,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 45.0
+     "date": "2026-11-11",
+     "median": 43.0
     },
     {
-     "date": "2026-12-01",
-     "median": 45.5
+     "date": "2026-11-25",
+     "median": 43.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 46.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 46.0
     }
    ]
@@ -513,7 +513,7 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 58.5
     }
    ]
@@ -528,22 +528,22 @@
    "p25": 36.0,
    "median": 54.0,
    "p75": 67.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 18.7,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 59.5
+     "date": "2026-11-11",
+     "median": 45.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 55.5
     },
     {
-     "date": "2026-12-08",
-     "median": 50.0
+     "date": "2026-12-09",
+     "median": 49.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 54.0
     }
    ]
@@ -554,26 +554,26 @@
    "origin": "colombia",
    "pack": "250g",
    "shops": 30,
-   "offers": 248,
-   "p25": 53.0,
+   "offers": 245,
+   "p25": 52.0,
    "median": 70.0,
    "p75": 89.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 11.1,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 73.5
+     "date": "2026-11-11",
+     "median": 63.0
     },
     {
-     "date": "2026-12-01",
-     "median": 69.0
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-11-25",
      "median": 70.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-09",
+     "median": 70.0
+    },
+    {
+     "date": "2026-12-16",
      "median": 70.0
     }
    ]
@@ -588,22 +588,22 @@
    "p25": 51.0,
    "median": 60.0,
    "p75": 76.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 0.0,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 63.0
+     "date": "2026-11-11",
+     "median": 60.0
     },
     {
-     "date": "2026-12-01",
-     "median": 63.0
+     "date": "2026-11-25",
+     "median": 57.0
     },
     {
-     "date": "2026-12-08",
-     "median": 67.0
+     "date": "2026-12-09",
+     "median": 66.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 60.0
     }
    ]
@@ -618,22 +618,22 @@
    "p25": 59.5,
    "median": 65.0,
    "p75": 80.0,
-   "change_4w_pct": null,
+   "change_4w_pct": -5.1,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 71.0
+     "date": "2026-11-11",
+     "median": 68.5
     },
     {
-     "date": "2026-12-01",
-     "median": 70.5
+     "date": "2026-11-25",
+     "median": 69.0
     },
     {
-     "date": "2026-12-08",
-     "median": 70.5
+     "date": "2026-12-09",
+     "median": 70.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 65.0
     }
    ]
@@ -648,22 +648,22 @@
    "p25": 46.5,
    "median": 63.0,
    "p75": 71.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 8.6,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 54.0
+     "date": "2026-11-11",
+     "median": 58.0
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
+     "median": 53.5
+    },
+    {
+     "date": "2026-12-09",
      "median": 63.0
     },
     {
-     "date": "2026-12-08",
-     "median": 63.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 63.0
     }
    ]
@@ -678,22 +678,22 @@
    "p25": 61.5,
    "median": 74.0,
    "p75": 88.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 13.0,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 65.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 68.0
     },
     {
-     "date": "2026-12-01",
-     "median": 70.0
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 74.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 74.0
     }
    ]
@@ -704,26 +704,26 @@
    "origin": "ethiopia",
    "pack": "1kg",
    "shops": 29,
-   "offers": 242,
-   "p25": 48.0,
+   "offers": 243,
+   "p25": 51.0,
    "median": 53.5,
    "p75": 59.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -2.7,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 52.5
+     "date": "2026-11-11",
+     "median": 55.0
     },
     {
-     "date": "2026-12-01",
-     "median": 53.0
+     "date": "2026-11-25",
+     "median": 51.5
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 54.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 53.5
     }
    ]
@@ -734,27 +734,27 @@
    "origin": "ethiopia",
    "pack": "250g",
    "shops": 40,
-   "offers": 312,
+   "offers": 318,
    "p25": 54.0,
-   "median": 65.5,
+   "median": 65.0,
    "p75": 72.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 3.2,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 63.0
+    },
+    {
+     "date": "2026-11-25",
+     "median": 59.5
+    },
+    {
+     "date": "2026-12-09",
      "median": 65.5
     },
     {
-     "date": "2026-12-01",
-     "median": 64.0
-    },
-    {
-     "date": "2026-12-08",
-     "median": 64.0
-    },
-    {
-     "date": "2026-12-15",
-     "median": 65.5
+     "date": "2026-12-16",
+     "median": 65.0
     }
    ]
   },
@@ -764,27 +764,27 @@
    "origin": "guatemala",
    "pack": "1kg",
    "shops": 19,
-   "offers": 82,
+   "offers": 84,
    "p25": 35.5,
-   "median": 50.0,
+   "median": 48.0,
    "p75": 61.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 15.7,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 41.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 37.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-09",
      "median": 44.5
     },
     {
-     "date": "2026-12-08",
-     "median": 44.5
-    },
-    {
-     "date": "2026-12-15",
-     "median": 50.0
+     "date": "2026-12-16",
+     "median": 48.0
     }
    ]
   },
@@ -794,26 +794,26 @@
    "origin": "guatemala",
    "pack": "250g",
    "shops": 23,
-   "offers": 112,
-   "p25": 43.0,
+   "offers": 113,
+   "p25": 44.5,
    "median": 55.5,
    "p75": 71.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 8.8,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 49.0
+     "date": "2026-11-11",
+     "median": 51.0
     },
     {
-     "date": "2026-12-01",
-     "median": 53.5
+     "date": "2026-11-25",
+     "median": 48.0
     },
     {
-     "date": "2026-12-08",
-     "median": 53.5
+     "date": "2026-12-09",
+     "median": 55.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 55.5
     }
    ]
@@ -828,22 +828,22 @@
    "p25": 37.5,
    "median": 46.0,
    "p75": 49.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 19.5,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 48.0
+     "date": "2026-11-11",
+     "median": 38.5
     },
     {
-     "date": "2026-12-01",
-     "median": 48.0
+     "date": "2026-11-25",
+     "median": 44.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 46.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 46.0
     }
    ]
@@ -854,26 +854,26 @@
    "origin": "honduras",
    "pack": "250g",
    "shops": 14,
-   "offers": 76,
+   "offers": 72,
    "p25": 54.5,
    "median": 59.5,
    "p75": 66.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 0.0,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 56.5
-    },
-    {
-     "date": "2026-12-01",
+     "date": "2026-11-11",
      "median": 59.5
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-11-25",
+     "median": 58.5
+    },
+    {
+     "date": "2026-12-09",
      "median": 59.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 59.5
     }
    ]
@@ -883,28 +883,24 @@
    "segment": "roasted",
    "origin": "india",
    "pack": "1kg",
-   "shops": 7,
-   "offers": 14,
-   "p25": 31.5,
-   "median": 35.5,
+   "shops": 6,
+   "offers": 13,
+   "p25": 31.0,
+   "median": 40.5,
    "p75": 49.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 42.0
-    },
-    {
-     "date": "2026-12-01",
-     "median": 34.0
-    },
-    {
-     "date": "2026-12-08",
-     "median": 36.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-11-25",
      "median": 35.5
+    },
+    {
+     "date": "2026-12-09",
+     "median": 35.5
+    },
+    {
+     "date": "2026-12-16",
+     "median": 40.5
     }
    ]
   },
@@ -916,25 +912,21 @@
    "shops": 7,
    "offers": 20,
    "p25": 34.5,
-   "median": 40.5,
-   "p75": 53.5,
+   "median": 49.0,
+   "p75": 60.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
+     "median": 44.5
+    },
+    {
+     "date": "2026-12-09",
+     "median": 44.5
+    },
+    {
+     "date": "2026-12-16",
      "median": 49.0
-    },
-    {
-     "date": "2026-12-01",
-     "median": 40.0
-    },
-    {
-     "date": "2026-12-08",
-     "median": 45.0
-    },
-    {
-     "date": "2026-12-15",
-     "median": 40.5
     }
    ]
   },
@@ -951,19 +943,15 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "median": 56.0
     },
     {
-     "date": "2026-12-01",
-     "median": 57.0
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 63.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 64.5
     }
    ]
@@ -978,22 +966,22 @@
    "p25": 49.5,
    "median": 53.0,
    "p75": 58.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -3.6,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 55.5
-    },
-    {
-     "date": "2026-12-01",
+     "date": "2026-11-11",
      "median": 55.0
     },
     {
-     "date": "2026-12-08",
-     "median": 53.5
+     "date": "2026-11-25",
+     "median": 55.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-09",
+     "median": 55.0
+    },
+    {
+     "date": "2026-12-16",
      "median": 53.0
     }
    ]
@@ -1004,27 +992,27 @@
    "origin": "kenya",
    "pack": "250g",
    "shops": 20,
-   "offers": 88,
+   "offers": 85,
    "p25": 54.5,
-   "median": 64.0,
-   "p75": 72.5,
-   "change_4w_pct": null,
+   "median": 62.5,
+   "p75": 71.5,
+   "change_4w_pct": 3.3,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 62.0
+     "date": "2026-11-11",
+     "median": 60.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
+     "median": 60.5
+    },
+    {
+     "date": "2026-12-09",
      "median": 66.0
     },
     {
-     "date": "2026-12-08",
-     "median": 65.5
-    },
-    {
-     "date": "2026-12-15",
-     "median": 64.0
+     "date": "2026-12-16",
+     "median": 62.5
     }
    ]
   },
@@ -1038,22 +1026,22 @@
    "p25": 36.0,
    "median": 46.0,
    "p75": 50.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 22.7,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 37.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 43.5
     },
     {
-     "date": "2026-12-01",
-     "median": 43.5
+     "date": "2026-12-09",
+     "median": 46.5
     },
     {
-     "date": "2026-12-08",
-     "median": 48.5
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 46.0
     }
    ]
@@ -1068,22 +1056,22 @@
    "p25": 46.5,
    "median": 56.0,
    "p75": 74.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 25.8,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 44.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 56.0
     },
     {
-     "date": "2026-12-01",
-     "median": 56.0
+     "date": "2026-12-09",
+     "median": 54.5
     },
     {
-     "date": "2026-12-08",
-     "median": 56.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 56.0
     }
    ]
@@ -1098,22 +1086,22 @@
    "p25": 47.5,
    "median": 53.0,
    "p75": 60.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -5.4,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 53.0
+     "date": "2026-11-11",
+     "median": 56.0
     },
     {
-     "date": "2026-12-01",
-     "median": 53.0
+     "date": "2026-11-25",
+     "median": 52.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 53.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 53.0
     }
    ]
@@ -1128,23 +1116,41 @@
    "p25": 58.0,
    "median": 63.0,
    "p75": 74.0,
-   "change_4w_pct": null,
+   "change_4w_pct": -0.8,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
      "median": 63.5
     },
     {
-     "date": "2026-12-01",
-     "median": 63.0
+     "date": "2026-11-25",
+     "median": 63.5
     },
     {
-     "date": "2026-12-08",
-     "median": 61.5
+     "date": "2026-12-09",
+     "median": 61.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 63.0
+    }
+   ]
+  },
+  {
+   "country": "EU",
+   "segment": "roasted",
+   "origin": "panama",
+   "pack": "250g",
+   "shops": 5,
+   "offers": 17,
+   "p25": 64.0,
+   "median": 80.0,
+   "p75": 156.0,
+   "change_4w_pct": null,
+   "trend": [
+    {
+     "date": "2026-12-16",
+     "median": 80.0
     }
    ]
   },
@@ -1158,22 +1164,22 @@
    "p25": 34.5,
    "median": 49.5,
    "p75": 51.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 37.5,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 48.0
+     "date": "2026-11-11",
+     "median": 36.0
     },
     {
-     "date": "2026-12-01",
-     "median": 41.5
+     "date": "2026-11-25",
+     "median": 35.0
     },
     {
-     "date": "2026-12-08",
-     "median": 49.5
+     "date": "2026-12-09",
+     "median": 49.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 49.5
     }
    ]
@@ -1184,26 +1190,26 @@
    "origin": "peru",
    "pack": "250g",
    "shops": 12,
-   "offers": 36,
+   "offers": 35,
    "p25": 45.5,
    "median": 63.5,
    "p75": 68.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 6.7,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 58.5
+     "date": "2026-11-11",
+     "median": 59.5
     },
     {
-     "date": "2026-12-01",
-     "median": 49.0
+     "date": "2026-11-25",
+     "median": 45.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 62.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 63.5
     }
    ]
@@ -1213,28 +1219,28 @@
    "segment": "roasted",
    "origin": "rwanda",
    "pack": "1kg",
-   "shops": 9,
-   "offers": 45,
-   "p25": 38.5,
-   "median": 52.0,
-   "p75": 63.0,
-   "change_4w_pct": null,
+   "shops": 10,
+   "offers": 46,
+   "p25": 40.0,
+   "median": 55.5,
+   "p75": 63.5,
+   "change_4w_pct": 16.8,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 45.5
+     "date": "2026-11-11",
+     "median": 47.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 47.0
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 55.5
     },
     {
-     "date": "2026-12-15",
-     "median": 52.0
+     "date": "2026-12-16",
+     "median": 55.5
     }
    ]
   },
@@ -1243,28 +1249,28 @@
    "segment": "roasted",
    "origin": "rwanda",
    "pack": "250g",
-   "shops": 9,
-   "offers": 50,
-   "p25": 50.0,
-   "median": 60.0,
-   "p75": 68.0,
-   "change_4w_pct": null,
+   "shops": 10,
+   "offers": 51,
+   "p25": 50.5,
+   "median": 61.5,
+   "p75": 67.0,
+   "change_4w_pct": 16.0,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 52.0
+     "date": "2026-11-11",
+     "median": 53.0
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 52.5
     },
     {
-     "date": "2026-12-08",
-     "median": 61.5
+     "date": "2026-12-09",
+     "median": 60.0
     },
     {
-     "date": "2026-12-15",
-     "median": 60.0
+     "date": "2026-12-16",
+     "median": 61.5
     }
    ]
   },
@@ -1278,22 +1284,22 @@
    "p25": 40.0,
    "median": 45.0,
    "p75": 48.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -11.8,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 39.5
+     "date": "2026-11-11",
+     "median": 51.0
     },
     {
-     "date": "2026-12-01",
-     "median": 45.5
+     "date": "2026-11-25",
+     "median": 44.5
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 45.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 45.0
     }
    ]
@@ -1308,22 +1314,22 @@
    "p25": 52.0,
    "median": 58.0,
    "p75": 61.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 10.5,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 49.5
+     "date": "2026-11-11",
+     "median": 52.5
     },
     {
-     "date": "2026-12-01",
-     "median": 53.0
+     "date": "2026-11-25",
+     "median": 50.0
     },
     {
-     "date": "2026-12-08",
-     "median": 57.5
+     "date": "2026-12-09",
+     "median": 58.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 58.0
     }
    ]
@@ -1334,26 +1340,22 @@
    "origin": "all",
    "pack": "250g",
    "shops": 5,
-   "offers": 308,
-   "p25": 69.0,
+   "offers": 310,
+   "p25": 70.5,
    "median": 80.0,
-   "p75": 92.0,
+   "p75": 100.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "median": 80.0
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-09",
      "median": 80.0
     },
     {
-     "date": "2026-12-08",
-     "median": 80.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 80.0
     }
    ]
@@ -1364,26 +1366,22 @@
    "origin": "ethiopia",
    "pack": "250g",
    "shops": 5,
-   "offers": 92,
+   "offers": 96,
    "p25": 70.5,
    "median": 80.0,
-   "p75": 100.0,
+   "p75": 112.0,
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-25",
      "median": 80.0
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-09",
      "median": 80.0
     },
     {
-     "date": "2026-12-08",
-     "median": 80.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 80.0
     }
    ]
@@ -1394,26 +1392,26 @@
    "origin": "all",
    "pack": "1kg",
    "shops": 9,
-   "offers": 330,
+   "offers": 329,
    "p25": 32.5,
    "median": 41.5,
    "p75": 51.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 10.7,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 37.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 32.5
     },
     {
-     "date": "2026-12-01",
-     "median": 34.5
+     "date": "2026-12-09",
+     "median": 38.0
     },
     {
-     "date": "2026-12-08",
-     "median": 38.5
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 41.5
     }
    ]
@@ -1424,26 +1422,26 @@
    "origin": "all",
    "pack": "250g",
    "shops": 10,
-   "offers": 372,
+   "offers": 373,
    "p25": 42.5,
    "median": 57.0,
    "p75": 58.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 7.5,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 48.0
+     "date": "2026-11-11",
+     "median": 53.0
     },
     {
-     "date": "2026-12-01",
-     "median": 47.5
+     "date": "2026-11-25",
+     "median": 45.0
     },
     {
-     "date": "2026-12-08",
-     "median": 56.0
+     "date": "2026-12-09",
+     "median": 55.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 57.0
     }
    ]
@@ -1458,22 +1456,22 @@
    "p25": 29.5,
    "median": 31.0,
    "p75": 34.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 0.0,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 31.0
+    },
+    {
+     "date": "2026-11-25",
      "median": 29.5
     },
     {
-     "date": "2026-12-01",
-     "median": 30.5
+     "date": "2026-12-09",
+     "median": 31.0
     },
     {
-     "date": "2026-12-08",
-     "median": 31.5
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 31.0
     }
    ]
@@ -1488,22 +1486,22 @@
    "p25": 34.0,
    "median": 35.0,
    "p75": 38.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -1.4,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 35.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 34.0
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-09",
      "median": 35.0
     },
     {
-     "date": "2026-12-08",
-     "median": 35.0
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 35.0
     }
    ]
@@ -1518,22 +1516,22 @@
    "p25": 32.5,
    "median": 38.0,
    "p75": 52.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 10.1,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 34.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 32.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-09",
      "median": 38.0
     },
     {
-     "date": "2026-12-08",
-     "median": 38.5
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 38.0
     }
    ]
@@ -1544,27 +1542,27 @@
    "origin": "colombia",
    "pack": "250g",
    "shops": 9,
-   "offers": 50,
+   "offers": 49,
    "p25": 50.0,
-   "median": 60.5,
+   "median": 60.0,
    "p75": 77.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 34.8,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 56.0
+     "date": "2026-11-11",
+     "median": 44.5
     },
     {
-     "date": "2026-12-01",
-     "median": 60.5
+     "date": "2026-11-25",
+     "median": 49.5
     },
     {
-     "date": "2026-12-08",
-     "median": 62.5
+     "date": "2026-12-09",
+     "median": 62.0
     },
     {
-     "date": "2026-12-15",
-     "median": 60.5
+     "date": "2026-12-16",
+     "median": 60.0
     }
    ]
   },
@@ -1578,22 +1576,22 @@
    "p25": 58.0,
    "median": 62.0,
    "p75": 71.0,
-   "change_4w_pct": null,
+   "change_4w_pct": -11.4,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 68.5
+     "date": "2026-11-11",
+     "median": 70.0
     },
     {
-     "date": "2026-12-01",
-     "median": 70.5
+     "date": "2026-11-25",
+     "median": 65.0
     },
     {
-     "date": "2026-12-08",
-     "median": 62.5
+     "date": "2026-12-09",
+     "median": 62.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 62.0
     }
    ]
@@ -1608,22 +1606,22 @@
    "p25": 41.5,
    "median": 53.5,
    "p75": 54.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 0.0,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 38.0
-    },
-    {
-     "date": "2026-12-01",
-     "median": 48.5
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-11-11",
      "median": 53.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-11-25",
+     "median": 38.0
+    },
+    {
+     "date": "2026-12-09",
+     "median": 49.5
+    },
+    {
+     "date": "2026-12-16",
      "median": 53.5
     }
    ]
@@ -1634,26 +1632,26 @@
    "origin": "ethiopia",
    "pack": "250g",
    "shops": 9,
-   "offers": 68,
+   "offers": 69,
    "p25": 58.0,
    "median": 60.0,
-   "p75": 63.5,
-   "change_4w_pct": null,
+   "p75": 66.5,
+   "change_4w_pct": -1.6,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 53.0
+     "date": "2026-11-11",
+     "median": 61.0
     },
     {
-     "date": "2026-12-01",
-     "median": 58.0
+     "date": "2026-11-25",
+     "median": 52.5
     },
     {
-     "date": "2026-12-08",
-     "median": 58.5
+     "date": "2026-12-09",
+     "median": 59.5
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 60.0
     }
    ]
@@ -1668,22 +1666,22 @@
    "p25": 32.5,
    "median": 34.0,
    "p75": 49.5,
-   "change_4w_pct": null,
+   "change_4w_pct": -1.4,
    "trend": [
     {
-     "date": "2026-11-24",
+     "date": "2026-11-11",
+     "median": 34.5
+    },
+    {
+     "date": "2026-11-25",
      "median": 33.0
     },
     {
-     "date": "2026-12-01",
-     "median": 32.5
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 33.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 34.0
     }
    ]
@@ -1694,27 +1692,27 @@
    "origin": "guatemala",
    "pack": "250g",
    "shops": 7,
-   "offers": 29,
-   "p25": 37.5,
-   "median": 41.0,
+   "offers": 30,
+   "p25": 40.0,
+   "median": 44.5,
    "p75": 51.5,
-   "change_4w_pct": null,
+   "change_4w_pct": 7.2,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 39.5
+     "date": "2026-11-11",
+     "median": 41.5
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-11-25",
      "median": 40.5
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 41.0
     },
     {
-     "date": "2026-12-15",
-     "median": 41.0
+     "date": "2026-12-16",
+     "median": 44.5
     }
    ]
   },
@@ -1728,22 +1726,18 @@
    "p25": 32.5,
    "median": 37.5,
    "p75": 38.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 13.6,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 30.0
+     "date": "2026-11-11",
+     "median": 33.0
     },
     {
-     "date": "2026-12-01",
-     "median": 32.5
-    },
-    {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 38.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 37.5
     }
    ]
@@ -1758,22 +1752,22 @@
    "p25": 39.0,
    "median": 53.5,
    "p75": 59.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 17.6,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 37.0
+     "date": "2026-11-11",
+     "median": 45.5
     },
     {
-     "date": "2026-12-01",
-     "median": 45.0
+     "date": "2026-11-25",
+     "median": 36.5
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-09",
      "median": 48.0
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 53.5
     }
    ]
@@ -1791,7 +1785,11 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-09",
+     "median": 49.5
+    },
+    {
+     "date": "2026-12-16",
      "median": 49.5
     }
    ]
@@ -1801,28 +1799,28 @@
    "segment": "roasted",
    "origin": "kenya",
    "pack": "250g",
-   "shops": 8,
-   "offers": 23,
+   "shops": 9,
+   "offers": 24,
    "p25": 53.0,
-   "median": 54.5,
+   "median": 55.5,
    "p75": 62.0,
-   "change_4w_pct": null,
+   "change_4w_pct": 0.9,
    "trend": [
     {
-     "date": "2026-11-24",
-     "median": 54.5
+     "date": "2026-11-11",
+     "median": 55.0
     },
     {
-     "date": "2026-12-01",
-     "median": 56.5
+     "date": "2026-11-25",
+     "median": 55.5
     },
     {
-     "date": "2026-12-08",
-     "median": 54.0
+     "date": "2026-12-09",
+     "median": 53.5
     },
     {
-     "date": "2026-12-15",
-     "median": 54.5
+     "date": "2026-12-16",
+     "median": 55.5
     }
    ]
   },
@@ -1839,7 +1837,7 @@
    "change_4w_pct": null,
    "trend": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "median": 53.0
     }
    ]
