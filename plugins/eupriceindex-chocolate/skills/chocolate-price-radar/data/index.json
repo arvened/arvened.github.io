@@ -2,9 +2,9 @@
  "updated": "2026-12-16",
  "unit": "EUR per kg, median",
  "shops": {
-  "PL": 6,
+  "PL": 8,
   "DE": 10,
-  "FR": 12
+  "FR": 13
  },
  "groups": [
   {
@@ -113,33 +113,33 @@
   }
  ],
  "eurostat_hicp_yoy_pct": {
-  "PL": -2.3,
-  "DE": 1.5,
-  "EU27": -1.2
+  "PL": -2.0,
+  "DE": 1.0,
+  "EU27": -0.9
  },
  "eurostat_ppi_yoy_pct": {
   "PL": -1.3,
   "DE": -3.9
  },
  "eurostat_hicp_yoy_pct_europe": {
-  "Romania": 7.7,
-  "Croatia": 2.7,
-  "Greece": 1.9,
+  "Romania": 6.9,
+  "Belgium": 4.5,
   "Bulgaria": 1.9,
   "Netherlands": 1.7,
-  "Germany": 1.5,
+  "Greece": 1.1,
+  "Germany": 1.0,
+  "Croatia": 0.5,
+  "Iceland": 0.2,
   "Italy": -0.1,
-  "Iceland": -0.8,
-  "France": -1.6,
-  "Ireland": -1.9,
-  "Poland": -2.3,
-  "Hungary": -3.9,
-  "Czechia": -5.9,
-  "Sweden": -6.8,
-  "Belgium": -8.0,
-  "Slovenia": -8.4,
-  "Slovakia": -12.1
+  "Poland": -2.0,
+  "France": -2.3,
+  "Hungary": -2.8,
+  "Ireland": -3.5,
+  "Czechia": -5.0,
+  "Sweden": -6.0,
+  "Slovakia": -8.2,
+  "Slovenia": -9.4
  },
- "cocoa_futures_30d_pct": 2.9,
+ "cocoa_futures_30d_pct": 7.3,
  "policy": "policy.html"
 }
