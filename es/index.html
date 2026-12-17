@@ -3,14 +3,14 @@
 <script>if(location.protocol==="http:"&&location.hostname!=="localhost")location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#5a3a22"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="EU Prices"><script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("/sw.js")})</script>
-<title>EU Price Index — cómo se vende su marca en Europa</title><meta name="description" content="Precios online diarios de más de 400 tiendas en 13 países de la UE. Las marcas ven cómo cada tienda pone precio a sus productos, país por país. Primer informe gratis.">
+<title>Adivine la diferencia de precio — EU Price Index</title><meta name="description" content="El mismo producto, distintas tiendas de la UE. Adivine cuánto se separan los precios, con precios reales y fecha de comprobación. Para marcas: primer informe gratis.">
 <link rel="canonical" href="https://eupriceindex.com/es/"><link rel="alternate" hreflang="en" href="https://eupriceindex.com/"><link rel="alternate" hreflang="de" href="https://eupriceindex.com/de/"><link rel="alternate" hreflang="fr" href="https://eupriceindex.com/fr/"><link rel="alternate" hreflang="es" href="https://eupriceindex.com/es/"><link rel="alternate" hreflang="it" href="https://eupriceindex.com/it/"><link rel="alternate" hreflang="pl" href="https://eupriceindex.com/pl/"><link rel="alternate" hreflang="x-default" href="https://eupriceindex.com/">
 <style>:root{--fg:#1d1d1f;--mut:#6b6b70;--bg:#fff;--card:#f6f4f1;--line:#e3dfd9;--acc:#5a3a22}
 @media(prefers-color-scheme:dark){:root{--fg:#eee;--mut:#a3a3a8;--bg:#161514;--card:#211f1d;--line:#34312e;--acc:#d9a77a}}
 *{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.6rem;line-height:1.25;margin:.2em 0}
 h2{font-size:1.15rem;margin:2em 0 .5em}.mut{color:var(--mut);font-size:.9rem}a{color:var(--acc)}
-nav{font-size:.9rem;margin-bottom:.4em}nav a{margin-right:14px;text-decoration:none}nav b a{color:var(--fg)}
+nav{font-size:.9rem;margin-bottom:.4em;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{text-decoration:none;white-space:nowrap}nav b a{color:var(--fg)}
 .langs{font-size:.8rem;margin-bottom:1.5em;color:var(--mut)}.langs a{margin-right:8px;text-decoration:none}.langs b{margin-right:8px;color:var(--fg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:1em}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;color:var(--fg);text-decoration:none}
@@ -20,19 +20,136 @@ a.card:hover{border-color:var(--acc)}.card h3{margin:0 0 .3em;font-size:1.05rem}
 table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6em 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}.wrap{overflow-x:auto}
 .cta{display:inline-block;background:var(--acc);color:var(--bg);padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600}
 .tiers{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:1em}.tiers .card .p{font-size:1.4rem;font-weight:700}
-footer{margin-top:3em;font-size:.85rem;color:var(--mut);border-top:1px solid var(--line);padding-top:1em}</style></head><body><main>
+footer{margin-top:3em;font-size:.85rem;color:var(--mut);border-top:1px solid var(--line);padding-top:1em}</style><style>.game{margin:.4em 0 1.6em}.kick{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
+.game h1{font-size:1.9rem;margin:.15em 0 .3em}.q{margin:0 0 1em}
+.gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.gtop{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}.prod{font-size:1.25rem;font-weight:700;line-height:1.3;margin:.5em 0 .8em}
+.sl{display:block;margin-bottom:1em}.sl[hidden]{display:none}.sl output{float:right;font-size:1.6rem;font-weight:800;color:var(--acc);line-height:1}
+.sl input{display:block;width:100%;margin:.9em 0 .2em;height:36px;accent-color:var(--acc)}
+.res .bars{display:grid;gap:10px;margin-bottom:.8em}.res .bars div{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:10px}
+.res .bars b{font-size:1.2rem}.res .bars b.big{font-size:2rem;color:var(--acc)}
+.res .bars i{position:absolute;left:0;bottom:0;height:6px;border-radius:3px;background:var(--line);transition:width .6s ease}.res .bars div:last-child i{background:var(--acc)}
+.verdict{font-weight:700;font-size:1.05rem;margin:.2em 0}.res p{margin:.35em 0}
+.gcard .cta{width:100%;border:0;font:inherit;font-weight:700;font-size:1rem;padding:14px;cursor:pointer;margin-top:.4em}
+.brand{background:var(--acc);color:var(--bg);border-radius:14px;padding:18px 16px;margin:0 0 1em;transition:opacity .4s,transform .4s}
+.brand h2{margin:0 0 .3em;font-size:1.4rem}.brand a{color:var(--bg)}.brand .cta{background:var(--bg);color:var(--acc);font-size:1.05rem}.brand .free{font-size:.92rem;margin-bottom:0}.brand .diff{font-size:.95rem}.brand .cnt{font-size:.85rem;opacity:.85}
+.brand.wait{display:none}.brand.pop{animation:pop .5s ease}@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.tabs{display:flex;gap:6px;margin:.6em 0}.tabs button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.map svg{display:block;width:100%;max-width:460px;margin:0 auto}.map text{font:600 11px system-ui,sans-serif;fill:var(--fg);pointer-events:none}.map text.v{font-weight:400;font-size:10px}
+.map rect{cursor:pointer;stroke:var(--bg);stroke-width:2}.map rect.on{stroke:var(--fg)}.map circle{fill:var(--line)}
+.leg{display:flex;align-items:center;justify-content:center;gap:8px;font-size:.8rem;color:var(--mut);margin-top:6px}
+.leg .bar{width:120px;height:8px;border-radius:4px;background:linear-gradient(90deg,hsl(172 60% 38%),var(--line),hsl(14 78% 52%))}
+#mi{font-weight:600;min-height:1.6em}
+@media(prefers-reduced-motion:reduce){.brand.pop{animation:none}.res .bars i{transition:none}}</style></head><body><main>
 <nav><b><a href="/es/">EU Price Index</a></b><a href="/es/brands/">Para marcas</a><a href="https://check.eupriceindex.com/"><b>Comprobar mi marca</b></a><a href="/es/sample-report/">Informe de ejemplo</a><a href="/chocolate/">Chocolate</a><a href="https://coffee.eupriceindex.com/">Café</a><a href="https://petfood.eupriceindex.com/">Mascotas</a><a href="https://beauty.eupriceindex.com/">Belleza</a><a href="/editorial-policy/">Método</a></nav>
 <div class="langs"><a href="/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/fr/" hreflang="fr" lang="fr">FR</a><b>ES</b><a href="/it/" hreflang="it" lang="it">IT</a><a href="/pl/" hreflang="pl" lang="pl">PL</a></div>
-<h1>¿A qué precio se vende su marca en Europa?</h1>
-<p>Cada día leemos los precios públicos de más de 400 tiendas online en 13 países de la UE. Para una marca mostramos, producto a producto, qué tienda vende más barato y más caro, dónde hay descuentos y cómo cambia el nivel de precios entre países. Cada precio indica la fecha en que se comprobó.</p>
-<h2>Para marcas</h2>
-<div class="card"><b>Informe semanal de precios de la marca en la UE</b><br><span class="mut">Sus productos en cada tienda que seguimos · diferencia de precio entre tiendas para el mismo producto · descuentos · niveles por país · tabla descargable.</span><br><br><b>Primer informe gratis.</b> Después desde 199 €/mes. No hay nada que configurar: los datos ya están recogidos.<br><br><a href="/es/brands/">Cómo funciona y precios →</a> · <a href="/es/sample-report/">Ver un informe de ejemplo →</a> · <a href="mailto:partners@eupriceindex.com?subject=Free%20brand%20report">Pedir un informe gratis →</a></div>
-<h2>Qué seguimos</h2>
-<p class="mut">Cuidado de la piel &amp; K-beauty · perfume · suplementos &amp; nutrición deportiva · comida &amp; salud para mascotas · café &amp; cápsulas · chocolate · parafarmacia · cuidado del bebé · juguetes · cartas coleccionables · zapatillas · gadgets · lentillas · tinta de impresora · placas solares de balcón.<br>Países: Alemania, Francia, Países Bajos, Bélgica, Austria, España, Italia, Polonia, Chequia, Suecia, Dinamarca, Finlandia, Rumanía.</p>
+<section class="game" id="game" aria-labelledby="gh">
+<span class="kick">Juego · precios reales</span>
+<h1 id="gh">Adivine la diferencia de precio</h1>
+<p class="q">El mismo producto en tiendas online de la UE. ¿Cuánto más caro es en el punto más alto que en el más bajo?</p>
+<div class="gcard">
+ <div class="gtop"><span id="gi" class="mut"></span><span id="gn" class="mut"></span></div>
+ <p class="prod" id="gp"></p>
+ <label class="sl" id="gl"><span class="mut">Su estimación</span><output id="go">+25%</output>
+ <input type="range" id="gs" min="0" max="150" step="1" value="25" aria-describedby="gp"></label>
+ <div class="res" id="gr" aria-live="polite" hidden>
+  <div class="bars"><div><span class="mut">Su estimación</span><b id="gy"></b><i id="gby"></i></div><div><span class="mut">Diferencia real</span><b id="gx" class="big"></b><i id="gbx"></i></div></div>
+  <p id="gv" class="verdict"></p><p id="ga"></p><p class="mut" id="gd"></p>
+ </div>
+ <button type="button" class="cta" id="gb">Ver la respuesta</button>
+</div>
+<noscript><p class="mut">El mismo producto en tiendas online de la UE. ¿Cuánto más caro es en el punto más alto que en el más bajo?</p></noscript>
+</section>
+<section class="brand" id="brand" aria-labelledby="bh">
+<h2 id="bh">¿Y su marca?</h2>
+<p>Sus productos también pueden tener diferencias así. Vea dónde se venden más baratos y más caros, tienda por tienda.</p>
+<p class="diff">Sin lista de competidores que configurar. Ya leemos los precios públicos de tiendas online de toda la UE y emparejamos el mismo producto por código de barras o por nombre y tamaño: verá las tiendas que lo venden, también las que no conocía.</p>
+<p class="cnt" id="bc"></p>
+<p><a class="cta" href="https://check.eupriceindex.com/">Comprobar mi marca</a></p>
+<p class="free"><b><a href="mailto:partners@eupriceindex.com?subject=Free%20brand%20report">Primer informe gratis</a></b> · Después 199 €, 399 € o 599 € al mes. <a href="/es/brands/">Planes e informe de ejemplo →</a></p>
+</section>
+<section aria-labelledby="mh">
+<h2 id="mh">Dónde Europa es más cara y más barata</h2>
+<p class="mut">Los mismos productos, país por país, comparados con la media de los países mostrados. Un país aparece solo si 5 o más tiendas respaldan su cifra.</p>
+<div class="tabs" role="tablist"><button type="button" role="tab" data-n="beauty" aria-selected="true">Belleza</button><button type="button" role="tab" data-n="petfood" aria-selected="false">Mascotas</button></div>
+<div class="map"><svg id="map" viewBox="0 0 352 400" role="img" aria-labelledby="mh"></svg>
+<div class="leg"><span class="lo">más barato</span><span class="bar"></span><span class="hi">más caro</span></div></div>
+<p id="mi" aria-live="polite">Toque un país.</p>
+<p class="mut"><span id="mu"></span> <a id="ms" href="https://beauty.eupriceindex.com/">Índice completo →</a></p>
+</section>
 <h2>Índices públicos</h2><div class="grid" id="niches"><a class="card" href="/chocolate/"><span class="badge">En directo · diario</span><h3>Chocolate</h3></a><a class="card" href="https://coffee.eupriceindex.com/"><span class="badge">En directo · diario</span><h3>Café</h3></a></div>
 <h2>Cómo trabajamos</h2><p>Recogemos con regularidad los precios publicados por tiendas online de la UE y los calculamos igual para todas. Los patrocinadores nunca cambian nuestras cifras: vea la <a href="/editorial-policy/">política editorial</a> (en inglés).</p>
+<script id="gdata" type="application/json">{"lang": "es", "r": [{"k": "countries", "d": "2026-12-16", "n": 7, "lc": "DE", "lo": 72.45, "hc": "FR", "hi": 124.9, "t": "Eau de parfum de mujer, 80 ml"}, {"k": "shops", "d": "2026-12-07", "n": 3, "lc": "DE", "lo": 19.49, "hc": "FR", "hi": 35.49, "t": "Pienso gato sénior de exterior, 2 kg"}, {"k": "countries", "d": "2026-12-16", "n": 7, "lc": "FR", "lo": 14.37, "hc": "DK", "hi": 27.02, "t": "Tónico facial, 210 ml"}, {"k": "countries", "d": "2026-12-16", "n": 2, "lc": "PL", "lo": 28.64, "hc": "DE", "hi": 37.24, "t": "Pienso light para perros, 12,5 kg"}, {"k": "countries", "d": "2026-12-16", "n": 7, "lc": "NL", "lo": 58.59, "hc": "BE", "hi": 105.2, "t": "Perfume de hombre, 50 ml"}, {"k": "countries", "d": "2026-12-16", "n": 3, "lc": "ES", "lo": 74.99, "hc": "FR", "hi": 78.07, "t": "Pienso para gatos esterilizados, 10 kg"}, {"k": "countries", "d": "2026-12-16", "n": 7, "lc": "DE", "lo": 53.87, "hc": "IE", "hi": 82.0, "t": "Eau de parfum de mujer, 30 ml"}, {"k": "shops", "d": "2026-12-07", "n": 3, "lc": "DE", "lo": 54.99, "hc": "FR", "hi": 78.99, "t": "Pienso perro raza gigante (adulto), 12 kg"}, {"k": "countries", "d": "2026-12-16", "n": 2, "lc": "PL", "lo": 27.98, "hc": "DE", "hi": 33.49, "t": "Comida húmeda para perros con pollo, 12 × 800 g"}], "m": {"beauty": {"u": "2026-12-16", "data": "https://beauty.eupriceindex.com/index.json", "page": "https://beauty.eupriceindex.com/", "c": [["DE", -0.2, 42], ["IT", 0.0, 37], ["PL", -4.4, 21], ["FR", 0.0, 16], ["NL", 0.0, 21], ["ES", -0.9, 8], ["BE", 8.2, 5], ["RO", -10.8, 6], ["LT", 2.8, 9], ["DK", 14.9, 9], ["IE", 8.4, 7], ["CZ", 1.0, 5]], "tot": [378, 20]}, "petfood": {"u": "2026-12-16", "data": "https://petfood.eupriceindex.com/index.json", "page": "https://petfood.eupriceindex.com/", "c": [["DE", -3.0, 10], ["FR", 9.9, 7], ["ES", 5.3, 6], ["PL", -6.0, 5]], "tot": null}}, "s": {"hint_c": "Precio habitual comparado en {n} países", "hint_s": "Lo venden {n} tiendas comparadas", "check": "Ver la respuesta", "next": "Siguiente producto", "of": "{i} de {n}", "close": "¡Exacto!", "more": "La diferencia es mayor de lo que pensaba.", "less": "Esta vez, menor de lo que pensaba.", "ans_c": "Precio habitual {lo} en {lc}, {hi} en {hc} (mediana de las tiendas de cada país).", "ans_s": "Tienda más barata {lo} ({lc}), más cara {hi} ({hc}).", "checked": "Precios comprobados el {date}.", "m_tap": "Toque un país.", "m_info": "{c}: {p} frente a la media · {n} tiendas", "m_info0": "{c}: {p} frente a la media", "m_upd": "Datos del {date}.", "d_count": "Solo en belleza, {date}: {s} tiendas en {c} países de la UE."}}</script>
 <footer>EU Price Index · <a href="/es/brands/">Para marcas</a> · <a href="/es/sample-report/">Informe de ejemplo</a> · <a href="/es/partners/">Socios</a> · <a href="/editorial-policy/">Método y política editorial</a> · <a href="/bot/">Nuestro rastreador</a> · <a href="/privacy/">Privacidad</a> · <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a><br><span class="mut">El método, la privacidad, el rastreador y los índices de precios están en inglés.</span></footer>
 </main><script>
+(function(){
+var D=JSON.parse(document.getElementById('gdata').textContent),S=D.s,L=D.lang;
+var $=function(i){return document.getElementById(i)};
+var fmt=function(t,o){return t.replace(/\{(\w+)\}/g,function(m,k){return o[k]!=null?o[k]:m})};
+var cn;try{cn=new Intl.DisplayNames([L],{type:'region'})}catch(e){}
+var cname=function(c){try{return cn?cn.of(c):c}catch(e){return c}};
+var eur=function(v){try{return new Intl.NumberFormat(L,{style:'currency',currency:'EUR'}).format(v)}catch(e){return '€'+v}};
+var day=function(d){try{return new Intl.DateTimeFormat(L,{day:'numeric',month:'long',year:'numeric'}).format(new Date(d+'T12:00:00Z'))}catch(e){return d}};
+var pct=function(p){return (p>0?'+':p<0?'−':'±')+Math.abs(p).toFixed(1).replace('.0','')+'%'};
+/* ---- game ---- */
+var R=D.r.slice(),rest=R.slice(1);for(var i=rest.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=rest[i];rest[i]=rest[j];rest[j]=x}
+R=[R[0]].concat(rest);var k=0,done=false,gs=$('gs'),go=$('go'),gb=$('gb'),gr=$('gr');
+function show(){var r=R[k];done=false;$('gi').textContent=fmt(S.of,{i:k+1,n:R.length});
+ $('gn').textContent=fmt(r.k==='shops'?S.hint_s:S.hint_c,{n:r.n});$('gp').textContent=r.t;
+ gs.disabled=false;gs.value=25;go.textContent='+25%';gr.hidden=true;$('gl').hidden=false;gb.textContent=S.check}
+gs.addEventListener('input',function(){go.textContent='+'+gs.value+'%'});
+gb.addEventListener('click',function(){
+ if(done){k=(k+1)%R.length;show();gs.focus();return}
+ var r=R[k],g=Math.round((r.hi/r.lo-1)*100),y=+gs.value;done=true;gs.disabled=true;$('gl').hidden=true;
+ $('gy').textContent='+'+y+'%';$('gx').textContent='+'+g+'%';
+ $('gby').style.width='0';$('gbx').style.width='0';
+ $('gv').textContent=Math.abs(y-g)<=10?S.close:(y<g?S.more:S.less);
+ var o={lo:eur(r.lo),hi:eur(r.hi),lc:cname(r.lc),hc:cname(r.hc)};
+ $('ga').textContent=fmt(r.k==='shops'?S.ans_s:S.ans_c,o);$('gd').textContent=fmt(S.checked,{date:day(r.d)});
+ gr.hidden=false;gb.textContent=S.next;
+ requestAnimationFrame(function(){requestAnimationFrame(function(){var m=Math.max(150,g,y);$('gby').style.width=(y/m*100)+'%';$('gbx').style.width=(g/m*100)+'%'})});
+ var b=$('brand');if(b.classList.contains('wait')){b.classList.remove('wait');b.classList.add('pop')}
+});
+$('brand').classList.add('wait');show();
+/* ---- map: only countries that 5+ shops back ---- */
+var G={FI:[5,0],SE:[4,1],EE:[5,1],IE:[0,2],DK:[3,2],LV:[5,2],BE:[1,3],NL:[2,3],DE:[3,3],PL:[4,3],LT:[5,3],
+ FR:[1,4],LU:[2,4],CZ:[3,4],SK:[4,4],PT:[0,5],ES:[1,5],AT:[3,5],HU:[4,5],RO:[5,5],IT:[2,6],SI:[3,6],HR:[4,6],BG:[5,6],MT:[2,7],GR:[5,7],CY:[6,7]};
+var M=D.m,cur='beauty',svg=$('map'),NS='http://www.w3.org/2000/svg',sel=null;
+function el(t,a){var e=document.createElementNS(NS,t);for(var q in a)e.setAttribute(q,a[q]);return e}
+function col(p){if(Math.abs(p)<1)return 'var(--line)';var s=Math.min(Math.abs(p)/15,1),l=62-s*22;return p<0?'hsl(172 60% '+l+'%)':'hsl(14 78% '+(l+6)+'%)'}
+function info(c){var n=c[2];$('mi').textContent=fmt(n!=null?S.m_info:S.m_info0,{c:cname(c[0]),p:pct(c[1]),n:n})}
+function draw(){var m=M[cur],shown={},bx=[9,9,0,0];svg.textContent='';
+ m.c.forEach(function(c){if(G[c[0]]&&c[1]!=null&&(c[2]==null||c[2]>=5)){shown[c[0]]=c;var q=G[c[0]];bx=[Math.min(bx[0],q[0]),Math.min(bx[1],q[1]),Math.max(bx[2],q[0]),Math.max(bx[3],q[1])]}});
+ if(bx[2]-bx[0]<3){bx[0]=Math.max(0,bx[0]-1);bx[2]=bx[2]+1}
+ svg.setAttribute('viewBox',(bx[0]*50)+' '+(bx[1]*50)+' '+((bx[2]-bx[0]+1)*50+4)+' '+((bx[3]-bx[1]+1)*50+4));
+ Object.keys(G).forEach(function(code){var x=G[code][0]*50+2,y=G[code][1]*50+2,c=shown[code];
+  if(!c&&(G[code][0]<bx[0]||G[code][0]>bx[2]||G[code][1]<bx[1]||G[code][1]>bx[3]))return;
+  if(!c){svg.appendChild(el('circle',{cx:x+23,cy:y+23,r:3}));return}
+  var g=el('g',{tabindex:'0',role:'button','aria-label':cname(code)+' '+pct(c[1])}),r=el('rect',{x:x,y:y,width:46,height:46,rx:8,fill:col(c[1])});
+  var t1=el('text',{x:x+23,y:y+20,'text-anchor':'middle'}),t2=el('text',{x:x+23,y:y+35,'text-anchor':'middle','class':'v'});
+  t1.textContent=code;t2.textContent=pct(c[1]);g.appendChild(r);g.appendChild(t1);g.appendChild(t2);
+  var pick=function(){if(sel)sel.classList.remove('on');r.classList.add('on');sel=r;info(c)};
+  g.addEventListener('click',pick);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}});
+  svg.appendChild(g)});
+ sel=null;$('mi').textContent=S.m_tap;$('mu').textContent=fmt(S.m_upd,{date:day(m.u)});$('ms').href=m.page}
+Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(b){b.addEventListener('click',function(){
+ cur=b.getAttribute('data-n');Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(o){o.setAttribute('aria-selected',o===b?'true':'false')});draw()})});
+function cnt(){var t=M.beauty.tot;$('bc').textContent=t?fmt(S.d_count,{date:day(M.beauty.u),s:t[0],c:t[1]}):''}
+draw();cnt();
+/* live refresh from the public indexes; the built-in snapshot stays if anything fails */
+Object.keys(M).forEach(function(n){var ctl=window.AbortController?new AbortController():null;var to=setTimeout(function(){ctl&&ctl.abort()},4000);
+ fetch(M[n].data,{cache:'no-store',signal:ctl?ctl.signal:undefined}).then(function(r){return r.json()}).then(function(j){clearTimeout(to);
+  if(!j||!j.updated||!Array.isArray(j.countries)||j.updated<M[n].u)return;
+  var old={};M[n].c.forEach(function(c){old[c[0]]=c[2]});
+  var c=j.countries.filter(function(x){return x&&x.published===true&&typeof x.index_pct==='number'}).map(function(x){
+   var s=x.shops_matched!=null?x.shops_matched:x.matched_shops!=null?x.matched_shops:(j.updated===M[n].u?old[x.code]:null);return [x.code,x.index_pct,s==null?null:s]});
+  var all=j.countries.every(function(x){return typeof x.shops_collected==='number'});
+  if(n==='beauty'&&all&&j.countries.length)M.beauty.tot=[j.countries.reduce(function(a,x){return a+x.shops_collected},0),j.countries.length];
+  else if(n==='beauty'&&j.updated!==M.beauty.u)M.beauty.tot=null;
+  if(c.length){M[n].c=c;M[n].u=j.updated;if(n===cur)draw()}if(n==='beauty')cnt()}).catch(function(){})});
+})();
+</script><script>
 // Cards come from /niches.json: a niche is LIVE when its data file says it was updated in the last 14 days.
 (async()=>{const L={"live": "En directo · diario", "soon": "Recogiendo datos · página pronto", "paused": "En pausa", "upd": "Actualizado", "n": {"Chocolate": ["Chocolate", "Precio mediano €/kg en tiendas online + inflación de Eurostat del chocolate"], "Coffee": ["Café", "Café de especialidad €/kg por país y origen + inflación de Eurostat del café"], "Tea": ["Té", "Precios recogidos a diario en la UE. Página pública en preparación."], "Cheese": ["Queso", "Los mismos productos en Alemania, Francia, Italia y España: nivel de precios por país, tipo de comida y marca"], "Beauty & perfume": ["Belleza y perfumes", "Los mismos perfumes y cosméticos en Polonia, Alemania, Francia, Italia y España: nivel de precios por país, categoría y marca"], "Pet food": ["Comida para mascotas", "Los mismos productos en Alemania, Francia, Italia y España: nivel de precios por país, tipo de comida y marca"]}};const g=document.getElementById('niches');try{
  const cfg=await (await fetch('/niches.json',{cache:'no-store'})).json();
