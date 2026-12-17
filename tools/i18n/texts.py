@@ -336,7 +336,7 @@ def home(lang):
 BR = {
  'en': ('For brands — EU Price Index', 'See how every online shop in the EU prices your products: weekly brand price report, first report free, from €199/month.', '''<h1>See how Europe prices your brand</h1>
 <p><b>Every week: your products in every online shop we track, the price gap between shops for the same product, discounts, and price levels by country.</b></p>
-<p>We read the public prices of 400+ online shops in 13 EU countries every day. Nothing to set up — the data is already collected. <a href="{SAMPLE}">See a sample report →</a></p>
+<p>We read the public prices of online shops across the EU and match the same product by barcode or by name and pack size. Beauty alone, 16 December 2026: 378 shops in 20 EU countries. Nothing to set up — the data is already collected. <a href="{SAMPLE}">See a sample report →</a></p>
 <p><a class="cta" href="MAIL">Get a free report for your brand</a></p>
 <h2>What is in the report</h2><ul>
 <li><b>Coverage</b> — how many shops and countries sell your products, and how many offers are in stock.</li>
@@ -362,7 +362,7 @@ BR = {
 <li><b>Your category is missing?</b> Ask us — we add categories on request.</li></ul>'''),
  'de': ('Für Marken — EU Price Index', 'Sehen Sie, wie jeder Onlineshop in der EU Ihre Produkte bepreist: wöchentlicher Markenpreisbericht, erster Bericht kostenlos, ab 199 €/Monat.', '''<h1>Sehen Sie, wie Europa Ihre Marke bepreist</h1>
 <p><b>Jede Woche: Ihre Produkte in jedem erfassten Onlineshop, der Preisabstand zwischen Shops für dasselbe Produkt, Rabatte und das Preisniveau nach Land.</b></p>
-<p>Wir lesen täglich die öffentlichen Preise von über 400 Onlineshops in 13 EU-Ländern. Nichts einzurichten – die Daten sind bereits erfasst. <a href="{SAMPLE}">Beispielbericht ansehen →</a></p>
+<p>Wir lesen die öffentlichen Preise von Onlineshops in der ganzen EU und ordnen dasselbe Produkt über den Barcode oder Namen und Packungsgröße zu. Allein Kosmetik, 16. Dezember 2026: 378 Shops in 20 EU-Ländern. Nichts einzurichten – die Daten sind bereits erfasst. <a href="{SAMPLE}">Beispielbericht ansehen →</a></p>
 <p><a class="cta" href="MAIL">Kostenlosen Bericht für Ihre Marke anfordern</a></p>
 <h2>Was der Bericht enthält</h2><ul>
 <li><b>Abdeckung</b> – wie viele Shops und Länder Ihre Produkte verkaufen und wie viele Angebote lieferbar sind.</li>
@@ -388,7 +388,7 @@ BR = {
 <li><b>Ihre Kategorie fehlt?</b> Schreiben Sie uns – wir nehmen Kategorien auf Anfrage auf.</li></ul>'''),
  'fr': ('Pour les marques — EU Price Index', 'Voyez comment chaque boutique en ligne de l’UE affiche vos produits : rapport hebdomadaire, premier rapport gratuit, à partir de 199 €/mois.', '''<h1>Voyez à quel prix l’Europe vend votre marque</h1>
 <p><b>Chaque semaine : vos produits dans chaque boutique en ligne suivie, l’écart de prix entre boutiques pour un même produit, les remises et les niveaux de prix par pays.</b></p>
-<p>Nous relevons chaque jour les prix publics de plus de 400 boutiques en ligne dans 13 pays de l’UE. Rien à installer : les données sont déjà collectées. <a href="{SAMPLE}">Voir un exemple de rapport →</a></p>
+<p>Nous relevons les prix publics des boutiques en ligne de toute l’UE et rapprochons le même produit par code-barres ou par nom et contenance. Rien qu’en beauté, le 16 décembre 2026 : 378 boutiques dans 20 pays de l’UE. Rien à installer : les données sont déjà collectées. <a href="{SAMPLE}">Voir un exemple de rapport →</a></p>
 <p><a class="cta" href="MAIL">Recevoir un rapport gratuit pour votre marque</a></p>
 <h2>Contenu du rapport</h2><ul>
 <li><b>Couverture</b> — combien de boutiques et de pays vendent vos produits, et combien d’offres sont en stock.</li>
@@ -414,7 +414,7 @@ BR = {
 <li><b>Votre catégorie manque ?</b> Écrivez-nous : nous ajoutons des catégories sur demande.</li></ul>'''),
  'es': ('Para marcas — EU Price Index', 'Vea cómo cada tienda online de la UE pone precio a sus productos: informe semanal, primer informe gratis, desde 199 €/mes.', '''<h1>Vea a qué precio vende Europa su marca</h1>
 <p><b>Cada semana: sus productos en cada tienda online que seguimos, la diferencia de precio entre tiendas para el mismo producto, los descuentos y el nivel de precios por país.</b></p>
-<p>Leemos a diario los precios públicos de más de 400 tiendas online en 13 países de la UE. No hay nada que configurar: los datos ya están recogidos. <a href="{SAMPLE}">Ver un informe de ejemplo →</a></p>
+<p>Leemos los precios públicos de tiendas online de toda la UE y emparejamos el mismo producto por código de barras o por nombre y tamaño. Solo en belleza, 16 de diciembre de 2026: 378 tiendas en 20 países de la UE. No hay nada que configurar: los datos ya están recogidos. <a href="{SAMPLE}">Ver un informe de ejemplo →</a></p>
 <p><a class="cta" href="MAIL">Pedir un informe gratis para su marca</a></p>
 <h2>Qué incluye el informe</h2><ul>
 <li><b>Cobertura</b>: cuántas tiendas y países venden sus productos y cuántas ofertas hay en stock.</li>
@@ -440,7 +440,7 @@ BR = {
 <li><b>¿Falta su categoría?</b> Escríbanos: añadimos categorías a petición.</li></ul>'''),
  'it': ('Per i marchi — EU Price Index', 'Scopri come ogni negozio online dell’UE prezza i tuoi prodotti: report settimanale, primo report gratuito, da 199 €/mese.', '''<h1>Scopri a che prezzo l’Europa vende il tuo marchio</h1>
 <p><b>Ogni settimana: i tuoi prodotti in ogni negozio online che monitoriamo, la differenza di prezzo tra negozi per lo stesso prodotto, gli sconti e il livello dei prezzi per paese.</b></p>
-<p>Leggiamo ogni giorno i prezzi pubblici di oltre 400 negozi online in 13 paesi UE. Niente da configurare: i dati sono già raccolti. <a href="{SAMPLE}">Vedi un report di esempio →</a></p>
+<p>Leggiamo i prezzi pubblici dei negozi online in tutta l’UE e abbiniamo lo stesso prodotto tramite codice a barre o nome e formato. Solo nella bellezza, 16 dicembre 2026: 378 negozi in 20 paesi UE. Niente da configurare: i dati sono già raccolti. <a href="{SAMPLE}">Vedi un report di esempio →</a></p>
 <p><a class="cta" href="MAIL">Richiedi un report gratuito per il tuo marchio</a></p>
 <h2>Cosa contiene il report</h2><ul>
 <li><b>Copertura</b>: quanti negozi e paesi vendono i tuoi prodotti e quante offerte sono disponibili.</li>
@@ -466,7 +466,7 @@ BR = {
 <li><b>Manca la tua categoria?</b> Scrivici: aggiungiamo categorie su richiesta.</li></ul>'''),
  'pl': ('Dla marek — EU Price Index', 'Zobacz, jak każdy sklep internetowy w UE wycenia Twoje produkty: cotygodniowy raport, pierwszy raport za darmo, od 199 €/miesiąc.', '''<h1>Zobacz, jak Europa wycenia Twoją markę</h1>
 <p><b>Co tydzień: Twoje produkty w każdym śledzonym sklepie internetowym, różnica cen między sklepami dla tego samego produktu, rabaty i poziom cen według krajów.</b></p>
-<p>Codziennie odczytujemy publiczne ceny ponad 400 sklepów internetowych w 13 krajach UE. Nic nie trzeba konfigurować — dane są już zebrane. <a href="{SAMPLE}">Zobacz przykładowy raport →</a></p>
+<p>Odczytujemy publiczne ceny sklepów internetowych w całej UE i łączymy ten sam produkt po kodzie kreskowym albo nazwie i wielkości opakowania. Same kosmetyki, 16 grudnia 2026: 378 sklepów w 20 krajach UE. Nic nie trzeba konfigurować — dane są już zebrane. <a href="{SAMPLE}">Zobacz przykładowy raport →</a></p>
 <p><a class="cta" href="MAIL">Odbierz darmowy raport dla swojej marki</a></p>
 <h2>Co zawiera raport</h2><ul>
 <li><b>Zasięg</b> — ile sklepów i krajów sprzedaje Twoje produkty i ile ofert jest dostępnych.</li>
