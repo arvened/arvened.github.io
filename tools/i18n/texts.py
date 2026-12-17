@@ -186,7 +186,8 @@ MAP_SNAP = {
 }
 
 GAME = {
- 'en': dict(d_line='No competitor list to set up. We already read public prices in online shops across the EU and match the same product by barcode or by name and pack size, so you see the shops that sell it, including ones you did not know about.', d_count='Beauty alone, {date}: {s} shops in {c} EU countries.',
+ 'en': dict(i_hi="Hi, I'm Indy. Move the slider and make your guess.", i_next="Next product. What's your guess?", i_alt='Indy, the EU Price Index guide',
+   d_line='No competitor list to set up. We already read public prices in online shops across the EU and match the same product by barcode or by name and pack size, so you see the shops that sell it, including ones you did not know about.', d_count='Beauty alone, {date}: {s} shops in {c} EU countries.',
    title='Guess the price gap — EU Price Index',
    desc='The same product, different shops across the EU. Guess how far apart the prices are, on real prices with the date checked. Brands: first report free.',
    kicker='Game · real prices', h1='Guess the price gap',
@@ -201,7 +202,8 @@ GAME = {
    m_h='Where Europe is dearer and cheaper', m_p='The same products, country by country, compared with the average of the countries shown. A country appears only when 5 or more shops back its figure.',
    m_beauty='Beauty', m_pet='Pet food', m_lo='cheaper', m_hi='dearer', m_tap='Tap a country.',
    m_info='{c}: {p} vs the average · {n} shops', m_info0='{c}: {p} vs the average', m_upd='Data from {date}.', m_src='Full index'),
- 'de': dict(d_line='Keine Wettbewerberliste nötig. Wir lesen bereits öffentliche Preise von Onlineshops in der ganzen EU und ordnen dasselbe Produkt über den Barcode oder Namen und Packungsgröße zu. So sehen Sie die Shops, die es verkaufen, auch die, die Sie nicht kannten.', d_count='Allein Kosmetik, {date}: {s} Shops in {c} EU-Ländern.',
+ 'de': dict(i_hi='Hallo, ich bin Indy. Schieben Sie den Regler und raten Sie.', i_next='Nächstes Produkt. Was schätzen Sie?', i_alt='Indy, der Guide von EU Price Index',
+   d_line='Keine Wettbewerberliste nötig. Wir lesen bereits öffentliche Preise von Onlineshops in der ganzen EU und ordnen dasselbe Produkt über den Barcode oder Namen und Packungsgröße zu. So sehen Sie die Shops, die es verkaufen, auch die, die Sie nicht kannten.', d_count='Allein Kosmetik, {date}: {s} Shops in {c} EU-Ländern.',
    title='Preisabstand raten — EU Price Index',
    desc='Dasselbe Produkt, verschiedene Shops in der EU. Raten Sie, wie weit die Preise auseinanderliegen – echte Preise mit Prüfdatum. Für Marken: erster Bericht kostenlos.',
    kicker='Spiel · echte Preise', h1='Raten Sie den Preisabstand',
@@ -216,7 +218,8 @@ GAME = {
    m_h='Wo Europa teurer und günstiger ist', m_p='Dieselben Produkte, Land für Land, im Vergleich zum Durchschnitt der gezeigten Länder. Ein Land erscheint nur, wenn 5 oder mehr Shops seinen Wert stützen.',
    m_beauty='Kosmetik', m_pet='Tiernahrung', m_lo='günstiger', m_hi='teurer', m_tap='Tippen Sie auf ein Land.',
    m_info='{c}: {p} zum Durchschnitt · {n} Shops', m_info0='{c}: {p} zum Durchschnitt', m_upd='Daten vom {date}.', m_src='Ganzer Index'),
- 'fr': dict(d_line='Aucune liste de concurrents à saisir. Nous relevons déjà les prix publics des boutiques en ligne de toute l’UE et rapprochons le même produit par code-barres ou par nom et contenance : vous voyez les boutiques qui le vendent, même celles que vous ne connaissiez pas.', d_count='Rien qu’en beauté, le {date} : {s} boutiques dans {c} pays de l’UE.',
+ 'fr': dict(i_hi='Bonjour, je suis Indy. Déplacez le curseur et faites votre pronostic.', i_next='Produit suivant. Votre pronostic ?', i_alt='Indy, le guide d’EU Price Index',
+   d_line='Aucune liste de concurrents à saisir. Nous relevons déjà les prix publics des boutiques en ligne de toute l’UE et rapprochons le même produit par code-barres ou par nom et contenance : vous voyez les boutiques qui le vendent, même celles que vous ne connaissiez pas.', d_count='Rien qu’en beauté, le {date} : {s} boutiques dans {c} pays de l’UE.',
    title='Devinez l’écart de prix — EU Price Index',
    desc='Le même produit, différentes boutiques de l’UE. Devinez l’écart entre les prix, sur des prix réels datés. Pour les marques : premier rapport gratuit.',
    kicker='Jeu · prix réels', h1='Devinez l’écart de prix',
@@ -231,7 +234,8 @@ GAME = {
    m_h='Où l’Europe est plus chère ou moins chère', m_p='Les mêmes produits, pays par pays, comparés à la moyenne des pays affichés. Un pays n’apparaît que si 5 boutiques ou plus appuient son chiffre.',
    m_beauty='Beauté', m_pet='Animaux', m_lo='moins cher', m_hi='plus cher', m_tap='Touchez un pays.',
    m_info='{c} : {p} par rapport à la moyenne · {n} boutiques', m_info0='{c} : {p} par rapport à la moyenne', m_upd='Données du {date}.', m_src='Indice complet'),
- 'es': dict(d_line='Sin lista de competidores que configurar. Ya leemos los precios públicos de tiendas online de toda la UE y emparejamos el mismo producto por código de barras o por nombre y tamaño: verá las tiendas que lo venden, también las que no conocía.', d_count='Solo en belleza, {date}: {s} tiendas en {c} países de la UE.',
+ 'es': dict(i_hi='Hola, soy Indy. Mueve el control y haz tu apuesta.', i_next='Siguiente producto. ¿Qué apuestas?', i_alt='Indy, el guía de EU Price Index',
+   d_line='Sin lista de competidores que configurar. Ya leemos los precios públicos de tiendas online de toda la UE y emparejamos el mismo producto por código de barras o por nombre y tamaño: verá las tiendas que lo venden, también las que no conocía.', d_count='Solo en belleza, {date}: {s} tiendas en {c} países de la UE.',
    title='Adivine la diferencia de precio — EU Price Index',
    desc='El mismo producto, distintas tiendas de la UE. Adivine cuánto se separan los precios, con precios reales y fecha de comprobación. Para marcas: primer informe gratis.',
    kicker='Juego · precios reales', h1='Adivine la diferencia de precio',
@@ -246,7 +250,8 @@ GAME = {
    m_h='Dónde Europa es más cara y más barata', m_p='Los mismos productos, país por país, comparados con la media de los países mostrados. Un país aparece solo si 5 o más tiendas respaldan su cifra.',
    m_beauty='Belleza', m_pet='Mascotas', m_lo='más barato', m_hi='más caro', m_tap='Toque un país.',
    m_info='{c}: {p} frente a la media · {n} tiendas', m_info0='{c}: {p} frente a la media', m_upd='Datos del {date}.', m_src='Índice completo'),
- 'it': dict(d_line='Nessuna lista di concorrenti da impostare. Leggiamo già i prezzi pubblici dei negozi online in tutta l’UE e abbiniamo lo stesso prodotto tramite codice a barre o nome e formato: vedi i negozi che lo vendono, anche quelli che non conoscevi.', d_count='Solo nella bellezza, {date}: {s} negozi in {c} paesi UE.',
+ 'it': dict(i_hi='Ciao, sono Indy. Sposta il cursore e prova a indovinare.', i_next='Prossimo prodotto. Quanto dici?', i_alt='Indy, la guida di EU Price Index',
+   d_line='Nessuna lista di concorrenti da impostare. Leggiamo già i prezzi pubblici dei negozi online in tutta l’UE e abbiniamo lo stesso prodotto tramite codice a barre o nome e formato: vedi i negozi che lo vendono, anche quelli che non conoscevi.', d_count='Solo nella bellezza, {date}: {s} negozi in {c} paesi UE.',
    title='Indovina la differenza di prezzo — EU Price Index',
    desc='Lo stesso prodotto, negozi diversi nell’UE. Indovina quanto distano i prezzi, su prezzi reali con data di rilevazione. Per i marchi: primo report gratuito.',
    kicker='Gioco · prezzi reali', h1='Indovina la differenza di prezzo',
@@ -261,7 +266,8 @@ GAME = {
    m_h='Dove l’Europa è più cara e più economica', m_p='Gli stessi prodotti, paese per paese, rispetto alla media dei paesi mostrati. Un paese compare solo se almeno 5 negozi sostengono il suo dato.',
    m_beauty='Bellezza', m_pet='Animali', m_lo='più economico', m_hi='più caro', m_tap='Tocca un paese.',
    m_info='{c}: {p} rispetto alla media · {n} negozi', m_info0='{c}: {p} rispetto alla media', m_upd='Dati del {date}.', m_src='Indice completo'),
- 'pl': dict(d_line='Nie trzeba podawać listy konkurentów. Już odczytujemy publiczne ceny sklepów internetowych w całej UE i łączymy ten sam produkt po kodzie kreskowym albo nazwie i wielkości opakowania, więc widzisz sklepy, które go sprzedają, także te, o których nie wiedziałeś.', d_count='Same kosmetyki, {date}: {s} sklepów w {c} krajach UE.',
+ 'pl': dict(i_hi='Cześć, jestem Indy. Przesuń suwak i zgadnij.', i_next='Następny produkt. Jak myślisz?', i_alt='Indy, przewodnik EU Price Index',
+   d_line='Nie trzeba podawać listy konkurentów. Już odczytujemy publiczne ceny sklepów internetowych w całej UE i łączymy ten sam produkt po kodzie kreskowym albo nazwie i wielkości opakowania, więc widzisz sklepy, które go sprzedają, także te, o których nie wiedziałeś.', d_count='Same kosmetyki, {date}: {s} sklepów w {c} krajach UE.',
    title='Zgadnij różnicę w cenie — EU Price Index',
    desc='Ten sam produkt, różne sklepy w UE. Zgadnij, jak bardzo różnią się ceny — prawdziwe ceny z datą sprawdzenia. Dla marek: pierwszy raport za darmo.',
    kicker='Gra · prawdziwe ceny', h1='Zgadnij różnicę w cenie',
@@ -290,13 +296,14 @@ def home(lang):
                    t=re.sub(r' (?=(ml|kg|g)\b)', '\u00a0', prods[int(r['label'][2:])] if isinstance(r['label'], str) else r['label'][lang])) for r in ROUNDS]
     data = dict(lang=lang, r=rounds, m={k: dict(u=v['updated'], data=v['data'], page=v['page'], c=v['c'], tot=v.get('tot')) for k, v in MAP_SNAP.items()},
                 s={k: g[k] for k in ('hint_c', 'hint_s', 'check', 'next', 'of', 'close', 'more', 'less', 'ans_c', 'ans_s', 'checked',
-                                     'm_tap', 'm_info', 'm_info0', 'm_upd', 'd_count')})
+                                     'm_tap', 'm_info', 'm_info0', 'm_upd', 'd_count', 'i_hi', 'i_next')})
     mail = MAIL.replace('&', '&amp;')
     body = f'''<section class="game" id="game" aria-labelledby="gh">
 <span class="kick">{g["kicker"]}</span>
 <h1 id="gh">{g["h1"]}</h1>
 <p class="q">{g["q"]}</p>
 <div class="gcard">
+ <div class="indy" id="iy"><img src="/assets/indy.webp" width="72" height="72" alt="{g["i_alt"]}" id="ii"><p class="bub" id="ib" aria-live="polite">{g["i_hi"]}</p></div>
  <div class="gtop"><span id="gi" class="mut"></span><span id="gn" class="mut"></span></div>
  <p class="prod" id="gp"></p>
  <label class="sl" id="gl"><span class="mut">{g["you"]}</span><output id="go">+25%</output>

@@ -41,7 +41,7 @@ HOME_JS = '''<script>
 </script>'''
 
 
-HOME_CSS = '''<style>.game{margin:.4em 0 1.6em}.kick{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
+HOME_CSS = '''<style>.game{margin:.4em 0 1.6em}.indy{display:flex;align-items:center;gap:12px;margin:0 0 14px}.indy img{width:72px;height:72px;flex:none;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.18);transition:transform .25s ease;transform-origin:50% 90%}.verdict:empty{display:none}.indy .bub{position:relative;margin:0;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:.95rem;line-height:1.35}.indy .bub:before{content:'';position:absolute;left:-7px;top:50%;margin-top:-6px;border:6px solid transparent;border-right-color:var(--line);border-left:0}.indy.hop img{animation:hop .7s ease}.indy.sad img{animation:shake .6s ease}@keyframes hop{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px) rotate(-6deg)}55%{transform:translateY(0) rotate(4deg)}75%{transform:translateY(-5px)}}@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}50%{transform:rotate(7deg)}75%{transform:rotate(-4deg)}}@media(prefers-reduced-motion:reduce){.indy img{transition:none}.indy.hop img,.indy.sad img{animation:none}}.kick{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
 .game h1{font-size:1.9rem;margin:.15em 0 .3em}.q{margin:0 0 1em}
 .gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .gtop{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}.prod{font-size:1.25rem;font-weight:700;line-height:1.3;margin:.5em 0 .8em}
@@ -79,14 +79,17 @@ var R=D.r.slice(),rest=R.slice(1);for(var i=rest.length-1;i>0;i--){var j=Math.fl
 R=[R[0]].concat(rest);var k=0,done=false,gs=$('gs'),go=$('go'),gb=$('gb'),gr=$('gr');
 function show(){var r=R[k];done=false;$('gi').textContent=fmt(S.of,{i:k+1,n:R.length});
  $('gn').textContent=fmt(r.k==='shops'?S.hint_s:S.hint_c,{n:r.n});$('gp').textContent=r.t;
- gs.disabled=false;gs.value=25;go.textContent='+25%';gr.hidden=true;$('gl').hidden=false;gb.textContent=S.check}
-gs.addEventListener('input',function(){go.textContent='+'+gs.value+'%'});
+ gs.disabled=false;gs.value=25;go.textContent='+25%';gr.hidden=true;$('gl').hidden=false;gb.textContent=S.check;
+ iy.className='indy';ii.style.transform='';ib.textContent=k?S.i_next:S.i_hi}
+var iy=$('iy'),ii=$('ii'),ib=$('ib');
+gs.addEventListener('input',function(){go.textContent='+'+gs.value+'%';ii.style.transform='rotate('+((gs.value-75)/10)+'deg)'});
 gb.addEventListener('click',function(){
  if(done){k=(k+1)%R.length;show();gs.focus();return}
  var r=R[k],g=Math.round((r.hi/r.lo-1)*100),y=+gs.value;done=true;gs.disabled=true;$('gl').hidden=true;
  $('gy').textContent='+'+y+'%';$('gx').textContent='+'+g+'%';
  $('gby').style.width='0';$('gbx').style.width='0';
- $('gv').textContent=Math.abs(y-g)<=10?S.close:(y<g?S.more:S.less);
+ var vt=Math.abs(y-g)<=10?S.close:(y<g?S.more:S.less);$('gv').textContent='';
+ ii.style.transform='';iy.className='indy';void iy.offsetWidth;iy.className='indy '+(Math.abs(y-g)<=10?'hop':'sad');ib.textContent=vt;
  var o={lo:eur(r.lo),hi:eur(r.hi),lc:cname(r.lc),hc:cname(r.hc)};
  $('ga').textContent=fmt(r.k==='shops'?S.ans_s:S.ans_c,o);$('gd').textContent=fmt(S.checked,{date:day(r.d)});
  gr.hidden=false;gb.textContent=S.next;
