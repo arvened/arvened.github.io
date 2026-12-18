@@ -149,27 +149,27 @@ HOME = {
 #   from the sample report (/sample-report/), same date as that report.
 # To refresh: copy new prices and the date from the index JSON, keep the descriptions brand-free, rebuild.
 ROUNDS = [
- dict(kind='countries', date='2026-12-16', n=7, lo=('DE', 72.45), hi=('FR', 124.90),
+ dict(ni='beauty', kind='countries', date='2026-12-16', n=7, lo=('DE', 72.45), hi=('FR', 124.90),
       label=dict(en="Women's eau de parfum, 80 ml", de='Damen-Eau-de-Parfum, 80 ml', fr='Eau de parfum femme, 80 ml',
                  es='Eau de parfum de mujer, 80 ml', it='Eau de parfum donna, 80 ml', pl='Woda perfumowana damska, 80 ml')),
- dict(kind='shops', date='2026-12-07', n=3, lo=('DE', 19.49), hi=('FR', 35.49), label='SR0'),
- dict(kind='countries', date='2026-12-16', n=7, lo=('FR', 14.37), hi=('DK', 27.02),
+ dict(ni='pet', kind='shops', date='2026-12-07', n=3, lo=('DE', 19.49), hi=('FR', 35.49), label='SR0'),
+ dict(ni='beauty', kind='countries', date='2026-12-16', n=7, lo=('FR', 14.37), hi=('DK', 27.02),
       label=dict(en='Face toner, 210 ml', de='Gesichtswasser, 210 ml', fr='Lotion tonique visage, 210 ml',
                  es='Tónico facial, 210 ml', it='Tonico viso, 210 ml', pl='Tonik do twarzy, 210 ml')),
- dict(kind='countries', date='2026-12-16', n=2, lo=('PL', 28.64), hi=('DE', 37.24),
+ dict(ni='pet', kind='countries', date='2026-12-16', n=2, lo=('PL', 28.64), hi=('DE', 37.24),
       label=dict(en='Light dry dog food, 12.5 kg', de='Hunde-Trockenfutter light, 12,5 kg', fr='Croquettes chien light, 12,5 kg',
                  es='Pienso light para perros, 12,5 kg', it='Crocchette light per cani, 12,5 kg', pl='Sucha karma light dla psa, 12,5 kg')),
- dict(kind='countries', date='2026-12-16', n=7, lo=('NL', 58.59), hi=('BE', 105.20),
+ dict(ni='beauty', kind='countries', date='2026-12-16', n=7, lo=('NL', 58.59), hi=('BE', 105.20),
       label=dict(en="Men's parfum, 50 ml", de='Herren-Parfum, 50 ml', fr='Parfum homme, 50 ml',
                  es='Perfume de hombre, 50 ml', it='Profumo uomo, 50 ml', pl='Perfumy męskie, 50 ml')),
- dict(kind='countries', date='2026-12-16', n=3, lo=('ES', 74.99), hi=('FR', 78.07),
+ dict(ni='pet', kind='countries', date='2026-12-16', n=3, lo=('ES', 74.99), hi=('FR', 78.07),
       label=dict(en='Dry food for neutered cats, 10 kg', de='Trockenfutter für kastrierte Katzen, 10 kg', fr='Croquettes chat stérilisé, 10 kg',
                  es='Pienso para gatos esterilizados, 10 kg', it='Crocchette per gatti sterilizzati, 10 kg', pl='Sucha karma dla kotów sterylizowanych, 10 kg')),
- dict(kind='countries', date='2026-12-16', n=7, lo=('DE', 53.87), hi=('IE', 82.00),
+ dict(ni='beauty', kind='countries', date='2026-12-16', n=7, lo=('DE', 53.87), hi=('IE', 82.00),
       label=dict(en="Women's eau de parfum, 30 ml", de='Damen-Eau-de-Parfum, 30 ml', fr='Eau de parfum femme, 30 ml',
                  es='Eau de parfum de mujer, 30 ml', it='Eau de parfum donna, 30 ml', pl='Woda perfumowana damska, 30 ml')),
- dict(kind='shops', date='2026-12-07', n=3, lo=('DE', 54.99), hi=('FR', 78.99), label='SR5'),
- dict(kind='countries', date='2026-12-16', n=2, lo=('PL', 27.98), hi=('DE', 33.49),
+ dict(ni='pet', kind='shops', date='2026-12-07', n=3, lo=('DE', 54.99), hi=('FR', 78.99), label='SR5'),
+ dict(ni='pet', kind='countries', date='2026-12-16', n=2, lo=('PL', 27.98), hi=('DE', 33.49),
       label=dict(en='Wet dog food with chicken, 12 × 800 g', de='Hunde-Nassfutter mit Huhn, 12 × 800 g', fr='Pâtée chien au poulet, 12 × 800 g',
                  es='Comida húmeda para perros con pollo, 12 × 800 g', it='Umido per cani al pollo, 12 × 800 g', pl='Mokra karma dla psa z kurczakiem, 12 × 800 g')),
 ]
@@ -289,22 +289,23 @@ def home(lang):
     import json, re
     h, g, j = HOME[lang], GAME[lang], T[lang]['js']
     n = lambda en: (j['n'].get(en) or [en, ''])
-    cards = (f'<a class="card" href="/chocolate/"><span class="badge">{j["live"]}</span><h3>{n("Chocolate")[0]}</h3></a>'
-             f'<a class="card" href="https://coffee.eupriceindex.com/"><span class="badge">{j["live"]}</span><h3>{n("Coffee")[0]}</h3></a>')
+    cards = (f'<a class="card nc n-choc" href="/chocolate/"><span class="badge">{j["live"]}</span><h3>{n("Chocolate")[0]}</h3></a>'
+             f'<a class="card nc n-coffee" href="https://coffee.eupriceindex.com/"><span class="badge">{j["live"]}</span><h3>{n("Coffee")[0]}</h3></a>')
     prods = SR[lang]['prods']
-    rounds = [dict(k=r['kind'], d=r['date'], n=r['n'], lc=r['lo'][0], lo=r['lo'][1], hc=r['hi'][0], hi=r['hi'][1],
+    rounds = [dict(ni=r['ni'], k=r['kind'], d=r['date'], n=r['n'], lc=r['lo'][0], lo=r['lo'][1], hc=r['hi'][0], hi=r['hi'][1],
                    t=re.sub(r' (?=(ml|kg|g)\b)', '\u00a0', prods[int(r['label'][2:])] if isinstance(r['label'], str) else r['label'][lang])) for r in ROUNDS]
     data = dict(lang=lang, r=rounds, m={k: dict(u=v['updated'], data=v['data'], page=v['page'], c=v['c'], tot=v.get('tot')) for k, v in MAP_SNAP.items()},
                 s={k: g[k] for k in ('hint_c', 'hint_s', 'check', 'next', 'of', 'close', 'more', 'less', 'ans_c', 'ans_s', 'checked',
-                                     'm_tap', 'm_info', 'm_info0', 'm_upd', 'd_count', 'i_hi', 'i_next')})
+                                     'm_tap', 'm_info', 'm_info0', 'm_upd', 'd_count', 'i_hi', 'i_next')}, nl=dict(beauty=T[lang]['nav_beauty'], pet=T[lang]['nav_pet']))
     mail = MAIL.replace('&', '&amp;')
     body = f'''<section class="game" id="game" aria-labelledby="gh">
 <span class="kick">{g["kicker"]}</span>
 <h1 id="gh">{g["h1"]}</h1>
 <p class="q">{g["q"]}</p>
-<div class="gcard">
+<div class="gcard nc n-beauty" id="gc">
  <div class="indy" id="iy"><img src="/assets/indy.webp" width="72" height="72" alt="{g["i_alt"]}" id="ii"><p class="bub" id="ib" aria-live="polite">{g["i_hi"]}</p></div>
  <div class="gtop"><span id="gi" class="mut"></span><span id="gn" class="mut"></span></div>
+ <span id="gk" class="nk"></span>
  <p class="prod" id="gp"></p>
  <label class="sl" id="gl"><span class="mut">{g["you"]}</span><output id="go">+25%</output>
  <input type="range" id="gs" min="0" max="150" step="1" value="25" aria-describedby="gp"></label>
@@ -327,7 +328,7 @@ def home(lang):
 <section aria-labelledby="mh">
 <h2 id="mh">{g["m_h"]}</h2>
 <p class="mut">{g["m_p"]}</p>
-<div class="tabs" role="tablist"><button type="button" role="tab" data-n="beauty" aria-selected="true">{g["m_beauty"]}</button><button type="button" role="tab" data-n="petfood" aria-selected="false">{g["m_pet"]}</button></div>
+<div class="tabs" role="tablist"><button type="button" role="tab" class="nc n-beauty" data-n="beauty" aria-selected="true">{g["m_beauty"]}</button><button type="button" role="tab" class="nc n-pet" data-n="petfood" aria-selected="false">{g["m_pet"]}</button></div>
 <div class="map"><svg id="map" viewBox="0 0 352 400" role="img" aria-labelledby="mh"></svg>
 <div class="leg"><span class="lo">{g["m_lo"]}</span><span class="bar"></span><span class="hi">{g["m_hi"]}</span></div></div>
 <p id="mi" aria-live="polite">{g["m_tap"]}</p>

@@ -10,8 +10,11 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from texts import LANGS, T, PAGES
 
 R = pathlib.Path('.')
-CSS = '''<style>:root{--fg:#1d1d1f;--mut:#6b6b70;--bg:#fff;--card:#f6f4f1;--line:#e3dfd9;--acc:#5a3a22}
-@media(prefers-color-scheme:dark){:root{--fg:#eee;--mut:#a3a3a8;--bg:#161514;--card:#211f1d;--line:#34312e;--acc:#d9a77a}}
+CSS = '''<style>:root{--fg:#1b1a2e;--mut:#5f5d75;--bg:#ffffff;--card:#f5f4fc;--line:#e2e0f2;--acc:#4a35c8;--c-coffee:#7a4a24;--c-choc:#5e2d1f;--c-beauty:#a8203c;--c-pet:#a8510b;--c-cheese:#4f7a28;--c-tea:#1d7556;--c-tools:#48617a}
+@media(prefers-color-scheme:dark){:root{--fg:#eeedf7;--mut:#a6a4bb;--bg:#12111c;--card:#1c1a2b;--line:#2f2c45;--acc:#a99dff;--c-coffee:#e0ac78;--c-choc:#d69a84;--c-beauty:#ff8aa1;--c-pet:#f5a356;--c-cheese:#b3d98a;--c-tea:#6fd3a8;--c-tools:#a8bdd2}}
+.n-coffee{--nc:var(--c-coffee)}.n-choc{--nc:var(--c-choc)}.n-beauty{--nc:var(--c-beauty)}.n-pet{--nc:var(--c-pet)}.n-cheese{--nc:var(--c-cheese)}.n-tea{--nc:var(--c-tea)}.n-tools{--nc:var(--c-tools)}
+nav a.nc{color:var(--nc)}nav a.nc:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--nc);margin-right:5px;vertical-align:1px}
+.card.nc{border-top:4px solid var(--nc)}.card.nc .badge{background:var(--nc)}.card.nc .badge.off{background:var(--line);color:var(--mut)}.card.nc h3{color:var(--nc)}a.card.nc:hover{border-color:var(--nc)}
 *{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.6rem;line-height:1.25;margin:.2em 0}
 h2{font-size:1.15rem;margin:2em 0 .5em}.mut{color:var(--mut);font-size:.9rem}a{color:var(--acc)}
@@ -32,31 +35,32 @@ HOME_JS = '''<script>
 (async()=>{const L=%s;const g=document.getElementById('niches');try{
  const cfg=await (await fetch('/niches.json',{cache:'no-store'})).json();
  const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
- const cards=await Promise.all(cfg.niches.map(async n=>{let up=null;const t=L.n[n.name]||[n.name,n.desc];
+ const NC={'Chocolate':'choc','Coffee':'coffee','Cheese':'cheese','Tea':'tea','Beauty & perfume':'beauty','Pet food':'pet','Tools':'tools'};
+const cards=await Promise.all(cfg.niches.map(async n=>{let up=null;const t=L.n[n.name]||[n.name,n.desc];const k=NC[n.name]?' nc n-'+NC[n.name]:'';
   if(n.data_url){try{const j=await (await fetch(n.data_url,{cache:'no-store'})).json();up=j.updated||null}catch(e){}}
   const live=up&&(Date.now()-Date.parse(up))<15*864e5;
-  if(live&&n.url)return '<a class="card" href="'+esc(n.url)+'"><span class="badge">'+esc(L.live)+'</span><h3>'+esc(t[0])+'</h3><span class="mut">'+esc(t[1])+'<br>'+esc(L.upd)+' '+esc(up)+'</span></a>';
-  return '<div class="card soon"><span class="badge off">'+esc(n.data_url?L.paused:L.soon)+'</span><h3>'+esc(t[0])+'</h3><span class="mut">'+esc(t[1])+'</span></div>'}));
+  if(live&&n.url)return '<a class="card'+k+'" href="'+esc(n.url)+'"><span class="badge">'+esc(L.live)+'</span><h3>'+esc(t[0])+'</h3><span class="mut">'+esc(t[1])+'<br>'+esc(L.upd)+' '+esc(up)+'</span></a>';
+  return '<div class="card soon'+k+'"><span class="badge off">'+esc(n.data_url?L.paused:L.soon)+'</span><h3>'+esc(t[0])+'</h3><span class="mut">'+esc(t[1])+'</span></div>'}));
  g.innerHTML=cards.join('')}catch(e){/* keep the static cards */}})();
 </script>'''
 
 
 HOME_CSS = '''<style>.game{margin:.4em 0 1.6em}.indy{display:flex;align-items:center;gap:12px;margin:0 0 14px}.indy img{width:72px;height:72px;flex:none;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.18);transition:transform .25s ease;transform-origin:50% 90%}.verdict:empty{display:none}.indy .bub{position:relative;margin:0;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:.95rem;line-height:1.35}.indy .bub:before{content:'';position:absolute;left:-7px;top:50%;margin-top:-6px;border:6px solid transparent;border-right-color:var(--line);border-left:0}.indy.hop img{animation:hop .7s ease}.indy.sad img{animation:shake .6s ease}@keyframes hop{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px) rotate(-6deg)}55%{transform:translateY(0) rotate(4deg)}75%{transform:translateY(-5px)}}@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}50%{transform:rotate(7deg)}75%{transform:rotate(-4deg)}}@media(prefers-reduced-motion:reduce){.indy img{transition:none}.indy.hop img,.indy.sad img{animation:none}}.kick{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
 .game h1{font-size:1.9rem;margin:.15em 0 .3em}.q{margin:0 0 1em}
-.gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.gcard.nc{border-top:4px solid var(--nc)}.nk{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:4px;background:var(--nc);color:var(--bg)}.nk{margin-top:.7em}.nk:empty{display:none}
 .gtop{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}.prod{font-size:1.25rem;font-weight:700;line-height:1.3;margin:.5em 0 .8em}
-.sl{display:block;margin-bottom:1em}.sl[hidden]{display:none}.sl output{float:right;font-size:1.6rem;font-weight:800;color:var(--acc);line-height:1}
-.sl input{display:block;width:100%;margin:.9em 0 .2em;height:36px;accent-color:var(--acc)}
+.sl{display:block;margin-bottom:1em}.sl[hidden]{display:none}.sl output{float:right;font-size:1.6rem;font-weight:800;color:var(--nc,var(--acc));line-height:1}
+.sl input{display:block;width:100%;margin:.9em 0 .2em;height:36px;accent-color:var(--nc,var(--acc))}
 .res .bars{display:grid;gap:10px;margin-bottom:.8em}.res .bars div{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:10px}
-.res .bars b{font-size:1.2rem}.res .bars b.big{font-size:2rem;color:var(--acc)}
-.res .bars i{position:absolute;left:0;bottom:0;height:6px;border-radius:3px;background:var(--line);transition:width .6s ease}.res .bars div:last-child i{background:var(--acc)}
+.res .bars b{font-size:1.2rem}.res .bars b.big{font-size:2rem;color:var(--nc,var(--acc))}
+.res .bars i{position:absolute;left:0;bottom:0;height:6px;border-radius:3px;background:var(--line);transition:width .6s ease}.res .bars div:last-child i{background:var(--nc,var(--acc))}
 .verdict{font-weight:700;font-size:1.05rem;margin:.2em 0}.res p{margin:.35em 0}
 .gcard .cta{width:100%;border:0;font:inherit;font-weight:700;font-size:1rem;padding:14px;cursor:pointer;margin-top:.4em}
 .brand{background:var(--acc);color:var(--bg);border-radius:14px;padding:18px 16px;margin:0 0 1em;transition:opacity .4s,transform .4s}
 .brand h2{margin:0 0 .3em;font-size:1.4rem}.brand a{color:var(--bg)}.brand .cta{background:var(--bg);color:var(--acc);font-size:1.05rem}.brand .free{font-size:.92rem;margin-bottom:0}.brand .diff{font-size:.95rem}.brand .cnt{font-size:.85rem;opacity:.85}
 .brand.wait{display:none}.brand.pop{animation:pop .5s ease}@keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .tabs{display:flex;gap:6px;margin:.6em 0}.tabs button{font:inherit;font-size:.9rem;padding:8px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tabs button[aria-selected=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.tabs button.nc[aria-selected=true]{background:var(--nc);border-color:var(--nc)}.tabs button.nc[aria-selected=false]{color:var(--nc);border-color:var(--nc)}
 .map svg{display:block;width:100%;max-width:460px;margin:0 auto}.map text{font:600 11px system-ui,sans-serif;fill:var(--fg);pointer-events:none}.map text.v{font-weight:400;font-size:10px}
 .map rect{cursor:pointer;stroke:var(--bg);stroke-width:2}.map rect.on{stroke:var(--fg)}.map circle{fill:var(--line)}
 .leg{display:flex;align-items:center;justify-content:center;gap:8px;font-size:.8rem;color:var(--mut);margin-top:6px}
@@ -77,7 +81,7 @@ var pct=function(p){return (p>0?'+':p<0?'−':'±')+Math.abs(p).toFixed(1).repla
 /* ---- game ---- */
 var R=D.r.slice(),rest=R.slice(1);for(var i=rest.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=rest[i];rest[i]=rest[j];rest[j]=x}
 R=[R[0]].concat(rest);var k=0,done=false,gs=$('gs'),go=$('go'),gb=$('gb'),gr=$('gr');
-function show(){var r=R[k];done=false;$('gi').textContent=fmt(S.of,{i:k+1,n:R.length});
+function show(){var r=R[k];done=false;$('gc').className='gcard nc n-'+r.ni;$('gk').textContent=D.nl[r.ni]||'';$('gi').textContent=fmt(S.of,{i:k+1,n:R.length});
  $('gn').textContent=fmt(r.k==='shops'?S.hint_s:S.hint_c,{n:r.n});$('gp').textContent=r.t;
  gs.disabled=false;gs.value=25;go.textContent='+25%';gr.hidden=true;$('gl').hidden=false;gb.textContent=S.check;
  iy.className='indy';ii.style.transform='';ib.textContent=k?S.i_next:S.i_hi}
@@ -145,8 +149,8 @@ def build(lang, page):
     t = T[lang]
     nav = (f'<nav><b><a href="{url(lang, "home")}">EU Price Index</a></b>'
            f'<a href="{url(lang, "brands")}">{t["nav_brands"]}</a><a href="https://check.eupriceindex.com/"><b>{t["nav_check"]}</b></a><a href="{url(lang, "sample-report")}">{t["nav_sample"]}</a>'
-           f'<a href="/chocolate/">{t["nav_choc"]}</a><a href="https://coffee.eupriceindex.com/">{t["nav_coffee"]}</a>'
-           f'<a href="https://petfood.eupriceindex.com/">{t["nav_pet"]}</a><a href="https://beauty.eupriceindex.com/">{t["nav_beauty"]}</a><a href="/editorial-policy/">{t["nav_method"]}</a></nav>')
+           f'<a class="nc n-choc" href="/chocolate/">{t["nav_choc"]}</a><a class="nc n-coffee" href="https://coffee.eupriceindex.com/">{t["nav_coffee"]}</a>'
+           f'<a class="nc n-pet" href="https://petfood.eupriceindex.com/">{t["nav_pet"]}</a><a class="nc n-beauty" href="https://beauty.eupriceindex.com/">{t["nav_beauty"]}</a><a href="/editorial-policy/">{t["nav_method"]}</a></nav>')
     langs = '<div class="langs">' + ''.join(
         f'<b>{l.upper()}</b>' if l == lang else f'<a href="{url(l, page)}" hreflang="{l}" lang="{l}">{l.upper()}</a>'
         for l in LANGS) + '</div>'
@@ -167,7 +171,7 @@ def build(lang, page):
 <html lang="{lang}"><head><meta charset="utf-8">
 <script>if(location.protocol==="http:"&&location.hostname!=="localhost")location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#5a3a22"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="EU Prices"><script>if("serviceWorker"in navigator)addEventListener("load",function(){{navigator.serviceWorker.register("/sw.js")}})</script>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#4a35c8"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="EU Prices"><script>if("serviceWorker"in navigator)addEventListener("load",function(){{navigator.serviceWorker.register("/sw.js")}})</script>
 <title>{title}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="https://eupriceindex.com{url(lang, page)}">{alts}
 {CSS}{HOME_CSS if page == 'home' else ''}</head><body><main>
