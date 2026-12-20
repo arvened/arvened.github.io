@@ -18,7 +18,11 @@ nav a.nc{color:var(--nc)}nav a.nc:before{content:"";display:inline-block;width:8
 *{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.6rem;line-height:1.25;margin:.2em 0}
 h2{font-size:1.15rem;margin:2em 0 .5em}.mut{color:var(--mut);font-size:.9rem}a{color:var(--acc)}
-nav{font-size:.9rem;margin-bottom:.4em;display:flex;flex-wrap:wrap;gap:4px 14px}nav a{text-decoration:none;white-space:nowrap}nav b a{color:var(--fg)}
+nav{font-size:.9rem;margin-bottom:.6em;display:flex;flex-wrap:wrap;align-items:center;gap:8px}nav a{text-decoration:none;white-space:nowrap}nav b a{color:var(--fg)}
+nav .navcta{background:var(--acc);color:var(--bg);padding:7px 12px;border-radius:18px;font-weight:600}nav>b{margin-right:auto}
+nav details.more{position:relative}nav summary{list-style:none;cursor:pointer;padding:6px 10px;border:1px solid var(--line);border-radius:18px;color:var(--fg)}nav summary::-webkit-details-marker{display:none}nav summary:after{content:" ▾";font-size:.8em}
+nav details.more>div{position:absolute;right:0;top:calc(100% + 6px);z-index:20;display:flex;flex-direction:column;min-width:210px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.18)}nav details.more>div a{padding:10px 12px;border-radius:8px}nav details.more>div a:hover{background:var(--card)}
+.shop{margin-top:2em}.shop h2{margin-top:0}
 .langs{font-size:.8rem;margin-bottom:1.5em;color:var(--mut)}.langs a{margin-right:8px;text-decoration:none}.langs b{margin-right:8px;color:var(--fg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:1em}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;color:var(--fg);text-decoration:none}
@@ -45,7 +49,7 @@ const cards=await Promise.all(cfg.niches.map(async n=>{let up=null;const t=L.n[n
 </script>'''
 
 
-HOME_CSS = '''<style>.game{margin:.4em 0 1.6em}.indy{display:flex;align-items:center;gap:12px;margin:0 0 14px}.indy img{width:52px;height:52px;flex:none;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.18);transition:transform .25s ease;transform-origin:50% 90%}.verdict:empty{display:none}.indy .bub{position:relative;margin:0;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:.95rem;line-height:1.35}.indy .bub:before{content:'';position:absolute;left:-7px;top:50%;margin-top:-6px;border:6px solid transparent;border-right-color:var(--line);border-left:0}.indy.hop img{animation:hop .7s ease}.indy.sad img{animation:shake .6s ease}@keyframes hop{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px) rotate(-6deg)}55%{transform:translateY(0) rotate(4deg)}75%{transform:translateY(-5px)}}@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}50%{transform:rotate(7deg)}75%{transform:rotate(-4deg)}}@media(prefers-reduced-motion:reduce){.indy img{transition:none}.indy.hop img,.indy.sad img{animation:none}}.kick{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
+HOME_CSS = '''<style>.game{margin:.4em 0 1.6em}.indy{display:flex;align-items:center;gap:12px;margin:0 0 14px}.indy img{width:52px;height:52px;flex:none;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.18);transition:transform .25s ease;transform-origin:50% 90%}.verdict:empty{display:none}.ex{font-size:.88rem;margin:-.4em 0 .9em}.indy .bub{position:relative;margin:0;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:.95rem;line-height:1.35}.indy .bub:before{content:'';position:absolute;left:-7px;top:50%;margin-top:-6px;border:6px solid transparent;border-right-color:var(--line);border-left:0}.indy.hop img{animation:hop .7s ease}.indy.sad img{animation:shake .6s ease}@keyframes hop{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px) rotate(-6deg)}55%{transform:translateY(0) rotate(4deg)}75%{transform:translateY(-5px)}}@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}50%{transform:rotate(7deg)}75%{transform:rotate(-4deg)}}@media(prefers-reduced-motion:reduce){.indy img{transition:none}.indy.hop img,.indy.sad img{animation:none}}.kick{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc)}
 .game h1{font-size:1.9rem;margin:.15em 0 .3em}.q{margin:0 0 1em}
 .gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.gcard.nc{border-top:4px solid var(--nc)}.nk{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:4px;background:var(--nc);color:var(--bg)}.nk{margin-top:.7em}.nk:empty{display:none}
 .gtop{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}.prod{font-size:1.25rem;font-weight:700;line-height:1.3;margin:.5em 0 .8em}
@@ -82,7 +86,7 @@ var pct=function(p){return (p>0?'+':p<0?'−':'±')+Math.abs(p).toFixed(1).repla
 var R=D.r.slice(),rest=R.slice(1);for(var i=rest.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=rest[i];rest[i]=rest[j];rest[j]=x}
 R=[R[0]].concat(rest);var k=0,done=false,gs=$('gs'),go=$('go'),gb=$('gb'),gr=$('gr');
 function show(){var r=R[k];done=false;$('gc').className='gcard nc n-'+r.ni;$('gk').textContent=D.nl[r.ni]||'';$('gi').textContent=fmt(S.of,{i:k+1,n:R.length});
- $('gn').textContent=fmt(r.k==='shops'?S.hint_s:S.hint_c,{n:r.n});$('gp').textContent=r.t;
+ $('gn').textContent=fmt(r.k==='shops'?S.hint_s:S.hint_c,{n:r.n});$('gp').textContent=r.t;$('ge').textContent=fmt(r.k==='shops'?S.e_s:S.e_c,{n:r.n});
  gs.disabled=false;gs.value=25;go.textContent='+25%';gr.hidden=true;$('gl').hidden=false;gb.textContent=S.check;
  iy.className='indy';ii.style.transform='';ib.textContent=k?S.i_next:S.i_hi}
 var iy=$('iy'),ii=$('ii'),ib=$('ib');
@@ -121,7 +125,7 @@ function draw(){var m=M[cur],shown={},bx=[9,9,0,0];svg.textContent='';
   var pick=function(){if(sel)sel.classList.remove('on');r.classList.add('on');sel=r;info(c)};
   g.addEventListener('click',pick);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}});
   svg.appendChild(g)});
- sel=null;$('mi').textContent=S.m_tap;$('mu').textContent=fmt(S.m_upd,{date:day(m.u)});$('ms').href=m.page}
+ sel=null;var ks=Object.keys(shown).sort(function(a,b){return shown[a][1]-shown[b][1]});$('mi').textContent=ks.length>1?fmt(S.m_def,{hc:cname(ks[ks.length-1]),hp:pct(shown[ks[ks.length-1]][1]),lc:cname(ks[0]),lp:pct(shown[ks[0]][1])}):S.m_tap;$('mu').textContent=fmt(S.m_upd,{date:day(m.u)});$('ms').href=m.page}
 Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(b){b.addEventListener('click',function(){
  cur=b.getAttribute('data-n');Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(o){o.setAttribute('aria-selected',o===b?'true':'false')});draw()})});
 function cnt(){var t=M.beauty.tot;$('bc').textContent=t?fmt(S.d_count,{date:day(M.beauty.u),s:t[0],c:t[1]}):''}
@@ -148,13 +152,16 @@ def url(lang, page):
 def build(lang, page):
     t = T[lang]
     nav = (f'<nav><b><a href="{url(lang, "home")}">EU Price Index</a></b>'
-           f'<a href="{url(lang, "brands")}">{t["nav_brands"]}</a><a href="https://check.eupriceindex.com/"><b>{t["nav_check"]}</b></a><a href="{url(lang, "sample-report")}">{t["nav_sample"]}</a>'
+           f'<a class="navcta" href="https://check.eupriceindex.com/">{t["nav_check"]}</a>'
+           f'<details class="more"><summary>{t["nav_menu"]}</summary><div>'
+           f'<a href="{url(lang, "brands")}">{t["nav_plans"]}</a><a href="{url(lang, "sample-report")}">{t["nav_sample"]}</a>'
            f'<a class="nc n-choc" href="/chocolate/">{t["nav_choc"]}</a><a class="nc n-coffee" href="https://coffee.eupriceindex.com/">{t["nav_coffee"]}</a>'
-           f'<a class="nc n-pet" href="https://petfood.eupriceindex.com/">{t["nav_pet"]}</a><a class="nc n-beauty" href="https://beauty.eupriceindex.com/">{t["nav_beauty"]}</a><a href="/editorial-policy/">{t["nav_method"]}</a></nav>')
+           f'<a class="nc n-pet" href="https://petfood.eupriceindex.com/">{t["nav_pet"]}</a><a class="nc n-beauty" href="https://beauty.eupriceindex.com/">{t["nav_beauty"]}</a>'
+           f'<a href="/editorial-policy/">{t["nav_method"]}</a></div></details></nav>')
     langs = '<div class="langs">' + ''.join(
         f'<b>{l.upper()}</b>' if l == lang else f'<a href="{url(l, page)}" hreflang="{l}" lang="{l}">{l.upper()}</a>'
         for l in LANGS) + '</div>'
-    foot = (f'<footer>EU Price Index · <a href="{url(lang, "brands")}">{t["nav_brands"]}</a> · '
+    foot = (f'<footer>EU Price Index · <a href="{url(lang, "brands")}">{t["nav_plans"]}</a> · '
             f'<a href="{url(lang, "sample-report")}">{t["nav_sample"]}</a> · <a href="{url(lang, "partners")}">{t["nav_partners"]}</a> · '
             f'<a href="/editorial-policy/">{t["foot_method"]}</a> · <a href="/bot/">{t["foot_bot"]}</a> · '
             f'<a href="/privacy/">{t["foot_privacy"]}</a> · <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a>'
@@ -181,6 +188,8 @@ def build(lang, page):
 {foot}
 </main>{js}</body></html>
 '''
+    # Cloudflare email obfuscation turns mailto links into a JS-only placeholder; keep them readable as plain text.
+    html = re.sub(r'(<a href="mailto:[^"]*"[^>]*>.*?</a>)', r'<!--email_off-->\1<!--/email_off-->', html)
     out = R / url(lang, page).lstrip('/') / 'index.html'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html)

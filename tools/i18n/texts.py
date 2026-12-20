@@ -4,10 +4,10 @@ LANGS = ['en', 'de', 'fr', 'es', 'it', 'pl']
 MAIL = 'mailto:partners@eupriceindex.com?subject=Free%20brand%20report'
 
 T = {
- 'en': dict(nav_brands='For brands', nav_sample='Sample report', nav_choc='Chocolate', nav_coffee='Coffee', nav_pet='Pet food', nav_beauty='Beauty', nav_check='Check your brand', nav_method='Method',
+ 'en': dict(nav_menu='Menu', nav_plans='Plans &amp; prices', nav_brands='For brands', nav_sample='Sample report', nav_choc='Chocolate', nav_coffee='Coffee', nav_pet='Pet food', nav_beauty='Beauty', nav_check='Check your brand', nav_method='Method',
             nav_partners='Partners', foot_method='Method &amp; editorial policy', foot_bot='Our crawler', foot_privacy='Privacy', foot_en_only='',
             js=dict(live='Live · daily', soon='Collecting · page soon', paused='Paused', upd='Updated', n={})),
- 'de': dict(nav_brands='Für Marken', nav_sample='Beispielbericht', nav_choc='Schokolade', nav_coffee='Kaffee', nav_pet='Tiernahrung', nav_beauty='Kosmetik', nav_check='Marke prüfen', nav_method='Methode',
+ 'de': dict(nav_menu='Menü', nav_plans='Tarife &amp; Preise', nav_brands='Für Marken', nav_sample='Beispielbericht', nav_choc='Schokolade', nav_coffee='Kaffee', nav_pet='Tiernahrung', nav_beauty='Kosmetik', nav_check='Marke prüfen', nav_method='Methode',
             nav_partners='Partner', foot_method='Methode &amp; Redaktionsrichtlinie', foot_bot='Unser Crawler', foot_privacy='Datenschutz',
             foot_en_only='Methode, Datenschutz, Crawler und die Preisindizes sind auf Englisch.',
             js=dict(live='Live · täglich', soon='Wird erfasst · Seite folgt', paused='Pausiert', upd='Aktualisiert',
@@ -17,7 +17,7 @@ T = {
                        'Cheese': ['Käse', 'Dieselben Produkte in Deutschland, Frankreich, Italien und Spanien: Preisniveau nach Land, Futterart und Marke'],
                        'Beauty & perfume': ['Kosmetik & Parfum', 'Dieselben Parfums und Pflegeprodukte in Polen, Deutschland, Frankreich, Italien und Spanien: Preisniveau nach Land, Kategorie und Marke'],
                        'Pet food': ['Tiernahrung', 'Dieselben Produkte in Deutschland, Frankreich, Italien und Spanien: Preisniveau nach Land, Futterart und Marke']})),
- 'fr': dict(nav_brands='Pour les marques', nav_sample='Exemple de rapport', nav_choc='Chocolat', nav_coffee='Café', nav_pet='Animaux', nav_beauty='Beauté', nav_check='Tester ma marque', nav_method='Méthode',
+ 'fr': dict(nav_menu='Menu', nav_plans='Offres et tarifs', nav_brands='Pour les marques', nav_sample='Exemple de rapport', nav_choc='Chocolat', nav_coffee='Café', nav_pet='Animaux', nav_beauty='Beauté', nav_check='Tester ma marque', nav_method='Méthode',
             nav_partners='Partenaires', foot_method='Méthode et charte éditoriale', foot_bot='Notre robot', foot_privacy='Confidentialité',
             foot_en_only='La méthode, la confidentialité, le robot et les indices de prix sont en anglais.',
             js=dict(live='En direct · quotidien', soon='Collecte en cours · page bientôt', paused='En pause', upd='Mis à jour le',
@@ -27,7 +27,7 @@ T = {
                        'Cheese': ['Fromage', 'Les mêmes produits en Allemagne, France, Italie et Espagne : niveau de prix par pays, type d’aliment et marque'],
                        'Beauty & perfume': ['Beauté & parfums', 'Les mêmes parfums et soins en Pologne, Allemagne, France, Italie et Espagne : niveau de prix par pays, catégorie et marque'],
                        'Pet food': ['Alimentation animale', 'Les mêmes produits en Allemagne, France, Italie et Espagne : niveau de prix par pays, type d’aliment et marque']})),
- 'es': dict(nav_brands='Para marcas', nav_sample='Informe de ejemplo', nav_choc='Chocolate', nav_coffee='Café', nav_pet='Mascotas', nav_beauty='Belleza', nav_check='Comprobar mi marca', nav_method='Método',
+ 'es': dict(nav_menu='Menú', nav_plans='Planes y precios', nav_brands='Para marcas', nav_sample='Informe de ejemplo', nav_choc='Chocolate', nav_coffee='Café', nav_pet='Mascotas', nav_beauty='Belleza', nav_check='Comprobar mi marca', nav_method='Método',
             nav_partners='Socios', foot_method='Método y política editorial', foot_bot='Nuestro rastreador', foot_privacy='Privacidad',
             foot_en_only='El método, la privacidad, el rastreador y los índices de precios están en inglés.',
             js=dict(live='En directo · diario', soon='Recogiendo datos · página pronto', paused='En pausa', upd='Actualizado',
@@ -37,7 +37,7 @@ T = {
                        'Cheese': ['Queso', 'Los mismos productos en Alemania, Francia, Italia y España: nivel de precios por país, tipo de comida y marca'],
                        'Beauty & perfume': ['Belleza y perfumes', 'Los mismos perfumes y cosméticos en Polonia, Alemania, Francia, Italia y España: nivel de precios por país, categoría y marca'],
                        'Pet food': ['Comida para mascotas', 'Los mismos productos en Alemania, Francia, Italia y España: nivel de precios por país, tipo de comida y marca']})),
- 'it': dict(nav_brands='Per i marchi', nav_sample='Report di esempio', nav_choc='Cioccolato', nav_coffee='Caffè', nav_pet='Animali', nav_beauty='Bellezza', nav_check='Verifica il marchio', nav_method='Metodo',
+ 'it': dict(nav_menu='Menu', nav_plans='Piani e prezzi', nav_brands='Per i marchi', nav_sample='Report di esempio', nav_choc='Cioccolato', nav_coffee='Caffè', nav_pet='Animali', nav_beauty='Bellezza', nav_check='Verifica il marchio', nav_method='Metodo',
             nav_partners='Partner', foot_method='Metodo e linee editoriali', foot_bot='Il nostro crawler', foot_privacy='Privacy',
             foot_en_only='Metodo, privacy, crawler e indici dei prezzi sono in inglese.',
             js=dict(live='Attivo · ogni giorno', soon='Raccolta in corso · pagina in arrivo', paused='In pausa', upd='Aggiornato',
@@ -47,7 +47,7 @@ T = {
                        'Cheese': ['Formaggio', 'Gli stessi prodotti in Germania, Francia, Italia e Spagna: livello dei prezzi per paese, tipo di alimento e marca'],
                        'Beauty & perfume': ['Bellezza e profumi', 'Gli stessi profumi e prodotti di cura in Polonia, Germania, Francia, Italia e Spagna: livello dei prezzi per paese, categoria e marca'],
                        'Pet food': ['Alimenti per animali', 'Gli stessi prodotti in Germania, Francia, Italia e Spagna: livello dei prezzi per paese, tipo di alimento e marca']})),
- 'pl': dict(nav_brands='Dla marek', nav_sample='Przykładowy raport', nav_choc='Czekolada', nav_coffee='Kawa', nav_pet='Karma', nav_beauty='Kosmetyki', nav_check='Sprawdź markę', nav_method='Metoda',
+ 'pl': dict(nav_menu='Menu', nav_plans='Cennik', nav_brands='Dla marek', nav_sample='Przykładowy raport', nav_choc='Czekolada', nav_coffee='Kawa', nav_pet='Karma', nav_beauty='Kosmetyki', nav_check='Sprawdź markę', nav_method='Metoda',
             nav_partners='Partnerzy', foot_method='Metoda i zasady redakcyjne', foot_bot='Nasz robot', foot_privacy='Prywatność',
             foot_en_only='Metoda, prywatność, robot i indeksy cen są po angielsku.',
             js=dict(live='Na żywo · codziennie', soon='Zbieramy dane · strona wkrótce', paused='Wstrzymane', upd='Aktualizacja',
@@ -186,7 +186,7 @@ MAP_SNAP = {
 }
 
 GAME = {
- 'en': dict(i_hi="Hi, I'm Priscilla. Move the slider and make your guess.", i_next="Next product. What's your guess?", i_alt='Priscilla, the EU Price Index hostess',
+ 'en': dict(e_c="Top: the country where the product's typical price is highest. Bottom: the country where it is lowest. Guess how many % more it costs at the top.", e_s='Top: the dearest of the {n} shops we compared. Bottom: the cheapest. Guess how many % more it costs at the top.', m_def='Dearest: {hc} ({hp}). Cheapest: {lc} ({lp}). Tap a country for its figure.', s_h='Shop owner?', s_p="We read only the prices your shop shows to any visitor, and we never name shops on public pages. To correct or remove your shop's data, write to {mail}. You can also block our crawler in robots.txt: {bot}.", s_bot='how our crawler works', i_hi="Hi, I'm Priscilla. Move the slider and make your guess.", i_next="Next product. What's your guess?", i_alt='Priscilla, the EU Price Index hostess',
    d_line='No competitor list to set up. We already read public prices in online shops across the EU and match the same product by barcode or by name and pack size, so you see the shops that sell it, including ones you did not know about.', d_count='Beauty alone, {date}: {s} shops in {c} EU countries.',
    title='Guess the price gap — EU Price Index',
    desc='The same product, different shops across the EU. Guess how far apart the prices are, on real prices with the date checked. Brands: first report free.',
@@ -202,7 +202,7 @@ GAME = {
    m_h='Where Europe is dearer and cheaper', m_p='The same products, country by country, compared with the average of the countries shown. A country appears only when 5 or more shops back its figure.',
    m_beauty='Beauty', m_pet='Pet food', m_lo='cheaper', m_hi='dearer', m_tap='Tap a country.',
    m_info='{c}: {p} vs the average · {n} shops', m_info0='{c}: {p} vs the average', m_upd='Data from {date}.', m_src='Full index'),
- 'de': dict(i_hi='Hallo, ich bin Priscilla. Schieben Sie den Regler und raten Sie.', i_next='Nächstes Produkt. Was schätzen Sie?', i_alt='Priscilla, die Gastgeberin von EU Price Index',
+ 'de': dict(e_c='Teuerster Ort: das Land mit dem höchsten typischen Preis. Günstigster: das Land mit dem niedrigsten. Schätzen Sie, wie viel Prozent mehr es dort kostet.', e_s='Teuerster Ort: der teuerste der {n} verglichenen Shops. Günstigster: der billigste. Schätzen Sie, wie viel Prozent mehr es dort kostet.', m_def='Am teuersten: {hc} ({hp}). Am günstigsten: {lc} ({lp}). Tippen Sie auf ein Land für seinen Wert.', s_h='Sie betreiben einen Shop?', s_p='Wir lesen nur die Preise, die Ihr Shop jedem Besucher zeigt, und nennen auf öffentlichen Seiten keine Shops. Um die Daten Ihres Shops korrigieren oder entfernen zu lassen, schreiben Sie an {mail}. Sie können unseren Crawler auch per robots.txt sperren: {bot}.', s_bot='so arbeitet unser Crawler', i_hi='Hallo, ich bin Priscilla. Schieben Sie den Regler und raten Sie.', i_next='Nächstes Produkt. Was schätzen Sie?', i_alt='Priscilla, die Gastgeberin von EU Price Index',
    d_line='Keine Wettbewerberliste nötig. Wir lesen bereits öffentliche Preise von Onlineshops in der ganzen EU und ordnen dasselbe Produkt über den Barcode oder Namen und Packungsgröße zu. So sehen Sie die Shops, die es verkaufen, auch die, die Sie nicht kannten.', d_count='Allein Kosmetik, {date}: {s} Shops in {c} EU-Ländern.',
    title='Preisabstand raten — EU Price Index',
    desc='Dasselbe Produkt, verschiedene Shops in der EU. Raten Sie, wie weit die Preise auseinanderliegen – echte Preise mit Prüfdatum. Für Marken: erster Bericht kostenlos.',
@@ -218,7 +218,7 @@ GAME = {
    m_h='Wo Europa teurer und günstiger ist', m_p='Dieselben Produkte, Land für Land, im Vergleich zum Durchschnitt der gezeigten Länder. Ein Land erscheint nur, wenn 5 oder mehr Shops seinen Wert stützen.',
    m_beauty='Kosmetik', m_pet='Tiernahrung', m_lo='günstiger', m_hi='teurer', m_tap='Tippen Sie auf ein Land.',
    m_info='{c}: {p} zum Durchschnitt · {n} Shops', m_info0='{c}: {p} zum Durchschnitt', m_upd='Daten vom {date}.', m_src='Ganzer Index'),
- 'fr': dict(i_hi='Bonjour, je suis Priscilla. Déplacez le curseur et faites votre pronostic.', i_next='Produit suivant. Votre pronostic ?', i_alt='Priscilla, l’hôtesse d’EU Price Index',
+ 'fr': dict(e_c='Le plus haut : le pays où le prix habituel est le plus élevé. Le plus bas : celui où il est le plus faible. Devinez de combien de % il est plus cher en haut.', e_s='Le plus haut : la boutique la plus chère des {n} comparées. Le plus bas : la moins chère. Devinez de combien de % il est plus cher en haut.', m_def='Le plus cher : {hc} ({hp}). Le moins cher : {lc} ({lp}). Touchez un pays pour voir son chiffre.', s_h='Vous gérez une boutique ?', s_p='Nous lisons seulement les prix que votre boutique montre à tout visiteur, et nous ne citons aucune boutique sur nos pages publiques. Pour faire corriger ou retirer les données de votre boutique, écrivez à {mail}. Vous pouvez aussi bloquer notre robot dans robots.txt : {bot}.', s_bot='comment fonctionne notre robot', i_hi='Bonjour, je suis Priscilla. Déplacez le curseur et faites votre pronostic.', i_next='Produit suivant. Votre pronostic ?', i_alt='Priscilla, l’hôtesse d’EU Price Index',
    d_line='Aucune liste de concurrents à saisir. Nous relevons déjà les prix publics des boutiques en ligne de toute l’UE et rapprochons le même produit par code-barres ou par nom et contenance : vous voyez les boutiques qui le vendent, même celles que vous ne connaissiez pas.', d_count='Rien qu’en beauté, le {date} : {s} boutiques dans {c} pays de l’UE.',
    title='Devinez l’écart de prix — EU Price Index',
    desc='Le même produit, différentes boutiques de l’UE. Devinez l’écart entre les prix, sur des prix réels datés. Pour les marques : premier rapport gratuit.',
@@ -234,7 +234,7 @@ GAME = {
    m_h='Où l’Europe est plus chère ou moins chère', m_p='Les mêmes produits, pays par pays, comparés à la moyenne des pays affichés. Un pays n’apparaît que si 5 boutiques ou plus appuient son chiffre.',
    m_beauty='Beauté', m_pet='Animaux', m_lo='moins cher', m_hi='plus cher', m_tap='Touchez un pays.',
    m_info='{c} : {p} par rapport à la moyenne · {n} boutiques', m_info0='{c} : {p} par rapport à la moyenne', m_upd='Données du {date}.', m_src='Indice complet'),
- 'es': dict(i_hi='Hola, soy Priscilla. Mueve el control y haz tu apuesta.', i_next='Siguiente producto. ¿Qué apuestas?', i_alt='Priscilla, la anfitriona de EU Price Index',
+ 'es': dict(e_c='Punto más alto: el país con el precio habitual más alto. Más bajo: el país con el más bajo. Adivina cuánto % más cuesta en el más alto.', e_s='Punto más alto: la tienda más cara de las {n} comparadas. Más bajo: la más barata. Adivina cuánto % más cuesta en el más alto.', m_def='Más caro: {hc} ({hp}). Más barato: {lc} ({lp}). Toque un país para ver su cifra.', s_h='¿Tiene una tienda online?', s_p='Solo leemos los precios que su tienda muestra a cualquier visitante y nunca nombramos tiendas en páginas públicas. Para corregir o retirar los datos de su tienda, escriba a {mail}. También puede bloquear nuestro rastreador en robots.txt: {bot}.', s_bot='cómo funciona nuestro rastreador', i_hi='Hola, soy Priscilla. Mueve el control y haz tu apuesta.', i_next='Siguiente producto. ¿Qué apuestas?', i_alt='Priscilla, la anfitriona de EU Price Index',
    d_line='Sin lista de competidores que configurar. Ya leemos los precios públicos de tiendas online de toda la UE y emparejamos el mismo producto por código de barras o por nombre y tamaño: verá las tiendas que lo venden, también las que no conocía.', d_count='Solo en belleza, {date}: {s} tiendas en {c} países de la UE.',
    title='Adivine la diferencia de precio — EU Price Index',
    desc='El mismo producto, distintas tiendas de la UE. Adivine cuánto se separan los precios, con precios reales y fecha de comprobación. Para marcas: primer informe gratis.',
@@ -250,7 +250,7 @@ GAME = {
    m_h='Dónde Europa es más cara y más barata', m_p='Los mismos productos, país por país, comparados con la media de los países mostrados. Un país aparece solo si 5 o más tiendas respaldan su cifra.',
    m_beauty='Belleza', m_pet='Mascotas', m_lo='más barato', m_hi='más caro', m_tap='Toque un país.',
    m_info='{c}: {p} frente a la media · {n} tiendas', m_info0='{c}: {p} frente a la media', m_upd='Datos del {date}.', m_src='Índice completo'),
- 'it': dict(i_hi='Ciao, sono Priscilla. Sposta il cursore e prova a indovinare.', i_next='Prossimo prodotto. Quanto dici?', i_alt='Priscilla, la padrona di casa di EU Price Index',
+ 'it': dict(e_c='Punto più caro: il paese con il prezzo tipico più alto. Più economico: quello con il più basso. Indovina quanto costa in più, in %.', e_s='Punto più caro: il negozio più caro dei {n} confrontati. Più economico: il meno caro. Indovina quanto costa in più, in %.', m_def='Più caro: {hc} ({hp}). Più economico: {lc} ({lp}). Tocca un paese per vedere il suo valore.', s_h='Hai un negozio online?', s_p='Leggiamo solo i prezzi che il tuo negozio mostra a qualsiasi visitatore e non nominiamo mai i negozi nelle pagine pubbliche. Per correggere o rimuovere i dati del tuo negozio scrivi a {mail}. Puoi anche bloccare il nostro crawler in robots.txt: {bot}.', s_bot='come funziona il nostro crawler', i_hi='Ciao, sono Priscilla. Sposta il cursore e prova a indovinare.', i_next='Prossimo prodotto. Quanto dici?', i_alt='Priscilla, la padrona di casa di EU Price Index',
    d_line='Nessuna lista di concorrenti da impostare. Leggiamo già i prezzi pubblici dei negozi online in tutta l’UE e abbiniamo lo stesso prodotto tramite codice a barre o nome e formato: vedi i negozi che lo vendono, anche quelli che non conoscevi.', d_count='Solo nella bellezza, {date}: {s} negozi in {c} paesi UE.',
    title='Indovina la differenza di prezzo — EU Price Index',
    desc='Lo stesso prodotto, negozi diversi nell’UE. Indovina quanto distano i prezzi, su prezzi reali con data di rilevazione. Per i marchi: primo report gratuito.',
@@ -266,7 +266,7 @@ GAME = {
    m_h='Dove l’Europa è più cara e più economica', m_p='Gli stessi prodotti, paese per paese, rispetto alla media dei paesi mostrati. Un paese compare solo se almeno 5 negozi sostengono il suo dato.',
    m_beauty='Bellezza', m_pet='Animali', m_lo='più economico', m_hi='più caro', m_tap='Tocca un paese.',
    m_info='{c}: {p} rispetto alla media · {n} negozi', m_info0='{c}: {p} rispetto alla media', m_upd='Dati del {date}.', m_src='Indice completo'),
- 'pl': dict(i_hi='Cześć, jestem Priscilla. Przesuń suwak i zgadnij.', i_next='Następny produkt. Jak myślisz?', i_alt='Priscilla, gospodyni EU Price Index',
+ 'pl': dict(e_c='Najdroższe miejsce: kraj z najwyższą typową ceną. Najtańsze: kraj z najniższą. Zgadnij, o ile procent drożej jest w najdroższym.', e_s='Najdroższe miejsce: najdroższy z {n} porównanych sklepów. Najtańsze: najtańszy. Zgadnij, o ile procent drożej jest w najdroższym.', m_def='Najdrożej: {hc} ({hp}). Najtaniej: {lc} ({lp}). Dotknij kraju, by zobaczyć jego wynik.', s_h='Prowadzisz sklep?', s_p='Czytamy tylko ceny, które Twój sklep pokazuje każdemu odwiedzającemu, i nigdy nie podajemy nazw sklepów na stronach publicznych. Aby poprawić lub usunąć dane swojego sklepu, napisz na {mail}. Możesz też zablokować naszego robota w robots.txt: {bot}.', s_bot='jak działa nasz robot', i_hi='Cześć, jestem Priscilla. Przesuń suwak i zgadnij.', i_next='Następny produkt. Jak myślisz?', i_alt='Priscilla, gospodyni EU Price Index',
    d_line='Nie trzeba podawać listy konkurentów. Już odczytujemy publiczne ceny sklepów internetowych w całej UE i łączymy ten sam produkt po kodzie kreskowym albo nazwie i wielkości opakowania, więc widzisz sklepy, które go sprzedają, także te, o których nie wiedziałeś.', d_count='Same kosmetyki, {date}: {s} sklepów w {c} krajach UE.',
    title='Zgadnij różnicę w cenie — EU Price Index',
    desc='Ten sam produkt, różne sklepy w UE. Zgadnij, jak bardzo różnią się ceny — prawdziwe ceny z datą sprawdzenia. Dla marek: pierwszy raport za darmo.',
@@ -296,7 +296,7 @@ def home(lang):
                    t=re.sub(r' (?=(ml|kg|g)\b)', '\u00a0', prods[int(r['label'][2:])] if isinstance(r['label'], str) else r['label'][lang])) for r in ROUNDS]
     data = dict(lang=lang, r=rounds, m={k: dict(u=v['updated'], data=v['data'], page=v['page'], c=v['c'], tot=v.get('tot')) for k, v in MAP_SNAP.items()},
                 s={k: g[k] for k in ('hint_c', 'hint_s', 'check', 'next', 'of', 'close', 'more', 'less', 'ans_c', 'ans_s', 'checked',
-                                     'm_tap', 'm_info', 'm_info0', 'm_upd', 'd_count', 'i_hi', 'i_next')}, nl=dict(beauty=T[lang]['nav_beauty'], pet=T[lang]['nav_pet']))
+                                     'm_tap', 'm_info', 'm_info0', 'm_upd', 'd_count', 'i_hi', 'i_next', 'e_c', 'e_s', 'm_def')}, nl=dict(beauty=T[lang]['nav_beauty'], pet=T[lang]['nav_pet']))
     mail = MAIL.replace('&', '&amp;')
     body = f'''<section class="game" id="game" aria-labelledby="gh">
 <span class="kick">{g["kicker"]}</span>
@@ -307,6 +307,7 @@ def home(lang):
  <div class="gtop"><span id="gi" class="mut"></span><span id="gn" class="mut"></span></div>
  <span id="gk" class="nk"></span>
  <p class="prod" id="gp"></p>
+ <p class="mut ex" id="ge"></p>
  <label class="sl" id="gl"><span class="mut">{g["you"]}</span><output id="go">+25%</output>
  <input type="range" id="gs" min="0" max="150" step="1" value="25" aria-describedby="gp"></label>
  <div class="res" id="gr" aria-live="polite" hidden>
@@ -315,14 +316,13 @@ def home(lang):
  </div>
  <button type="button" class="cta" id="gb">{g["check"]}</button>
 </div>
-<noscript><p class="mut">{g["q"]}</p></noscript>
 </section>
 <section class="brand" id="brand" aria-labelledby="bh">
 <h2 id="bh">{g["b_h"]}</h2>
 <p>{g["b_p"]}</p>
 <p class="diff">{g["d_line"]}</p>
 <p class="cnt" id="bc"></p>
-<p><a class="cta" href="https://check.eupriceindex.com/">{g["b_btn"]}</a></p>
+<p><a class="cta" href="https://check.eupriceindex.com/">{T[lang]["nav_check"]}</a></p>
 <p class="free"><b><a href="{mail}">{g["b_free"]}</a></b> · {g["b_tiers"]} <a href="{{BRANDS}}">{g["b_more"]} →</a></p>
 </section>
 <section aria-labelledby="mh">
@@ -330,11 +330,12 @@ def home(lang):
 <p class="mut">{g["m_p"]}</p>
 <div class="tabs" role="tablist"><button type="button" role="tab" class="nc n-beauty" data-n="beauty" aria-selected="true">{g["m_beauty"]}</button><button type="button" role="tab" class="nc n-pet" data-n="petfood" aria-selected="false">{g["m_pet"]}</button></div>
 <div class="map"><svg id="map" viewBox="0 0 352 400" role="img" aria-labelledby="mh"></svg>
-<div class="leg"><span class="lo">{g["m_lo"]}</span><span class="bar"></span><span class="hi">{g["m_hi"]}</span></div></div>
+<div class="leg"><span class="lo">−&#8239;{g["m_lo"]}</span><span class="bar"></span><span class="hi">{g["m_hi"]}&#8239;+</span></div></div>
 <p id="mi" aria-live="polite">{g["m_tap"]}</p>
 <p class="mut"><span id="mu"></span> <a id="ms" href="https://beauty.eupriceindex.com/">{g["m_src"]} →</a></p>
 </section>
 <h2>{h["h_idx"]}</h2><div class="grid" id="niches">{cards}</div>
+<section class="shop card" aria-labelledby="sh"><h2 id="sh">{g["s_h"]}</h2><p>{g["s_p"].format(mail='<a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a>', bot='<a href="/bot/">'+g["s_bot"]+'</a>')}</p></section>
 <h2>{h["h_how"]}</h2><p>{h["how"]}</p>
 <script id="gdata" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>'''
     return g['title'], g['desc'], body
