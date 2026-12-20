@@ -2,9 +2,9 @@
  "updated": "2026-12-16",
  "unit": "EUR per kg, median",
  "shops": {
-  "PL": 7,
+  "PL": 8,
   "DE": 10,
-  "FR": 12
+  "FR": 13
  },
  "groups": [
   {
