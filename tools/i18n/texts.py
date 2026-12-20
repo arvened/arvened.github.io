@@ -285,6 +285,17 @@ GAME = {
 }
 
 
+# Free monthly price review: email signup (Brevo form, double opt-in). Linked, not embedded, so our pages keep no third-party code or cookies.
+SUB_FORM = "https://4edd1410.sibforms.com/v2/serve/MUIFAFm-QbyUBP0hfX8Z4xPUtJlXYVhzRTvTvevjpYLoylvsL14mGLFfZO5FuzwgvIaMVe9QGa1SHcD0DJ4xtdSPkz3IDRi6T82vnLmRYdUktlD3xEH0NeTSEcSiQ70yvpvQY-kodxVkbnhaDvCvZ2WKyR5WLtbRkVFJMZ604THX86BD7Cq4pGE5JKtGzLukLEhgMiHBB3STX1IpiA=="
+SUB = {
+ 'en': dict(h="Free monthly price review", p="Once a month: online retail price trends in Europe for coffee, chocolate, pet food and beauty, sent to your inbox. Free. You confirm by email and can unsubscribe any time.", b="Subscribe free"),
+ 'de': dict(h="Kostenloser monatlicher Preisüberblick", p="Einmal im Monat: wie sich die Online-Verkaufspreise in Europa für Kaffee, Schokolade, Tierfutter und Kosmetik entwickeln, direkt in Ihr Postfach. Kostenlos. Sie bestätigen per E-Mail und können jederzeit abbestellen. Formular auf Englisch.", b="Kostenlos abonnieren"),
+ 'fr': dict(h="Revue mensuelle des prix, gratuite", p="Une fois par mois : l'évolution des prix de vente en ligne en Europe pour le café, le chocolat, l'alimentation animale et la beauté, dans votre boîte mail. Gratuit. Vous confirmez par e-mail et pouvez vous désinscrire à tout moment. Formulaire en anglais.", b="S'abonner gratuitement"),
+ 'es': dict(h="Resumen mensual de precios gratuito", p="Una vez al mes: cómo evolucionan los precios de venta online en Europa de café, chocolate, comida para mascotas y belleza, en tu correo. Gratis. Confirmas por email y puedes darte de baja cuando quieras. Formulario en inglés.", b="Suscribirme gratis"),
+ 'it': dict(h="Rassegna mensile dei prezzi, gratuita", p="Una volta al mese: l'andamento dei prezzi di vendita online in Europa per caffè, cioccolato, cibo per animali e bellezza, nella tua casella email. Gratis. Confermi via email e puoi annullare l'iscrizione in qualsiasi momento. Modulo in inglese.", b="Iscriviti gratis"),
+ 'pl': dict(h="Bezpłatny miesięczny przegląd cen", p="Raz w miesiącu: jak zmieniają się ceny sprzedaży online w Europie dla kawy, czekolady, karmy dla zwierząt i kosmetyków, prosto na Twoją skrzynkę. Za darmo. Potwierdzasz e-mailem i możesz zrezygnować w każdej chwili. Formularz po angielsku.", b="Zapisz się za darmo"),
+}
+
 def home(lang):
     import json, re
     h, g, j = HOME[lang], GAME[lang], T[lang]['js']
@@ -335,6 +346,7 @@ def home(lang):
 <p class="mut"><span id="mu"></span> <a id="ms" href="https://beauty.eupriceindex.com/">{g["m_src"]} →</a></p>
 </section>
 <h2>{h["h_idx"]}</h2><div class="grid" id="niches">{cards}</div>
+<section class="card" aria-labelledby="subh"><h2 id="subh" style="margin-top:0">{SUB[lang]["h"]}</h2><p>{SUB[lang]["p"]}</p><p style="margin-bottom:0"><a class="cta" href="{SUB_FORM}" rel="noopener">{SUB[lang]["b"]}</a></p></section>
 <section class="shop card" aria-labelledby="sh"><h2 id="sh">{g["s_h"]}</h2><p>{g["s_p"].format(mail='<a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a>', bot='<a href="/bot/">'+g["s_bot"]+'</a>')}</p></section>
 <h2>{h["h_how"]}</h2><p>{h["how"]}</p>
 <script id="gdata" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>'''
