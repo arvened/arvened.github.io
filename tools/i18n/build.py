@@ -164,7 +164,7 @@ def build(lang, page):
     foot = (f'<footer>EU Price Index · <a href="{url(lang, "brands")}">{t["nav_plans"]}</a> · '
             f'<a href="{url(lang, "sample-report")}">{t["nav_sample"]}</a> · <a href="{url(lang, "partners")}">{t["nav_partners"]}</a> · '
             f'<a href="/editorial-policy/">{t["foot_method"]}</a> · <a href="/bot/">{t["foot_bot"]}</a> · '
-            f'<a href="/privacy/">{t["foot_privacy"]}</a> · <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a>'
+            f'<a href="/privacy/">{t["foot_privacy"]}</a> · <a href="/terms/">Terms</a> · <a href="/refund/">Refunds</a> · <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a>'
             + ('' if lang == 'en' else f'<br><span class="mut">{t["foot_en_only"]}</span>') + '</footer>')
     title, desc, body = PAGES[page](lang)
     body = body.replace('{BRANDS}', url(lang, 'brands')).replace('{SAMPLE}', url(lang, 'sample-report'))
