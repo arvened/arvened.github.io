@@ -73,7 +73,7 @@ HOME = {
    cats='Skincare &amp; K-beauty · perfume · supplements &amp; sports nutrition · pet food &amp; pet health · coffee &amp; capsules · chocolate · OTC pharmacy · baby care · toys · trading cards · sneakers · gadgets · contact lenses · printer ink · balcony solar.',
    countries='Countries: Germany, France, Netherlands, Belgium, Austria, Spain, Italy, Poland, Czechia, Sweden, Denmark, Finland, Romania.',
    h_idx='Public indexes', h_how='How it works',
-   how='We collect publicly listed prices from online stores in the EU on a regular schedule and calculate them the same way for every store. Sponsors never change our numbers — see the <a href="/editorial-policy/">editorial policy</a>.'),
+   how='We collect publicly listed prices from online stores in the EU on a regular schedule and calculate them the same way for every store. No one can pay to change our numbers — see the <a href="/editorial-policy/">editorial policy</a>.'),
  'de': dict(title='EU Price Index — wie Ihre Marke in Europa bepreist wird',
    desc='Tägliche Onlinepreise aus über 400 Shops in 13 EU-Ländern. Marken sehen, wie jeder Shop ihre Produkte bepreist – Land für Land. Erster Bericht kostenlos.',
    h1='Wie wird Ihre Marke in Europa bepreist?',
@@ -86,7 +86,7 @@ HOME = {
    cats='Hautpflege &amp; K-Beauty · Parfum · Nahrungsergänzung &amp; Sportnahrung · Tiernahrung &amp; Tiergesundheit · Kaffee &amp; Kapseln · Schokolade · rezeptfreie Apothekenprodukte · Babypflege · Spielzeug · Sammelkarten · Sneaker · Gadgets · Kontaktlinsen · Druckertinte · Balkonkraftwerke.',
    countries='Länder: Deutschland, Frankreich, Niederlande, Belgien, Österreich, Spanien, Italien, Polen, Tschechien, Schweden, Dänemark, Finnland, Rumänien.',
    h_idx='Öffentliche Preisindizes', h_how='So arbeiten wir',
-   how='Wir erfassen öffentlich angezeigte Preise von Onlineshops in der EU in festen Abständen und berechnen sie für jeden Shop gleich. Sponsoren ändern unsere Zahlen nie – siehe <a href="/editorial-policy/">Redaktionsrichtlinie</a> (Englisch).'),
+   how='Wir erfassen öffentlich angezeigte Preise von Onlineshops in der EU in festen Abständen und berechnen sie für jeden Shop gleich. Niemand kann für eine Änderung unserer Zahlen bezahlen – siehe <a href="/editorial-policy/">Redaktionsrichtlinie</a> (Englisch).'),
  'fr': dict(title='EU Price Index — comment votre marque est vendue en Europe',
    desc='Prix en ligne quotidiens de plus de 400 boutiques dans 13 pays de l’UE. Les marques voient comment chaque boutique affiche leurs produits, pays par pays. Premier rapport gratuit.',
    h1='À quel prix votre marque est-elle vendue en Europe ?',
@@ -99,7 +99,7 @@ HOME = {
    cats='Soins de la peau &amp; K-beauty · parfum · compléments &amp; nutrition sportive · alimentation &amp; santé animales · café &amp; capsules · chocolat · parapharmacie · puériculture · jouets · cartes à collectionner · sneakers · gadgets · lentilles de contact · encre d’imprimante · panneaux solaires de balcon.',
    countries='Pays : Allemagne, France, Pays-Bas, Belgique, Autriche, Espagne, Italie, Pologne, Tchéquie, Suède, Danemark, Finlande, Roumanie.',
    h_idx='Indices publics', h_how='Notre méthode',
-   how='Nous relevons à intervalles réguliers les prix affichés publiquement par les boutiques en ligne de l’UE et les calculons de la même façon pour toutes. Les sponsors ne modifient jamais nos chiffres : voir la <a href="/editorial-policy/">charte éditoriale</a> (en anglais).'),
+   how='Nous relevons à intervalles réguliers les prix affichés publiquement par les boutiques en ligne de l’UE et les calculons de la même façon pour toutes. Personne ne peut payer pour modifier nos chiffres : voir la <a href="/editorial-policy/">charte éditoriale</a> (en anglais).'),
  'es': dict(title='EU Price Index — cómo se vende su marca en Europa',
    desc='Precios online diarios de más de 400 tiendas en 13 países de la UE. Las marcas ven cómo cada tienda pone precio a sus productos, país por país. Primer informe gratis.',
    h1='¿A qué precio se vende su marca en Europa?',
@@ -112,7 +112,7 @@ HOME = {
    cats='Cuidado de la piel &amp; K-beauty · perfume · suplementos &amp; nutrición deportiva · comida &amp; salud para mascotas · café &amp; cápsulas · chocolate · parafarmacia · cuidado del bebé · juguetes · cartas coleccionables · zapatillas · gadgets · lentillas · tinta de impresora · placas solares de balcón.',
    countries='Países: Alemania, Francia, Países Bajos, Bélgica, Austria, España, Italia, Polonia, Chequia, Suecia, Dinamarca, Finlandia, Rumanía.',
    h_idx='Índices públicos', h_how='Cómo trabajamos',
-   how='Recogemos con regularidad los precios publicados por tiendas online de la UE y los calculamos igual para todas. Los patrocinadores nunca cambian nuestras cifras: vea la <a href="/editorial-policy/">política editorial</a> (en inglés).'),
+   how='Recogemos con regularidad los precios publicados por tiendas online de la UE y los calculamos igual para todas. Nadie puede pagar para cambiar nuestras cifras: vea la <a href="/editorial-policy/">política editorial</a> (en inglés).'),
  'it': dict(title='EU Price Index — come viene prezzato il tuo marchio in Europa',
    desc='Prezzi online giornalieri da oltre 400 negozi in 13 paesi UE. I marchi vedono come ogni negozio prezza i loro prodotti, paese per paese. Primo report gratuito.',
    h1='A che prezzo viene venduto il tuo marchio in Europa?',
@@ -125,7 +125,7 @@ HOME = {
    cats='Skincare &amp; K-beauty · profumi · integratori &amp; nutrizione sportiva · alimenti &amp; salute per animali · caffè &amp; capsule · cioccolato · parafarmacia · prima infanzia · giocattoli · carte collezionabili · sneaker · gadget · lenti a contatto · inchiostro per stampanti · fotovoltaico da balcone.',
    countries='Paesi: Germania, Francia, Paesi Bassi, Belgio, Austria, Spagna, Italia, Polonia, Cechia, Svezia, Danimarca, Finlandia, Romania.',
    h_idx='Indici pubblici', h_how='Come lavoriamo',
-   how='Raccogliamo a intervalli regolari i prezzi pubblicati dai negozi online dell’UE e li calcoliamo allo stesso modo per tutti. Gli sponsor non cambiano mai i nostri numeri: vedi le <a href="/editorial-policy/">linee editoriali</a> (in inglese).'),
+   how='Raccogliamo a intervalli regolari i prezzi pubblicati dai negozi online dell’UE e li calcoliamo allo stesso modo per tutti. Nessuno può pagare per cambiare i nostri numeri: vedi le <a href="/editorial-policy/">linee editoriali</a> (in inglese).'),
  'pl': dict(title='EU Price Index — jak wyceniana jest Twoja marka w Europie',
    desc='Codzienne ceny online z ponad 400 sklepów w 13 krajach UE. Marki widzą, jak każdy sklep wycenia ich produkty, kraj po kraju. Pierwszy raport za darmo.',
    h1='Za ile sprzedawana jest Twoja marka w Europie?',
@@ -138,7 +138,7 @@ HOME = {
    cats='Pielęgnacja skóry &amp; K-beauty · perfumy · suplementy &amp; odżywki sportowe · karma &amp; zdrowie zwierząt · kawa &amp; kapsułki · czekolada · apteka bez recepty · artykuły dla niemowląt · zabawki · karty kolekcjonerskie · sneakersy · gadżety · soczewki kontaktowe · tusze do drukarek · balkonowe elektrownie słoneczne.',
    countries='Kraje: Niemcy, Francja, Holandia, Belgia, Austria, Hiszpania, Włochy, Polska, Czechy, Szwecja, Dania, Finlandia, Rumunia.',
    h_idx='Publiczne indeksy', h_how='Jak pracujemy',
-   how='Regularnie zbieramy publicznie wyświetlane ceny sklepów internetowych w UE i liczymy je tak samo dla każdego sklepu. Sponsorzy nigdy nie zmieniają naszych liczb — zobacz <a href="/editorial-policy/">zasady redakcyjne</a> (po angielsku).'),
+   how='Regularnie zbieramy publicznie wyświetlane ceny sklepów internetowych w UE i liczymy je tak samo dla każdego sklepu. Nikt nie może zapłacić za zmianę naszych liczb — zobacz <a href="/editorial-policy/">zasady redakcyjne</a> (po angielsku).'),
 }
 
 
@@ -375,12 +375,12 @@ BR = {
 <p class="mut">The first report is free. Monthly, cancel any time.</p>
 <h2>How it works</h2><ol>
 <li>Email us your brand name and the countries you care about.</li>
-<li>Within 2 working days you get a free report from the data we already hold.</li>
+<li>Within 2 working days you get a free report, generated automatically by our software from the data we already hold.</li>
 <li>If it is useful, choose a plan; the report then arrives every week.</li></ol>
 <h2>Good to know</h2><ul>
 <li><b>Public prices only.</b> We read what any visitor sees. We never log in, never bypass bot protection and respect robots.txt. <a href="/bot/">About our crawler</a>.</li>
 <li><b>Visibility, not price-fixing.</b> EU competition law does not allow brands to dictate resale prices. The report shows where your products stand; what you do with it stays within the law.</li>
-<li><b>Your category is missing?</b> Ask us — we add categories on request.</li></ul>'''),
+<li><b>New categories</b> are added to the index regularly.</li></ul>'''),
  'de': ('Für Marken — EU Price Index', 'Sehen Sie, wie jeder Onlineshop in der EU Ihre Produkte bepreist: wöchentlicher Markenpreisbericht, erster Bericht kostenlos, ab 199 €/Monat.', '''<h1>Sehen Sie, wie Europa Ihre Marke bepreist</h1>
 <p><b>Jede Woche: Ihre Produkte in jedem erfassten Onlineshop, der Preisabstand zwischen Shops für dasselbe Produkt, Rabatte und das Preisniveau nach Land.</b></p>
 <p>Wir lesen die öffentlichen Preise von Onlineshops in der ganzen EU und ordnen dasselbe Produkt über den Barcode oder Namen und Packungsgröße zu. Allein Kosmetik, 16. Dezember 2026: 378 Shops in 20 EU-Ländern. Nichts einzurichten – die Daten sind bereits erfasst. <a href="{SAMPLE}">Beispielbericht ansehen →</a></p>
@@ -406,7 +406,7 @@ BR = {
 <h2>Gut zu wissen</h2><ul>
 <li><b>Nur öffentliche Preise.</b> Wir lesen, was jeder Besucher sieht. Wir melden uns nie an, umgehen keinen Bot-Schutz und beachten robots.txt. <a href="/bot/">Über unseren Crawler</a> (Englisch).</li>
 <li><b>Transparenz, keine Preisbindung.</b> Das EU-Wettbewerbsrecht erlaubt Marken nicht, Wiederverkaufspreise vorzuschreiben. Der Bericht zeigt, wo Ihre Produkte stehen; was Sie damit tun, bleibt im Rahmen des Gesetzes.</li>
-<li><b>Ihre Kategorie fehlt?</b> Schreiben Sie uns – wir nehmen Kategorien auf Anfrage auf.</li></ul>'''),
+<li><b>Neue Kategorien</b> kommen regelmäßig in den Index.</li></ul>'''),
  'fr': ('Pour les marques — EU Price Index', 'Voyez comment chaque boutique en ligne de l’UE affiche vos produits : rapport hebdomadaire, premier rapport gratuit, à partir de 199 €/mois.', '''<h1>Voyez à quel prix l’Europe vend votre marque</h1>
 <p><b>Chaque semaine : vos produits dans chaque boutique en ligne suivie, l’écart de prix entre boutiques pour un même produit, les remises et les niveaux de prix par pays.</b></p>
 <p>Nous relevons les prix publics des boutiques en ligne de toute l’UE et rapprochons le même produit par code-barres ou par nom et contenance. Rien qu’en beauté, le 16 décembre 2026 : 378 boutiques dans 20 pays de l’UE. Rien à installer : les données sont déjà collectées. <a href="{SAMPLE}">Voir un exemple de rapport →</a></p>
@@ -432,7 +432,7 @@ BR = {
 <h2>Bon à savoir</h2><ul>
 <li><b>Uniquement des prix publics.</b> Nous lisons ce que voit tout visiteur. Nous ne nous connectons jamais, ne contournons aucune protection anti-robots et respectons robots.txt. <a href="/bot/">À propos de notre robot</a> (en anglais).</li>
 <li><b>De la visibilité, pas de prix imposés.</b> Le droit européen de la concurrence interdit aux marques d’imposer les prix de revente. Le rapport montre où en sont vos produits ; ce que vous en faites reste dans le cadre de la loi.</li>
-<li><b>Votre catégorie manque ?</b> Écrivez-nous : nous ajoutons des catégories sur demande.</li></ul>'''),
+<li><b>De nouvelles catégories</b> sont ajoutées régulièrement à l’indice.</li></ul>'''),
  'es': ('Para marcas — EU Price Index', 'Vea cómo cada tienda online de la UE pone precio a sus productos: informe semanal, primer informe gratis, desde 199 €/mes.', '''<h1>Vea a qué precio vende Europa su marca</h1>
 <p><b>Cada semana: sus productos en cada tienda online que seguimos, la diferencia de precio entre tiendas para el mismo producto, los descuentos y el nivel de precios por país.</b></p>
 <p>Leemos los precios públicos de tiendas online de toda la UE y emparejamos el mismo producto por código de barras o por nombre y tamaño. Solo en belleza, 16 de diciembre de 2026: 378 tiendas en 20 países de la UE. No hay nada que configurar: los datos ya están recogidos. <a href="{SAMPLE}">Ver un informe de ejemplo →</a></p>
@@ -458,7 +458,7 @@ BR = {
 <h2>Conviene saber</h2><ul>
 <li><b>Solo precios públicos.</b> Leemos lo que ve cualquier visitante. Nunca iniciamos sesión, nunca eludimos protecciones anti-bots y respetamos robots.txt. <a href="/bot/">Sobre nuestro rastreador</a> (en inglés).</li>
 <li><b>Visibilidad, no fijación de precios.</b> El derecho de la competencia de la UE no permite a las marcas imponer precios de reventa. El informe muestra dónde están sus productos; lo que haga con él queda dentro de la ley.</li>
-<li><b>¿Falta su categoría?</b> Escríbanos: añadimos categorías a petición.</li></ul>'''),
+<li><b>Se añaden nuevas categorías</b> al índice con regularidad.</li></ul>'''),
  'it': ('Per i marchi — EU Price Index', 'Scopri come ogni negozio online dell’UE prezza i tuoi prodotti: report settimanale, primo report gratuito, da 199 €/mese.', '''<h1>Scopri a che prezzo l’Europa vende il tuo marchio</h1>
 <p><b>Ogni settimana: i tuoi prodotti in ogni negozio online che monitoriamo, la differenza di prezzo tra negozi per lo stesso prodotto, gli sconti e il livello dei prezzi per paese.</b></p>
 <p>Leggiamo i prezzi pubblici dei negozi online in tutta l’UE e abbiniamo lo stesso prodotto tramite codice a barre o nome e formato. Solo nella bellezza, 16 dicembre 2026: 378 negozi in 20 paesi UE. Niente da configurare: i dati sono già raccolti. <a href="{SAMPLE}">Vedi un report di esempio →</a></p>
@@ -484,7 +484,7 @@ BR = {
 <h2>Da sapere</h2><ul>
 <li><b>Solo prezzi pubblici.</b> Leggiamo ciò che vede qualsiasi visitatore. Non accediamo mai con un account, non aggiriamo protezioni anti-bot e rispettiamo robots.txt. <a href="/bot/">Il nostro crawler</a> (in inglese).</li>
 <li><b>Visibilità, non prezzi imposti.</b> Il diritto della concorrenza UE non consente ai marchi di imporre i prezzi di rivendita. Il report mostra dove si trovano i tuoi prodotti; ciò che ne fai resta nei limiti della legge.</li>
-<li><b>Manca la tua categoria?</b> Scrivici: aggiungiamo categorie su richiesta.</li></ul>'''),
+<li><b>Nuove categorie</b> vengono aggiunte regolarmente all’indice.</li></ul>'''),
  'pl': ('Dla marek — EU Price Index', 'Zobacz, jak każdy sklep internetowy w UE wycenia Twoje produkty: cotygodniowy raport, pierwszy raport za darmo, od 199 €/miesiąc.', '''<h1>Zobacz, jak Europa wycenia Twoją markę</h1>
 <p><b>Co tydzień: Twoje produkty w każdym śledzonym sklepie internetowym, różnica cen między sklepami dla tego samego produktu, rabaty i poziom cen według krajów.</b></p>
 <p>Odczytujemy publiczne ceny sklepów internetowych w całej UE i łączymy ten sam produkt po kodzie kreskowym albo nazwie i wielkości opakowania. Same kosmetyki, 16 grudnia 2026: 378 sklepów w 20 krajach UE. Nic nie trzeba konfigurować — dane są już zebrane. <a href="{SAMPLE}">Zobacz przykładowy raport →</a></p>
@@ -510,7 +510,7 @@ BR = {
 <h2>Warto wiedzieć</h2><ul>
 <li><b>Tylko publiczne ceny.</b> Odczytujemy to, co widzi każdy odwiedzający. Nigdy się nie logujemy, nie obchodzimy zabezpieczeń przed botami i przestrzegamy robots.txt. <a href="/bot/">O naszym robocie</a> (po angielsku).</li>
 <li><b>Przejrzystość, nie narzucanie cen.</b> Prawo konkurencji UE nie pozwala markom narzucać cen odsprzedaży. Raport pokazuje, gdzie są Twoje produkty; to, co z nim zrobisz, pozostaje w granicach prawa.</li>
-<li><b>Brakuje Twojej kategorii?</b> Napisz do nas — dodajemy kategorie na życzenie.</li></ul>'''),
+<li><b>Nowe kategorie</b> regularnie trafiają do indeksu.</li></ul>'''),
 }
 
 # ---------------- sample report ----------------
@@ -602,41 +602,41 @@ SR = {
 
 # ---------------- partners ----------------
 PA = {
- 'en': ('Partner with us — EU Price Index', 'Work with EU Price Index: brand price reports, data partnerships and clearly labelled sponsorship. Sponsors never change our numbers.',
-        ['Partner with us', 'Three ways to work with EU Price Index.', 'Brands and distributors',
+ 'en': ('Partner with us — EU Price Index', 'Work with EU Price Index: weekly brand price reports and data partnerships.',
+        ['Partner with us', 'Two ways to work with EU Price Index.', 'Brands and distributors',
          'A weekly report on how online shops across the EU price your products. First report free, then from €199/month.', 'Details', 'Sample report',
          'Shops and data partners', 'Share a product feed or API access and we read your catalogue in the way you prefer, instead of crawling pages. Our crawler is listed at <a href="/bot/">/bot/</a>; you can limit or block it in robots.txt.',
-         'Sponsors', 'A highlighted card for your shop on a public index page, or a guide on our site — always labelled "Sponsored". Sponsors never change our numbers: prices and rankings are calculated the same way for every shop. See the <a href="/editorial-policy/">editorial policy</a>.',
+         'Sponsors', 'A highlighted card for your shop on a public index page, or a guide on our site — always labelled "Sponsored". No one can pay to change our numbers: prices and rankings are calculated the same way for every shop. See the <a href="/editorial-policy/">editorial policy</a>.',
          'Contact', 'Email <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a> — we reply within 2 working days.']),
- 'de': ('Partner werden — EU Price Index', 'Zusammenarbeit mit EU Price Index: Markenpreisberichte, Datenpartnerschaften und klar gekennzeichnetes Sponsoring.',
-        ['Partner werden', 'Drei Wege der Zusammenarbeit mit EU Price Index.', 'Marken und Distributoren',
+ 'de': ('Partner werden — EU Price Index', 'Zusammenarbeit mit EU Price Index: Markenpreisberichte und Datenpartnerschaften.',
+        ['Partner werden', 'Zwei Wege der Zusammenarbeit mit EU Price Index.', 'Marken und Distributoren',
          'Ein wöchentlicher Bericht darüber, wie Onlineshops in der EU Ihre Produkte bepreisen. Erster Bericht kostenlos, danach ab 199 €/Monat.', 'Details', 'Beispielbericht',
          'Shops und Datenpartner', 'Stellen Sie einen Produktfeed oder API-Zugang bereit – dann lesen wir Ihren Katalog auf die von Ihnen gewünschte Weise statt Seiten zu crawlen. Unser Crawler ist unter <a href="/bot/">/bot/</a> beschrieben; Sie können ihn per robots.txt begrenzen oder sperren.',
-         'Sponsoren', 'Eine hervorgehobene Karte für Ihren Shop auf einer öffentlichen Indexseite oder ein Ratgeber auf unserer Website – immer als „Sponsored“ gekennzeichnet. Sponsoren ändern unsere Zahlen nie: Preise und Rangfolgen werden für jeden Shop gleich berechnet. Siehe <a href="/editorial-policy/">Redaktionsrichtlinie</a> (Englisch).',
+         'Sponsoren', 'Eine hervorgehobene Karte für Ihren Shop auf einer öffentlichen Indexseite oder ein Ratgeber auf unserer Website – immer als „Sponsored“ gekennzeichnet. Niemand kann für eine Änderung unserer Zahlen bezahlen: Preise und Rangfolgen werden für jeden Shop gleich berechnet. Siehe <a href="/editorial-policy/">Redaktionsrichtlinie</a> (Englisch).',
          'Kontakt', 'E-Mail an <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a> – wir antworten innerhalb von 2 Werktagen.']),
- 'fr': ('Devenir partenaire — EU Price Index', 'Travailler avec EU Price Index : rapports de prix pour les marques, partenariats de données et sponsoring clairement signalé.',
-        ['Devenir partenaire', 'Trois façons de travailler avec EU Price Index.', 'Marques et distributeurs',
+ 'fr': ('Devenir partenaire — EU Price Index', 'Travailler avec EU Price Index : rapports de prix pour les marques et partenariats de données.',
+        ['Devenir partenaire', 'Deux façons de travailler avec EU Price Index.', 'Marques et distributeurs',
          'Un rapport hebdomadaire sur les prix de vos produits dans les boutiques en ligne de l’UE. Premier rapport gratuit, puis à partir de 199 €/mois.', 'Détails', 'Exemple de rapport',
          'Boutiques et partenaires de données', 'Partagez un flux produits ou un accès API : nous lisons votre catalogue de la façon qui vous convient, au lieu de parcourir les pages. Notre robot est décrit sur <a href="/bot/">/bot/</a> ; vous pouvez le limiter ou le bloquer dans robots.txt.',
-         'Sponsors', 'Une carte mise en avant pour votre boutique sur une page d’indice publique, ou un guide sur notre site — toujours signalés « Sponsorisé ». Les sponsors ne modifient jamais nos chiffres : prix et classements sont calculés de la même façon pour toutes les boutiques. Voir la <a href="/editorial-policy/">charte éditoriale</a> (en anglais).',
+         'Sponsors', 'Une carte mise en avant pour votre boutique sur une page d’indice publique, ou un guide sur notre site — toujours signalés « Sponsorisé ». Personne ne peut payer pour modifier nos chiffres : prix et classements sont calculés de la même façon pour toutes les boutiques. Voir la <a href="/editorial-policy/">charte éditoriale</a> (en anglais).',
          'Contact', 'Écrivez à <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a> — réponse sous 2 jours ouvrés.']),
- 'es': ('Colabore con nosotros — EU Price Index', 'Trabaje con EU Price Index: informes de precios para marcas, acuerdos de datos y patrocinio claramente señalado.',
-        ['Colabore con nosotros', 'Tres formas de trabajar con EU Price Index.', 'Marcas y distribuidores',
+ 'es': ('Colabore con nosotros — EU Price Index', 'Trabaje con EU Price Index: informes de precios para marcas y acuerdos de datos.',
+        ['Colabore con nosotros', 'Dos formas de trabajar con EU Price Index.', 'Marcas y distribuidores',
          'Un informe semanal sobre cómo las tiendas online de la UE ponen precio a sus productos. Primer informe gratis, después desde 199 €/mes.', 'Detalles', 'Informe de ejemplo',
          'Tiendas y socios de datos', 'Comparta un feed de productos o acceso por API y leeremos su catálogo como usted prefiera, en lugar de rastrear páginas. Nuestro rastreador se describe en <a href="/bot/">/bot/</a>; puede limitarlo o bloquearlo en robots.txt.',
-         'Patrocinadores', 'Una tarjeta destacada para su tienda en una página de índice pública o una guía en nuestro sitio, siempre marcadas como «Patrocinado». Los patrocinadores nunca cambian nuestras cifras: precios y clasificaciones se calculan igual para todas las tiendas. Vea la <a href="/editorial-policy/">política editorial</a> (en inglés).',
+         'Patrocinadores', 'Una tarjeta destacada para su tienda en una página de índice pública o una guía en nuestro sitio, siempre marcadas como «Patrocinado». Nadie puede pagar para cambiar nuestras cifras: precios y clasificaciones se calculan igual para todas las tiendas. Vea la <a href="/editorial-policy/">política editorial</a> (en inglés).',
          'Contacto', 'Escriba a <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a>: respondemos en 2 días laborables.']),
- 'it': ('Collabora con noi — EU Price Index', 'Lavora con EU Price Index: report sui prezzi per i marchi, partnership sui dati e sponsorizzazioni chiaramente indicate.',
-        ['Collabora con noi', 'Tre modi per lavorare con EU Price Index.', 'Marchi e distributori',
+ 'it': ('Collabora con noi — EU Price Index', 'Lavora con EU Price Index: report sui prezzi per i marchi e partnership sui dati.',
+        ['Collabora con noi', 'Due modi per lavorare con EU Price Index.', 'Marchi e distributori',
          'Un report settimanale su come i negozi online dell’UE prezzano i tuoi prodotti. Primo report gratuito, poi da 199 €/mese.', 'Dettagli', 'Report di esempio',
          'Negozi e partner per i dati', 'Condividi un feed prodotti o un accesso API e leggeremo il tuo catalogo nel modo che preferisci, invece di scansionare le pagine. Il nostro crawler è descritto su <a href="/bot/">/bot/</a>; puoi limitarlo o bloccarlo in robots.txt.',
-         'Sponsor', 'Una scheda in evidenza per il tuo negozio su una pagina di indice pubblica, o una guida sul nostro sito, sempre indicate come «Sponsorizzato». Gli sponsor non cambiano mai i nostri numeri: prezzi e classifiche sono calcolati allo stesso modo per ogni negozio. Vedi le <a href="/editorial-policy/">linee editoriali</a> (in inglese).',
+         'Sponsor', 'Una scheda in evidenza per il tuo negozio su una pagina di indice pubblica, o una guida sul nostro sito, sempre indicate come «Sponsorizzato». Nessuno può pagare per cambiare i nostri numeri: prezzi e classifiche sono calcolati allo stesso modo per ogni negozio. Vedi le <a href="/editorial-policy/">linee editoriali</a> (in inglese).',
          'Contatti', 'Scrivi a <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a>: rispondiamo entro 2 giorni lavorativi.']),
- 'pl': ('Współpraca — EU Price Index', 'Współpraca z EU Price Index: raporty cen dla marek, partnerstwa danych i wyraźnie oznaczony sponsoring.',
-        ['Współpraca', 'Trzy sposoby współpracy z EU Price Index.', 'Marki i dystrybutorzy',
+ 'pl': ('Współpraca — EU Price Index', 'Współpraca z EU Price Index: raporty cen dla marek i partnerstwa danych.',
+        ['Współpraca', 'Dwa sposoby współpracy z EU Price Index.', 'Marki i dystrybutorzy',
          'Cotygodniowy raport o tym, jak sklepy internetowe w UE wyceniają Twoje produkty. Pierwszy raport za darmo, potem od 199 €/miesiąc.', 'Szczegóły', 'Przykładowy raport',
          'Sklepy i partnerzy danych', 'Udostępnij feed produktowy lub dostęp do API, a będziemy odczytywać Twój katalog w preferowany przez Ciebie sposób zamiast przeglądać strony. Nasz robot jest opisany na <a href="/bot/">/bot/</a>; możesz go ograniczyć lub zablokować w robots.txt.',
-         'Sponsorzy', 'Wyróżniona karta Twojego sklepu na publicznej stronie indeksu lub poradnik na naszej stronie — zawsze oznaczone jako „Sponsorowane”. Sponsorzy nigdy nie zmieniają naszych liczb: ceny i rankingi liczymy tak samo dla każdego sklepu. Zobacz <a href="/editorial-policy/">zasady redakcyjne</a> (po angielsku).',
+         'Sponsorzy', 'Wyróżniona karta Twojego sklepu na publicznej stronie indeksu lub poradnik na naszej stronie — zawsze oznaczone jako „Sponsorowane”. Nikt nie może zapłacić za zmianę naszych liczb: ceny i rankingi liczymy tak samo dla każdego sklepu. Zobacz <a href="/editorial-policy/">zasady redakcyjne</a> (po angielsku).',
          'Kontakt', 'Napisz na <a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a> — odpowiadamy w ciągu 2 dni roboczych.']),
 }
 
@@ -644,7 +644,7 @@ PA = {
 def partners(lang):
     t, d, s = PA[lang]
     body = (f'<h1>{s[0]}</h1>\n<p><b>{s[1]}</b></p>\n<h2>{s[2]}</h2>\n<p>{s[3]} <a href="{{BRANDS}}">{s[4]}</a> · <a href="{{SAMPLE}}">{s[5]}</a>.</p>\n'
-            f'<h2>{s[6]}</h2>\n<p>{s[7]}</p>\n<h2>{s[8]}</h2>\n<p>{s[9]}</p>\n<h2>{s[10]}</h2>\n<p>{s[11]}</p>')
+            f'<h2>{s[6]}</h2>\n<p>{s[7]}</p>\n<h2>{s[10]}</h2>\n<p>{s[11]}</p>')  # s[8], s[9] (sponsorship) not shown since 22.12.2026
     return t, d, body
 
 
