@@ -118,21 +118,30 @@
   "EU27": -0.9
  },
  "eurostat_ppi_yoy_pct": {
-  "PL": -1.3,
-  "DE": -2.4
+  "PL": 12.2,
+  "DE": 12.7
  },
  "eurostat_hicp_yoy_pct_europe": {
   "Romania": 6.9,
   "Belgium": 4.5,
+  "Lithuania": 3.9,
   "Bulgaria": 1.9,
+  "Malta": 1.8,
   "Netherlands": 1.7,
   "Greece": 1.1,
   "Germany": 1.0,
   "Croatia": 0.5,
   "Iceland": 0.2,
+  "Finland": -0.0,
   "Italy": -0.1,
+  "Switzerland": -0.7,
+  "Spain": -1.0,
+  "Latvia": -1.0,
+  "Estonia": -1.7,
+  "Portugal": -1.9,
   "Poland": -2.0,
   "France": -2.3,
+  "Austria": -2.6,
   "Hungary": -2.8,
   "Ireland": -3.5,
   "Czechia": -5.0,
@@ -140,6 +149,6 @@
   "Slovakia": -8.2,
   "Slovenia": -9.4
  },
- "cocoa_futures_30d_pct": 8.4,
+ "cocoa_futures_30d_pct": 7.8,
  "policy": "policy.html"
 }
