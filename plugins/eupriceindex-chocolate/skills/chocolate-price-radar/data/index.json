@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "unit": "EUR per kg, median",
  "shops": {
   "PL": 8,
@@ -13,7 +13,7 @@
    "format": "bar",
    "eur_kg": 78.3,
    "shops": 7,
-   "products": 625
+   "products": 623
   },
   {
    "country": "PL",
@@ -29,7 +29,7 @@
    "format": "bar",
    "eur_kg": 77.49,
    "shops": 7,
-   "products": 414
+   "products": 412
   },
   {
    "country": "PL",
@@ -93,7 +93,7 @@
    "format": "bar",
    "eur_kg": 64.05,
    "shops": 6,
-   "products": 140
+   "products": 139
   },
   {
    "country": "FR",
@@ -118,8 +118,8 @@
   "EU27": -0.9
  },
  "eurostat_ppi_yoy_pct": {
-  "PL": 12.2,
-  "DE": 12.7
+  "PL": -1.3,
+  "DE": -2.4
  },
  "eurostat_hicp_yoy_pct_europe": {
   "Romania": 6.9,
