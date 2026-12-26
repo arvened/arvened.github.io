@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "unit": "EUR per kg, median",
  "shops": {
   "PL": 8,
@@ -29,7 +29,7 @@
    "format": "bar",
    "eur_kg": 77.49,
    "shops": 7,
-   "products": 412
+   "products": 415
   },
   {
    "country": "PL",
@@ -53,15 +53,7 @@
    "format": "bar",
    "eur_kg": 71.43,
    "shops": 3,
-   "products": 139
-  },
-  {
-   "country": "DE",
-   "type": "milk",
-   "format": "bulk",
-   "eur_kg": 20.49,
-   "shops": 3,
-   "products": 28
+   "products": 140
   },
   {
    "country": "DE",
