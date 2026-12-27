@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "unit": "EUR per kg, median",
  "shops": {
   "PL": 8,
@@ -13,7 +13,7 @@
    "format": "bar",
    "eur_kg": 78.3,
    "shops": 7,
-   "products": 623
+   "products": 622
   },
   {
    "country": "PL",
@@ -29,7 +29,7 @@
    "format": "bar",
    "eur_kg": 77.49,
    "shops": 7,
-   "products": 415
+   "products": 416
   },
   {
    "country": "PL",
@@ -141,6 +141,6 @@
   "Slovakia": -8.2,
   "Slovenia": -9.4
  },
- "cocoa_futures_30d_pct": 7.8,
+ "cocoa_futures_30d_pct": 9.4,
  "policy": "policy.html"
 }
