@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<script>if(location.protocol==="http:"&&location.hostname!=="localhost")location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#4a35c8"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="EU Prices"><script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("/sw.js")})</script>
+<title>Per i negozi online — EU Price Index</title><meta name="description" content="I tuoi prodotti accanto agli stessi prodotti nei negozi concorrenti che scegli: tabella di confronto prezzi automatica, primo confronto gratuito, da 49 €/mese.">
+<link rel="canonical" href="https://eupriceindex.com/it/shops/"><link rel="alternate" hreflang="en" href="https://eupriceindex.com/shops/"><link rel="alternate" hreflang="de" href="https://eupriceindex.com/de/shops/"><link rel="alternate" hreflang="fr" href="https://eupriceindex.com/fr/shops/"><link rel="alternate" hreflang="es" href="https://eupriceindex.com/es/shops/"><link rel="alternate" hreflang="it" href="https://eupriceindex.com/it/shops/"><link rel="alternate" hreflang="pl" href="https://eupriceindex.com/pl/shops/"><link rel="alternate" hreflang="x-default" href="https://eupriceindex.com/shops/">
+<style>:root{--fg:#1b1a2e;--mut:#5f5d75;--bg:#ffffff;--card:#f5f4fc;--line:#e2e0f2;--acc:#4a35c8;--c-coffee:#7a4a24;--c-choc:#5e2d1f;--c-beauty:#a8203c;--c-pet:#a8510b;--c-cheese:#4f7a28;--c-tea:#1d7556;--c-tools:#48617a}
+@media(prefers-color-scheme:dark){:root{--fg:#eeedf7;--mut:#a6a4bb;--bg:#12111c;--card:#1c1a2b;--line:#2f2c45;--acc:#a99dff;--c-coffee:#e0ac78;--c-choc:#d69a84;--c-beauty:#ff8aa1;--c-pet:#f5a356;--c-cheese:#b3d98a;--c-tea:#6fd3a8;--c-tools:#a8bdd2}}
+.n-coffee{--nc:var(--c-coffee)}.n-choc{--nc:var(--c-choc)}.n-beauty{--nc:var(--c-beauty)}.n-pet{--nc:var(--c-pet)}.n-cheese{--nc:var(--c-cheese)}.n-tea{--nc:var(--c-tea)}.n-tools{--nc:var(--c-tools)}
+nav a.nc{color:var(--nc)}nav a.nc:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--nc);margin-right:5px;vertical-align:1px}
+.card.nc{border-top:4px solid var(--nc)}.card.nc .badge{background:var(--nc)}.card.nc .badge.off{background:var(--line);color:var(--mut)}.card.nc h3{color:var(--nc)}a.card.nc:hover{border-color:var(--nc)}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.6rem;line-height:1.25;margin:.2em 0}
+h2{font-size:1.15rem;margin:2em 0 .5em}.mut{color:var(--mut);font-size:.9rem}a{color:var(--acc)}
+nav{font-size:.9rem;margin-bottom:.6em;display:flex;flex-wrap:wrap;align-items:center;gap:8px}nav a{text-decoration:none;white-space:nowrap}nav b a{color:var(--fg)}
+nav .navcta{background:var(--acc);color:var(--bg);padding:7px 12px;border-radius:18px;font-weight:600}nav>b{margin-right:auto}
+nav details.more{position:relative}nav summary{list-style:none;cursor:pointer;padding:6px 10px;border:1px solid var(--line);border-radius:18px;color:var(--fg)}nav summary::-webkit-details-marker{display:none}nav summary:after{content:" ▾";font-size:.8em}
+nav details.more>div{position:absolute;right:0;top:calc(100% + 6px);z-index:20;display:flex;flex-direction:column;min-width:210px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.18)}nav details.more>div a{padding:10px 12px;border-radius:8px}nav details.more>div a:hover{background:var(--card)}
+.shop{margin-top:2em}.shop h2{margin-top:0}
+.langs{font-size:.8rem;margin-bottom:1.5em;color:var(--mut)}.langs a{margin-right:8px;text-decoration:none}.langs b{margin-right:8px;color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:1em}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;color:var(--fg);text-decoration:none}
+a.card:hover{border-color:var(--acc)}.card h3{margin:0 0 .3em;font-size:1.05rem}.soon{opacity:.6}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:4px;background:var(--acc);color:var(--bg)}
+.badge.off{background:var(--line);color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6em 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}.wrap{overflow-x:auto}
+.cta{display:inline-block;background:var(--acc);color:var(--bg);padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:600}
+.tiers{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:1em}.tiers .card .p{font-size:1.4rem;font-weight:700}
+footer{margin-top:3em;font-size:.85rem;color:var(--mut);border-top:1px solid var(--line);padding-top:1em}</style></head><body><main>
+<nav><b><a href="/it/">EU Price Index</a></b><a class="navcta" href="https://check.eupriceindex.com/">Verifica il marchio</a><details class="more"><summary>Menu</summary><div><a href="/it/brands/">Piani e prezzi</a><a href="/it/sample-report/">Report di esempio</a><a class="nc n-choc" href="/chocolate/">Cioccolato</a><a class="nc n-coffee" href="https://coffee.eupriceindex.com/">Caffè</a><a class="nc n-pet" href="https://petfood.eupriceindex.com/">Animali</a><a class="nc n-beauty" href="https://beauty.eupriceindex.com/">Bellezza</a><a href="/editorial-policy/">Metodo</a></div></details></nav>
+<div class="langs"><a href="/shops/" hreflang="en" lang="en">EN</a><a href="/de/shops/" hreflang="de" lang="de">DE</a><a href="/fr/shops/" hreflang="fr" lang="fr">FR</a><a href="/es/shops/" hreflang="es" lang="es">ES</a><b>IT</b><a href="/pl/shops/" hreflang="pl" lang="pl">PL</a></div>
+<h1>Vedi i prezzi dei tuoi concorrenti senza controllarli a mano</h1>
+<p><b>Ogni settimana o ogni giorno: i tuoi prodotti accanto agli stessi prodotti nei negozi concorrenti che scegli — il prezzo in ogni negozio, il negozio più economico e la differenza.</b></p>
+<p>Il nostro software legge le pagine prodotto pubbliche del tuo negozio e dei negozi concorrenti che indichi, abbina lo stesso prodotto tramite codice a barre (EAN) o marca e nome, e crea la tabella di confronto. È lo stesso software che calcola ogni giorno i nostri indici di prezzo pubblici.</p>
+<p><a class="cta" href="mailto:partners@eupriceindex.com?subject=Free%20shop%20comparison">Ricevi un confronto gratuito per il tuo negozio</a></p>
+<h2>Cosa contiene la tabella</h2><ul>
+<li><b>Stesso prodotto, prezzo diverso</b> — ogni tuo prodotto accanto allo stesso prodotto nei negozi concorrenti, abbinato tramite EAN o marca e nome.</li>
+<li><b>Il più economico e il più caro</b> — il prezzo più basso e quello più alto per ogni prodotto, la differenza in % e quale negozio è il più economico.</li>
+<li><b>Prima le differenze maggiori</b> — i prodotti con la differenza di prezzo più grande sono in alto.</li>
+<li><b>Solo nel tuo negozio</b> — i prodotti che nessun concorrente vende sono elencati a parte.</li>
+<li><b>Pronta per Google Sheets o Excel</b> — un file CSV, niente da installare.</li></ul>
+<h2>Prezzi</h2>
+<div class="tiers">
+<div class="card"><h3>Starter</h3><div class="p">49 €<span class="mut"> /mese</span></div><span class="mut">Fino a 5 negozi concorrenti · fino a 500 prodotti · tabella settimanale</span></div>
+<div class="card"><h3>Standard</h3><div class="p">99 €<span class="mut"> /mese</span></div><span class="mut">Fino a 15 negozi concorrenti · fino a 3.000 prodotti · tabella giornaliera</span></div>
+<div class="card"><h3>Advanced</h3><div class="p">199 €<span class="mut"> /mese</span></div><span class="mut">Fino a 40 negozi concorrenti · senza limite di prodotti · tabella giornaliera</span></div>
+</div>
+<p class="mut">Il primo confronto è gratuito. Mensile, disdicibile in qualsiasi momento.</p>
+<p class="mut">Pagamento: con bonifico SEPA su fattura o con carta (Paddle, in arrivo). Per ordinare, scrivici a <!--email_off--><a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a><!--/email_off-->.</p>
+<h2>Come funziona</h2><ol>
+<li>Inviaci l’indirizzo del tuo negozio e i negozi concorrenti con cui vuoi confrontarti.</li>
+<li>Entro 2 giorni lavorativi ricevi una tabella di confronto gratuita, generata automaticamente dal nostro software dalle pagine prodotto pubbliche dei negozi.</li>
+<li>Se ti è utile, scegli un piano; la tabella arriva poi ogni settimana o ogni giorno.</li></ol>
+<h2>Da sapere</h2><ul>
+<li><b>Solo prezzi pubblici.</b> Leggiamo ciò che vede qualsiasi visitatore. Non accediamo mai con un account, non aggiriamo le protezioni anti-bot e rispettiamo robots.txt. Un negozio concorrente che blocca i robot non può essere incluso. <a href="/bot/">Il nostro crawler</a> (in inglese).</li>
+<li><b>La tua tabella è privata.</b> I nomi dei concorrenti compaiono solo nella tua tabella. I nostri indici pubblici non nominano mai i negozi, e nessuno può pagare per cambiare i nostri numeri. <a href="/editorial-policy/">Metodo e linee editoriali</a> (in inglese).</li>
+<li><b>Prezzi a scaffale.</b> I prezzi sono confrontati come li vedono i clienti, IVA inclusa.</li></ul>
+<footer>EU Price Index · <a href="/it/brands/">Piani e prezzi</a> · <a href="/it/sample-report/">Report di esempio</a> · <a href="/it/partners/">Partner</a> · <a href="/editorial-policy/">Metodo e linee editoriali</a> · <a href="/bot/">Il nostro crawler</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refund/">Refunds</a> · <!--email_off--><a href="mailto:partners@eupriceindex.com">partners@eupriceindex.com</a><!--/email_off--><br><span class="mut">Metodo, privacy, crawler e indici dei prezzi sono in inglese.</span></footer>
+</main></body></html>

@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://eupriceindex.com/</loc></url>
 <url><loc>https://eupriceindex.com/brands/</loc></url>
+<url><loc>https://eupriceindex.com/shops/</loc></url>
 <url><loc>https://eupriceindex.com/sample-report/</loc></url>
 <url><loc>https://eupriceindex.com/chocolate/</loc></url>
 <url><loc>https://eupriceindex.com/partners/</loc></url>
@@ -13,22 +14,27 @@
 <url><loc>https://eupriceindex.com/bot/</loc></url>
 <url><loc>https://eupriceindex.com/de/</loc></url>
 <url><loc>https://eupriceindex.com/de/brands/</loc></url>
+<url><loc>https://eupriceindex.com/de/shops/</loc></url>
 <url><loc>https://eupriceindex.com/de/sample-report/</loc></url>
 <url><loc>https://eupriceindex.com/de/partners/</loc></url>
 <url><loc>https://eupriceindex.com/fr/</loc></url>
 <url><loc>https://eupriceindex.com/fr/brands/</loc></url>
+<url><loc>https://eupriceindex.com/fr/shops/</loc></url>
 <url><loc>https://eupriceindex.com/fr/sample-report/</loc></url>
 <url><loc>https://eupriceindex.com/fr/partners/</loc></url>
 <url><loc>https://eupriceindex.com/es/</loc></url>
 <url><loc>https://eupriceindex.com/es/brands/</loc></url>
+<url><loc>https://eupriceindex.com/es/shops/</loc></url>
 <url><loc>https://eupriceindex.com/es/sample-report/</loc></url>
 <url><loc>https://eupriceindex.com/es/partners/</loc></url>
 <url><loc>https://eupriceindex.com/it/</loc></url>
 <url><loc>https://eupriceindex.com/it/brands/</loc></url>
+<url><loc>https://eupriceindex.com/it/shops/</loc></url>
 <url><loc>https://eupriceindex.com/it/sample-report/</loc></url>
 <url><loc>https://eupriceindex.com/it/partners/</loc></url>
 <url><loc>https://eupriceindex.com/pl/</loc></url>
 <url><loc>https://eupriceindex.com/pl/brands/</loc></url>
+<url><loc>https://eupriceindex.com/pl/shops/</loc></url>
 <url><loc>https://eupriceindex.com/pl/sample-report/</loc></url>
 <url><loc>https://eupriceindex.com/pl/partners/</loc></url>
 <url><loc>https://coffee.eupriceindex.com/</loc><changefreq>daily</changefreq></url>
